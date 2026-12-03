@@ -17,9 +17,10 @@ This file is the human contributor contract: what we accept, how work gets accep
 Do not propose or submit these; the answer is a fixed no.
 
 - User accounts, logins, or servers of any kind (including "opaque JSON" sync endpoints).
-- Ads, analytics scripts, or any third-party tracking. Visitor counts come only from
-  Cloudflare's server-side analytics; no tracking code runs in the page or the Android app,
-  and `/privacy` and the Play Data safety form promise that.
+- Ads or any third-party tracking beyond the owner-approved Google Analytics 4 tag
+  (`src/components/GoogleAnalytics.tsx`). That tag counts visitors and countries only: page path
+  without the query string, no custom events, nothing typed, saved or played. Any change to what it
+  sends needs an accepted issue, maintainer review, and a matching change to `/privacy`.
 - Machine-translated or AI-generated Kannada content presented as reference material.
 - News, unlicensed website content, or copyrighted text and modern editorial material without an accepted open license. Living or recent authors are welcome when the rights holder has released the specific work under an accepted license below.
 - New npm dependencies where thirty lines of code would do.
