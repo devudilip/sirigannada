@@ -3,7 +3,7 @@
 **ಕನ್ನಡದ ಜೊತೆ, ಪ್ರತಿದಿನ. · A little more Kannada, every day.**
 
 A Kannada-first home for word meanings, classic literature, children's stories, learning and games.
-Free to use, with no account, ads or tracking scripts. Available in Kannada and English, on phones and computers.
+Free to use, with no account or ads. Available in Kannada and English, on phones and computers.
 
 **[Open Sirigannada](https://www.sirigannada.in)**
 
@@ -189,7 +189,11 @@ Data validation checks path structure; `check:assets` checks published asset ava
 
 `https://www.sirigannada.in` is canonical; the apex redirects there. The app is a static export hosted on Cloudflare Pages.
 The offline shell has a **2 MB budget**; dictionary shards, books and media are separate data downloads.
-There are no tracking scripts or cookies; visitor statistics come from Cloudflare's server-side dashboard.
+Visitor statistics (users, countries, cities, pages) come from Google Analytics 4, stream `G-PPV05Q4NXS`,
+loaded only on `www.sirigannada.in` in production builds, and not when Do Not Track is on
+(`src/components/GoogleAnalytics.tsx`, `src/lib/analytics.ts`). Page views are sent by hand with
+the path only, never the query string, and there are no custom events. In the GA4 web stream, keep Enhanced
+measurement's **site search** off: it reads `?q=` itself and would send the search term. Google Signals and ad personalisation are off.
 See [Privacy](https://www.sirigannada.in/privacy). Other Sirigannada products are listed under [Apps](https://www.sirigannada.in/apps).
 
 ## Data credits and licences

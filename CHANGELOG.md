@@ -10,6 +10,8 @@ All notable changes to Sirigannada are recorded here. Dates are UTC.
 - ಗೌಪ್ಯತೆ · Privacy page at `/privacy`, linked from the footer and More
 - ಪದಬಂಧ: 365 crosswords per language (was 120), 393 new everyday Kannada words with original clues, and a generator that rotates through the whole list, so a daily player stops meeting the same answers every few days
 
+- Google Analytics 4 is back for visitor counts and countries: page path only (no query string), no custom events, Signals and ad personalisation off. `/privacy` updated to match
+
 ### Fixes
 - ಪದಬಂಧ clues: Kannada grammar slips (ತನಗಿಂತ, ನೇಯ್ದ), clues that gave away their own answer or another answer in the same grid, and English clues that used a rare dictionary sense (ಬಾಳೆ "sea fish", ಲೋಹ "red", ತತ್ವ "the letter ತ")
 
