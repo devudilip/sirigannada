@@ -1,0 +1,28 @@
+{
+  "status": "approved",
+  "reviewer": "Claude agent review (Opus), not a human historian",
+  "date": "2026-12-18",
+  "storySha256": "6a9d2571cf41476e61c23976b2934fd91c0def690b00845fe1d21dfd72f2bfb3",
+  "imageSha256": "3137feff41ea1b057b7e84b5e17660b4e0f0f9adca945966fbd55a7fe533ec41",
+  "text": [
+    "On 2026-12-18 an independent agent review checked the prose against the 1938 Report of the Committee of Enquiry into the Viduraswatha disturbances (the Government Order, paras 12-23, 36-59 and the supplementary note), and against Gandhi's statement of 29 April 1938 and the Congress Working Committee's resolution in the Collected Works vol. 67: the Section 144 order of 18 April, the 26 lathi and 9 rifle constables, the crowd of 8,000 to 10,000, the firings that ended at 12.15 p.m. and the third at 5.40 p.m., and the official toll of ten dead, fifteen wounded and 101 rounds against the popular count of thirty-two.",
+    "The firing was done by Mysore State police with Mysore State officers on the spot; no officer the report names was British, no one was hanged, and the neem platform was the place the rifle party fired from.",
+    "The last page now says plainly that the committee split only on who ordered the firing, not on who fired first, that all three members held the firing justified in self-defence, and that the story follows the people's witnesses for the noon sequence while the committee accepted the officials' account.",
+    "A death on the choultry verandah that the committee called unnecessary was restored beside the schoolmaster's near escape, and the violence of the 23rd April meeting and the State's prompt inquiry and settlement were added for fairness to every side.",
+    "Nagaraja, his grandmother and the people around them are fiction, and the scene-12 picture is the real page 6 of the 1938 report."
+  ],
+  "illustrations": [
+    "All 13 pictures were checked against their scenes. No picture shows a body, blood or a wound; the firing is told through dust, running people and a fallen flag.",
+    "Every flag is the 1931 Swaraj tricolour with the spinning wheel (charkha) in the white band, not the later Ashoka Chakra. Volunteers wear khadi and Gandhi caps.",
+    "The police and officials are Mysore State men in khaki with lathis, cane shields and period service rifles, a reconstruction since no 1938 photograph was found. No British soldier appears in any picture, because none was there.",
+    "The young volunteer was redrawn with a strong build before the scenes were rendered; the cover keeps him in the crowd below the platform.",
+    "Scene 12 is not AI art: it is page 6 of the 1938 inquiry report (public domain), describing the margosa tree with a platform in the temple quadrangle and the jatra, shown whole on a dark background."
+  ],
+  "limitations": [
+    "Reviewed by an AI agent, not by a historian of the Mysore freedom movement, the Swatantrya Smaraka Abhivrudhi Samiti or the families of Vidurashwatha.",
+    "The 1938 report was read in OCR text from the archive.org scan; the handwritten Chief Justice's minutes and the jatra-grounds file are illegible in OCR and were not used, and the report's ground plan is missing from the scan.",
+    "The committee was appointed by the Mysore Government and the popular count of thirty-two rests on oral memory and the memorial committee; neither side's toll could be checked against a burial or hospital register beyond what the report prints.",
+    "No photograph of the day, of the officers or of the Mysore State police of 1938 was found; police and officer dress and the rifles in the pictures are reconstructions, and whether a sacred peepul stands on the temple platform today was not confirmed after the old tree fell in 2001.",
+    "The 1938 newspapers (the Hindu, Madras Mail, Navajeevana) were seen only as the report quotes them."
+  ]
+}
