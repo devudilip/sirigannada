@@ -1,0 +1,4 @@
+Generate ONE image and save it as shots/scene-12.png, landscape 16:9, at least 1792x1024.
+(Fallback only: the book uses the real scanned 1833 report page on a dark background; see bible/style.md.)
+Cinematic photorealistic still, 16:9, a dark interior. On a dark old teak table lit by a single brass oil lamp from the left, an old leather-bound printed government report of the 1830s lies open, its yellowed pages covered in small printed English type that is completely soft and illegible; on the open page lie a dried brown-red flower and one fresh green neem leaf side by side. Deep shadow all around, warm lamplight, fine dust in the air, shallow depth of field.
+Exclusions: no legible text, no modern objects, no people, no logos, no watermarks, not cartoon.

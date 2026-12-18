@@ -1,0 +1,28 @@
+{
+  "status": "approved",
+  "reviewer": "Claude agent review (Opus), not a human historian",
+  "date": "2026-12-18",
+  "storySha256": "c5c6e5d81daa44965e833b2e848385da7504c1b7026f342d545cff22773ae6c3",
+  "imageSha256": "b02ab2bde0c0f13e97c9a59f9a660e9cccfb9c5bc1d94a21f88ba479beda907a",
+  "text": [
+    "On 2026-12-18 an independent agent review checked the prose against the 1833 Report on the Insurrection in Mysore (paras 61, 91-138, 206), Lind's 2004 thesis, Rice's 1897 gazetteer and the 1975 Shimoga District Gazetteer: Hole-Honnur on 7 December 1830, the proclamation of 21 December 1830, the storming of Honnali on 12 March 1831, the 180 prisoners and 99 hanged, and the transfer of the government on 19 October 1831.",
+    "The Resident's tour, his call for hanging and whipping, and martial law were moved to after Honnali, which is where the 1975 gazetteer places them, and the British officer's role before Honnali is now told as the Mysore government asking for Company help.",
+    "The last page now states plainly that the king had himself ordered hangings in November 1830 and later gave his officers the power to hang. It also gives the opposing testimony of the Dewan and the Resident's head Serishtadar, the committee's doubt about the king's reproof letters, and a researcher's note that Mysore officers treated a British officer as the man in charge.",
+    "The decree is now described as against carrying neem leaves and bones together, not a single leaf. The 'Company's commissioner' line now says British commissioners. Nagar and the Resident are explained where they first appear, and one community-name word (ಗೌಡರು) was replaced.",
+    "The Marikoppa and Haladamma frame stays disclosed as fiction. Jallianwala Bagh appears only as the narrator's comparison, and no picture or line describes a neem-tree gallows."
+  ],
+  "illustrations": [
+    "All 13 pictures were checked against their scenes. No picture shows a body, a hanging, a gallows or wounds; the hangings are implied only by bound men walked down the road at dawn, with a single neem leaf on the road.",
+    "Krishnaraja Wodeyar III was drawn from a character sheet matched to his public-domain portrait (turban, pearls and emeralds, white robe and gold sash) and appears seated and dignified.",
+    "No picture carries a caste or community marker. The widowed grandmother wears no kumkum or jewellery, the old fighter's turban is rust-red, and the cover's lone tree beside the fort was removed so nothing can read as a hanging tree.",
+    "Scene 12 is not AI art: it is page 48 of the 1833 Report on the Insurrection in Mysore (public domain), the paragraphs on who ordered the Honnali executions, set on a dark background; its right margin is cropped in the scan.",
+    "Scenes 1, 3, 9 and the cover were redrawn after the review; scene 1's offered flower falls on the goddess's own right side."
+  ],
+  "limitations": [
+    "Reviewed by an AI agent, not by a historian of nineteenth-century Mysore, the Marikoppa temple committee or the people of Honnali.",
+    "The report's pages 28-29 (Hole-Honnur, the 25 prisoners) and paras 126-128 (the storming of Honnali) were not readable in our scan; those details rest on Lind's quotations, and the assault itself is imagined in the book.",
+    "The 1833 committee was appointed by the Company and its report argues that the Raja's government caused the rising; the testimony on both sides came from interested parties, and the identity of the 99 men hanged is not recorded.",
+    "The Haladamma belief and flower ritual come from two news reports, not a temple account; the shrine's age is unknown, and which side counts as 'right' was not checked locally.",
+    "The dress of the Mysore troops and of Lt Rochfort is a reconstruction; no contemporary picture was found."
+  ]
+}
