@@ -1,0 +1,461 @@
+[
+  {
+    "id": "f-marikoppa",
+    "text": {
+      "kn": "ಹೊನ್ನಾಳಿ ಪಟ್ಟಣದಿಂದ ಹೊನ್ನಾಳಿ–ಶಿವಮೊಗ್ಗ ರಸ್ತೆಯಲ್ಲಿ ಪಶ್ಚಿಮಕ್ಕೆ ಸುಮಾರು ನಾಲ್ಕು ಕಿ.ಮೀ. ದೂರದ ಮಾರಿಕೊಪ್ಪದಲ್ಲಿ ಹಳದಮ್ಮನ ಸಣ್ಣ ಆದರೆ ಪ್ರಸಿದ್ಧ ಗುಡಿ ಇದೆ. ಅವಳ ಜಾತ್ರೆ ವರ್ಷಕ್ಕೆ ಎರಡು ಸಲ, ಸುಮಾರು ಮಾರ್ಚ್–ಏಪ್ರಿಲ್ ಮತ್ತು ಸೆಪ್ಟೆಂಬರ್–ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತದೆ.",
+      "en": "Marikoppa, about four km west of Honnali town on the Honnali–Shimoga road, has a small but famous shrine of Haladamma. Her jatra is held twice a year, about March–April and September–October."
+    },
+    "tier": "scholarship",
+    "source": "Karnataka State Gazetteer: Shimoga District (Bangalore, 1975), Places of Interest, p. 656; kn.wikipedia, 'ಹೊನ್ನಾಳಿ' (3 km west)",
+    "url": "https://archive.org/details/dli.csl.3220",
+    "quote": "Marikoppa (T. Honnali; P. 451), about four kms. west of Honnali town on Honnali-Shimoga Road, has a small but famous shrine dedicated to Haladamma. A jatra of the deity is held twice a year about March-April and September-October.",
+    "disputed": {
+      "kn": "ಗೆಜೆಟಿಯರ್ ನಾಲ್ಕು ಕಿ.ಮೀ., ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಮೂರು ಕಿ.ಮೀ. ಎನ್ನುತ್ತವೆ. ಗುಡಿ ಎಷ್ಟು ಹಳೆಯದು ಎಂದು ಯಾವ ಮೂಲವೂ ಹೇಳುವುದಿಲ್ಲ. ಮುಖ್ಯವಾಗಿ: ೧೮೩೦–೩೧ರ ಘಟನೆಗಳ ಯಾವ ದಾಖಲೆಯೂ ಮಾರಿಕೊಪ್ಪವನ್ನಾಗಲೀ ಹಳದಮ್ಮನ ಗುಡಿಯನ್ನಾಗಲೀ ಹೆಸರಿಸುವುದಿಲ್ಲ; ಈ ಪುಸ್ತಕದಲ್ಲಿ ಆ ನಂಟು ಕಥೆಯ ಚೌಕಟ್ಟು ಮಾತ್ರ.",
+      "en": "The gazetteer gives four km, Kannada Wikipedia three. No source gives the shrine's age. Above all, no record of the 1830–31 events names Marikoppa or the Haladamma shrine; in this book that link is only the frame of the story."
+    }
+  },
+  {
+    "id": "f-haladamma",
+    "text": {
+      "kn": "ಹಳದಮ್ಮ ಮಾರಿಕೊಪ್ಪದ ಗ್ರಾಮದೇವತೆ. ಅವಳನ್ನು ಹೊನ್ನಾಳಿಯ ಹಿರೇಕಲ್ಮಠದ ಚನ್ನಪ್ಪಸ್ವಾಮಿಯವರ ಸಹೋದರಿ ಎಂದು ಭಕ್ತರು ನಂಬುತ್ತಾರೆ; ಲಕ್ಷಾಂತರ ಭಕ್ತರು ಅವಳನ್ನು ಪೂಜಿಸುತ್ತಾರೆ.",
+      "en": "Haladamma is Marikoppa's village goddess. Devotees hold her to be the sister of Channappaswamy of Honnali's Hirekalmath, and lakhs of devotees worship her."
+    },
+    "tier": "legend",
+    "source": "Udayavani, 'ರೇಣುಗೆ ಕೈ ತಪ್ಪಿದ ಸಚಿವ ಸ್ಥಾನ; ಹಳದಮ್ಮದೇವಿ ಪ್ರಸಾದ ವೈರಲ್‌!' (news report of local belief)",
+    "url": "https://www.udayavani.com/homepage-karnataka-edition/topnews-karnataka-edition/haladamma-devi-temple-honnali",
+    "quote": "ಗ್ರಾಮ ದೇವತೆ ಹಾಗೂ ಹೊನ್ನಾಳಿ ಹಿರೇಕಲ್ಮಠದ ಚನ್ನಪ್ಪಸ್ವಾಮಿ ಅವರ ಸಹೋದರಿ ಹಳದಮ್ಮದೇವಿ"
+  },
+  {
+    "id": "f-flower",
+    "text": {
+      "kn": "ಭಕ್ತರು ಹಳದಮ್ಮನಿಗೆ ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎಂಬ ಪ್ರಶ್ನೆ ಕೇಳುತ್ತಾರೆ: ದೇವಿಯ ಬಲಗಡೆಯಿಂದ ಹೂವು ಉದುರಿದರೆ ಹೌದು, ಎಡಗಡೆಯಿಂದ ಉದುರಿದರೆ ಇಲ್ಲ. ಬಲದ ಪ್ರಸಾದ ಸಿಕ್ಕರೆ ಮಾತ್ರ ಕೆಲಸ ಮುಂದುವರಿಸುತ್ತಾರೆ. ಬೇರೆ ಜಿಲ್ಲೆಗಳಿಂದ, ರಾಜ್ಯಗಳಿಂದಲೂ ಜನ ಬರುತ್ತಾರೆ.",
+      "en": "Devotees ask Haladamma yes or no: a flower falling from the goddess's right side means yes, from her left side no. They go ahead with a task only on the right-hand answer. People come from other districts and states."
+    },
+    "tier": "legend",
+    "source": "Kannada Oneindia, 'ವೈರಲ್ ವಿಡಿಯೋ: ಹಳದಮ್ಮ ಕಾರ್ಣಿಕ ನಿಜವಾಯ್ತು' (news report of the ritual); Udayavani (same report)",
+    "url": "https://kannada.oneindia.com/news/davanagere/haladamma-karnika-become-true-honnalli-mla-mp-renukacharya-not-got-minister-post-230439.html",
+    "quote": "ಬಲಗಡೆ ಪ್ರಸಾದ ಕೊಟ್ಟರೆ ಮಾತ್ರ ಮುಂದುವರಿಯುತ್ತಾರೆ. ಎಡ ಪ್ರಸಾದ ಕೊಟ್ಟರೆ ಯಾವುದೇ ಕಾರಣಕ್ಕೂ ಆ ಕೆಲಸಕ್ಕೆ ಕೈ ಹಾಕುವುದಿಲ್ಲ."
+  },
+  {
+    "id": "f-marikoppa-today",
+    "text": {
+      "kn": "೨೦೧೧ರ ಜನಗಣತಿಯಂತೆ ಮಾರಿಕೊಪ್ಪ ದಾವಣಗೆರೆ ಜಿಲ್ಲೆಯ ಹೊನ್ನಾಳಿ ತಾಲೂಕಿನ ಹಳ್ಳಿ: ೧೯೨ ಮನೆಗಳು, ೭೮೩ ಜನ.",
+      "en": "By the 2011 Census, Marikoppa is a village of Honnali taluk, Davanagere district: 192 households, 783 people."
+    },
+    "tier": "scholarship",
+    "source": "Census of India 2011, village data (census2011.co.in)",
+    "url": "https://www.census2011.co.in/data/village/606812-marikoppa-karnataka.html",
+    "quote": "The Marikoppa village has population of 783 of which 389 are males while 394 are females"
+  },
+  {
+    "id": "f-jallianwala",
+    "text": {
+      "kn": "ಅಮೃತಸರದ ಜಲಿಯನ್‌ವಾಲಾ ಬಾಗ್ ಹತ್ಯಾಕಾಂಡ ನಡೆದದ್ದು ೧೯೧೯ರ ಏಪ್ರಿಲ್ ೧೩ರಂದು; ಹೊನ್ನಾಳಿಯ ಮೇಲಿನ ದಾಳಿ (೧೮೩೧ರ ಮಾರ್ಚ್ ೧೨) ಅದಕ್ಕಿಂತ ಎಂಬತ್ತೆಂಟು ವರ್ಷ ಮೊದಲು.",
+      "en": "The Jallianwala Bagh massacre at Amritsar took place on 13 April 1919; the storming of Honnali (12 March 1831) came eighty-eight years earlier."
+    },
+    "tier": "scholarship",
+    "source": "en.wikipedia, 'Jallianwala Bagh massacre' (date); the Honnali date from Rice 1897 p. 428 and Lind 2004 p. 54",
+    "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+    "quote": "The Jallianwala Bagh massacre ... took place on 13 April 1919.",
+    "disputed": {
+      "kn": "ಹೊನ್ನಾಳಿಯನ್ನು ಯಾವ ಮೂಲವೂ 'ಕರ್ನಾಟಕದ ಜಲಿಯನ್‌ವಾಲಾ ಬಾಗ್' ಎಂದು ಕರೆಯುವುದಿಲ್ಲ; ಈ ಹೋಲಿಕೆ ಕಥೆಗಾರನದು. ಎರಡು ಘಟನೆಗಳು ಬೇರೆ ಬೇರೆ: ಜಲಿಯನ್‌ವಾಲಾದಲ್ಲಿ ನಿರಾಯುಧ ಜನಸಮೂಹದ ಮೇಲೆ ಗುಂಡು; ಹೊನ್ನಾಳಿಯಲ್ಲಿ ಶಸ್ತ್ರ ಹಿಡಿದು ಕೋಟೆ ಹಿಡಿದವರ ಮೇಲೆ ದಾಳಿ, ಆಮೇಲೆ ಸೆರೆಯಾಳುಗಳಿಗೆ ಗಲ್ಲು.",
+      "en": "No source calls Honnali 'Karnataka's Jallianwala Bagh'; the comparison is the narrator's. The two events differ: at Jallianwala an unarmed crowd was fired on; at Honnali armed men holding a fort were stormed, and prisoners were hanged afterwards."
+    }
+  },
+  {
+    "id": "f-shurtee",
+    "text": {
+      "kn": "ಆಗಿನ ಮೈಸೂರಿನಲ್ಲಿ 'ಶರತ್ತು' (ಶರ್ತಿ) ಪದ್ಧತಿ ನಡೆಯುತ್ತಿತ್ತು: ಅಮಲ್ದಾರನ ಹುದ್ದೆ ಹೆಚ್ಚು ಕಂದಾಯ ಕೊಡುತ್ತೇನೆ ಎಂದು ಕೂಗಿದವನಿಗೆ; ಕಡಿಮೆ ಬಂದರೆ ಕೊರತೆಯನ್ನು ಅವನೇ ತುಂಬಬೇಕು. ಆ ಮೊತ್ತ ಸಾಮಾನ್ಯವಾಗಿ ಹಿಂದಿನ ವರ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು.",
+      "en": "Mysore then ran the shurtee (sharti) system: an Amildar's post went to whoever bid the most revenue, and he had to make good any shortfall himself; the sum was generally higher than the year before."
+    },
+    "tier": "scholarship",
+    "source": "K.M. Lind, The Nagar Rebellion 1830–31 (Univ. of Oslo, 2004), pp. 32–33, quoting Col. Welsh (1830) and the Report on the Insurrection in Mysore (1833), p. 66",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "The Amildar offices were sold to the highest bidder and the Amildars were bound by contracts to make good any unforeseen deficiency"
+  },
+  {
+    "id": "f-burdens",
+    "text": {
+      "kn": "ರೈತರ ದೂರುಗಳು: ಬೀಳು ಭೂಮಿಗೂ ಕಂದಾಯ (ಪೂರ್ಣಯ್ಯನ ಕಾಲದಲ್ಲಿ ಇರದ ಪದ್ಧತಿ), ಅಮಲ್ದಾರರ ಲಂಚ, ಸುಂಕದ ಗುತ್ತಿಗೆದಾರರ ಅನ್ಯಾಯದ ಸುಂಕ, ಸೌದೆಯಂತಹ ಬಿಟ್ಟಿ ಕೆಲಸ. ಹೊನ್ನಾಳಿ ತಾಲೂಕಿನ ಒಬ್ಬ ರೈತ ವಿಚಾರಣಾ ಸಮಿತಿಗೆ ಹೇಳಿದ: ಹೆಚ್ಚಿದ ತೆರಿಗೆ ಕಟ್ಟಲಾಗದೆ ನಾವು ಕೂಟ ಸೇರಿದೆವು. ಗೆಜೆಟಿಯರ್ ಮಾತಿನಲ್ಲಿ, ಕಂದಾಯ ಗುತ್ತಿಗೆಯ ಪದ್ಧತಿ ಜನರ ಮೇಲೆ ಪರಿಹಾರವೇ ಇಲ್ಲದ ಭಾರವನ್ನು ಹೊರಿಸಿತ್ತು.",
+      "en": "The ryots' complaints: rent charged on waste land (unknown under Purnaiya), the Amildars' bribes, undue cesses by the customs renters, forced labour such as gathering firewood. A ryot of Honnali taluk told the inquiry: unable to pay the increased taxes, we assembled in Cootum. In the gazetteer's words, the mode of farming the revenue had laid heavy burdens on the people with no redress."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, pp. 34 and 80, quoting the Committee papers pp. 353, 370 (Kurree Buswiah, ryot of Guddakuttay, Honnali taluk) and the Resident's Serishtadar Chowdiah; Shimoga District Gazetteer 1975, ch. II, p. 68",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "Being unable to pay the increased taxes we assembled in Cootum."
+  },
+  {
+    "id": "f-sent-back",
+    "text": {
+      "kn": "ಚನ್ನರಾಯಪಟ್ಟಣದಲ್ಲಿ ರೈತರು ರೆಸಿಡೆಂಟ್‌ಗೆ ಹೇಳಿದರು: ಮೈಸೂರು ನಾಡಿನಲ್ಲಿ ವಿಚಾರಣೆಯೇ ಇಲ್ಲ; ಮೂರು ನಾಲ್ಕು ಸಲ ಮೈಸೂರಿಗೆ ಹೋದರೂ ಯಾರೂ ವಿಚಾರಿಸಲಿಲ್ಲ, ಕಾವಲಿನಲ್ಲಿ ತಾಲೂಕುಗಳಿಗೆ ವಾಪಸ್ ಕಳಿಸಿದರು.",
+      "en": "At Channarayapatna the ryots told the Resident that there was no inquiry in the Mysore country: they had been three or four times to Mysore, nobody had inquired, and they had been sent back under a guard to their taluks."
+    },
+    "tier": "scholarship",
+    "source": "Hawker, Morison, Macleod and Cubbon, Report on the Insurrection in Mysore (Bangalore, 12 Dec 1833), para 94, pp. 34–35",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "that though they had been three or four times to Mysore, neither His Highness nor himself (Mr. C.) had made any inquiry, but that they had been sent back under a guard to their Talooks"
+  },
+  {
+    "id": "f-cootum",
+    "text": {
+      "kn": "ರೈತರು 'ಕೂಟ'ಗಳಲ್ಲಿ ಸೇರಿದರು. ೧೮೩೩ರ ವರದಿ ಇದನ್ನು 'Cootum', ಅಂದರೆ ಕೇವಲ ಸಭೆ ಅಥವಾ ಸಮಾವೇಶ ಎನ್ನುತ್ತದೆ; ರೈಸ್ 'ಕೂಟ ಅಥವಾ ಕೋಪದ ಸಭೆಗಳು' ಎನ್ನುತ್ತಾನೆ. ಮೊದಲ ಕೂಟ ಚನ್ನಗಿರಿಯ ರೈತರದು, ೧೮೩೦ರ ಸೆಪ್ಟೆಂಬರ್ ೩ರಂದು.",
+      "en": "The ryots met in kūtas. The 1833 Report calls it 'Cootum', simply an assembly or convention; Rice calls them 'kūta or indignation meetings'. The first was by the ryots of Channagiri on 3 September 1830."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 57, p. 25; B.L. Rice, Mysore: A Gazetteer Compiled for Government, vol. I (1897), p. 427; Shimoga District Gazetteer 1975, p. 68; Lind 2004, p. 44",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "the Ryots assembling in what is termed 'Cootum,' a word which simply signifies an assembly or convention"
+  },
+  {
+    "id": "f-nagar-letter",
+    "text": {
+      "kn": "೧೮೩೦ರ ಆಗಸ್ಟ್ ೨೩ರ 'ನಗರದ ರೈತರ' ಪತ್ರ ಮೈಸೂರು ನಾಡಿನ ಪ್ರತಿ ಮನೆಯಿಂದ ಒಬ್ಬನನ್ನು ಮೊದಲ ಕೂಟ ಸೇರಿದ್ದ ನಗರ ಸೀಮೆಗೆ ಕಳಿಸಲು, ಕಂದಾಯ ಕೊಡುವುದನ್ನೂ ಉಳುಮೆಯನ್ನೂ ನಿಲ್ಲಿಸಲು, ಸರ್ಕಾರಿ ನೌಕರರನ್ನು ಹಿಡಿಯಲು ಕರೆ ಕೊಟ್ಟಿತು.",
+      "en": "A letter of 23 August 1830 from 'the ryots of Nuggur' asked every house in Mysore to send one man to the Nagar country, where the first Cootum had met, to stop paying rent and cultivating, and to seize public servants."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 61, p. 26",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "to send one individual of each house or family into the Nuggur Province, where the first Cootum or Meeting had assembled",
+    "disputed": {
+      "kn": "ಆಗಸ್ಟ್ ೨೩ರ ಪತ್ರ ನಗರದಲ್ಲಿ ಆಗಲೇ ಸೇರಿದ್ದ 'ಮೊದಲ ಕೂಟ'ದ ಮಾತಾಡುತ್ತದೆ, ಆದರೆ ಲಿಂಡ್ ಚನ್ನಗಿರಿಯ ಕೂಟವನ್ನು ಸೆಪ್ಟೆಂಬರ್ ೩ಕ್ಕೆ ಇಡುತ್ತಾರೆ (ವರದಿ ಪ್ಯಾರಾ ೬೧; ಲಿಂಡ್ ಪು. ೪೪).",
+      "en": "The 23 August letter speaks of a 'first Cootum' already assembled in Nagar, while Lind dates the Channagiri kūta 3 September (Report para 61; Lind p. 44)."
+    }
+  },
+  {
+    "id": "f-neem-sign",
+    "text": {
+      "kn": "ಬೇವಿನ (ಮಾರ್ಗೋಸಾ) ಎಲೆ ಮತ್ತು ಮೂಳೆ 'ಮೈಸೂರಿನಲ್ಲಿ ದಂಗೆಯ ಸಾಮಾನ್ಯ ಗುರುತು'. ಸುತ್ತೋಲೆಗಳ ಜೊತೆ ಬೇವಿನ ಎಲೆಗಳಿಂದ ಸುತ್ತಿದ ಮೂಳೆಗಳನ್ನು ಎಲ್ಲ ತಾಲೂಕುಗಳಿಗೆ ಕಳಿಸಲಾಯಿತು; ಕೆಲವು ದಿನ ಎರಡು, ಮೂರು, ನಾಲ್ಕು ಪತ್ರ ಬರುತ್ತಿದ್ದವು.",
+      "en": "Margosa (neem) leaves and bones were 'the usual symbols of insurrection in Mysore'. With the circular letters, bones tied round with margosa leaves were sent to all the taluks; some days two, three or four letters came."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, pp. 44 and 61, quoting the 1833 Committee papers (Timmapah Raj Arus, ex-Faujdar of Bangalore); Report on the Insurrection in Mysore (1833), para 110, p. 42",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "Circular letters … came sometimes two, three and four one day, and bones tied round with leaves of the Murgosa tree … were sent to all the talooks."
+  },
+  {
+    "id": "f-hole-honnur",
+    "text": {
+      "kn": "೧೮೩೦ರ ನವೆಂಬರ್ ೧೬ರಂದು ಫೌಜದಾರ ಕಿಶನ್ ರಾವ್ ಹೊಳೆಹೊನ್ನೂರಿನಲ್ಲಿ ಎರಡು ಮೂರು ಸಾವಿರ ರೈತರ ಕೂಟವನ್ನು ಕಂಡ; ಹಲವರ ಕೈಯಲ್ಲಿ ಆಯುಧ. ಅವರು ಚನ್ನಗಿರಿಯ ಅಮಲ್ದಾರನನ್ನು ತಮ್ಮ ಕೈಗೆ ಒಪ್ಪಿಸಬೇಕೆಂದರು, ಊರಿನ ಕೋಟೆ ಹಿಡಿಯಲು ಪ್ರಯತ್ನಿಸಿ ಸೋತರು. ಡಿಸೆಂಬರ್ ೭ರಂದು ಅವನು ಕೂಟವನ್ನು ಚದುರಿಸಿದ: ಹತ್ತು ರೈತರು ಸತ್ತರು, ನೂರಕ್ಕೂ ಹೆಚ್ಚು ಜನ ಗಾಯಗೊಂಡರು.",
+      "en": "On 16 November 1830 the Faujdar Kishen Rao found a kūta of 2,000–3,000 ryots at Hole-Honnur, many of them armed. They wanted the Amildar of Channagiri handed over to them and tried without success to take the local fort. On 7 December he dispersed them: ten ryots were killed and more than a hundred injured."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, p. 48, citing the Report on the Insurrection in Mysore (1833), p. 28; Rice 1897, vol. I, p. 427; Shimoga District Gazetteer 1975, p. 68",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "Ten local ryots were killed and more than one hundred were injured."
+  },
+  {
+    "id": "f-honnali-kuta",
+    "text": {
+      "kn": "ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ನಗರ ಸೀಮೆಯ ಬಹುತೇಕ ಎಲ್ಲ ಭಾಗಗಳಿಂದ ಬಂದ ರೈತರ ದೊಡ್ಡ ಕೂಟ ಹೊನ್ನಾಳಿಯ ಸುತ್ತ ಸೇರಿತು; ಸಾಕ್ಷಿಗಳು ಅದನ್ನು ಆರೇಳು ಸಾವಿರದಿಂದ ಇಪ್ಪತ್ತು ಸಾವಿರದವರೆಗೆ ಎಣಿಸಿದರು. ಕಿಶನ್ ರಾವ್ ಮೈಸೂರು ಕುದುರೆ ದಂಡಿನ ಒಂದು ರೆಜಿಮೆಂಟ್‌ನೊಂದಿಗೆ ದಾಳಿ ಮಾಡಿ ಇಪ್ಪತ್ತೈದು ಜನರನ್ನು ಸೆರೆ ಹಿಡಿದ; ಅವರ ಕಿವಿ ಮೂಗು ಕತ್ತರಿಸಿ ಬಿಡುಗಡೆ ಮಾಡಲಾಯಿತು. ಎಲ್ಲರನ್ನೂ ಕೊಚ್ಚಿ ಹಾಕುತ್ತಾನೆ ಎಂಬ ವದಂತಿಯಿಂದ ಸಾವಿರಾರು ರೈತರು ಕಂಪನಿಯ ನಾಡಿಗೆ ಓಡಿದರು.",
+      "en": "A few days later a larger kūta, joined by ryots from almost every district of Nagar, gathered in the vicinity of Honnali; witnesses put it at six or seven thousand to twenty thousand. Kishen Rao attacked it with a regiment of the Mysore Horse and captured 25, who were released after having their ears and noses cut off. On the rumour that he would slaughter all the disaffected, thousands of ryots fled into Company territory."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, p. 49, quoting the Report on the Insurrection in Mysore (1833), p. 29; Rice 1897, vol. I, p. 427",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "The prisoners were released after having their ears and noses cut off.",
+    "disputed": {
+      "kn": "ವರದಿಯ ಪು. ೨೮–೨೯ ನಮ್ಮ ಬಳಿಯಿರುವ archive.org ಪ್ರತಿಯಲ್ಲಿ ಇಲ್ಲ; ಈ ವಿವರಗಳು ಲಿಂಡ್ ಉದ್ಧರಿಸಿದಂತೆ. ಜನಸಂಖ್ಯೆಯನ್ನು ಸಾಕ್ಷಿಗಳು ಬೇರೆ ಬೇರೆಯಾಗಿ ಎಣಿಸಿದರು. ೧೮೩೩ರ ಸಮಿತಿ ವಿಚಾರಿಸಿ ನೋಡಿ, ದಂಗೆಯ ಕಾಲದ ಕಿವಿ ಮೂಗು ಕತ್ತರಿಸುವಿಕೆ ಬಹುತೇಕ ಸಣ್ಣ ಗಾಯಗಳು, ಅಂಗಚ್ಛೇದನವಲ್ಲ ಎಂದು ಬರೆಯಿತು (ಪ್ಯಾರಾ ೧೧೬). ಅದೇ ಸಮಿತಿ, ಈ ಶಿಕ್ಷೆಗೆ ರಾಜರ ಒಪ್ಪಿಗೆಯಿತ್ತು, ಅಧಿಕಾರಿಗಳಿಗೆ ಅದನ್ನು ಬಳಸಲು ಆಜ್ಞೆಯಿತ್ತು, ರೆಸಿಡೆಂಟ್ ಆಕ್ಷೇಪಿಸಿದ ಮೇಲೆ ನಿಷೇಧಿಸಲಾಯಿತು ಎಂದೂ ದಾಖಲಿಸಿತು (ಪ್ಯಾರಾ ೧೧೫).",
+      "en": "Report pp. 28–29 are missing from the archive.org scan we hold; these details are as Lind quotes them. Witnesses gave very different numbers for the crowd. The 1833 committee wrote that, by inquiry and inspection, most ear and nose cuttings in the rising were slight and 'by no means' mutilation (para 116). It also found that the Rajah approved this punishment and directed officers to use it, until the Resident's remonstrance had it forbidden (para 115)."
+    }
+  },
+  {
+    "id": "f-budi",
+    "text": {
+      "kn": "ಬೂದಿ ಬಸವಪ್ಪ ತಾನು ನಗರದ (ಕೆಳದಿ) ನಾಯಕರ ವಂಶದವನು ಎಂದು ಹೇಳಿ ಅವರ ಮುದ್ರೆಯುಂಗುರಗಳನ್ನು ತೋರಿಸುತ್ತಿದ್ದ; ಎಲ್ಲ ಬಾಕಿ ಮನ್ನಾ ಮತ್ತು ಕಂದಾಯ ಕಡಿತದ ಮಾತು ಕೊಟ್ಟ; ಸುಮಾರು ೧೮೩೦ರ ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಹಲವು ಪಟೇಲರು ಅವನನ್ನು ನಗರದ ಒಡೆಯ ಎಂದು ಒಪ್ಪಿದರು. ರೈಸ್ ಪ್ರಕಾರ ಅವನ ನಿಜವಾದ ಹೆಸರು ಸದರ್ ಮಲ್ಲ, ಕುಂಸಿಯ ಒಬ್ಬ ರೈತನ ಮಗ.",
+      "en": "Budi Basavappa claimed descent from the Nayakas of Nagar (Keladi) and showed their seal rings; he promised remission of all balances and a lower assessment, and about April 1830 several patels recognised him as sovereign of Nagar. Rice says his real name was Sadar Malla, the son of a ryot of Kumsi."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, pp. 426 n.–427; Shimoga District Gazetteer 1975, p. 68",
+    "url": "https://archive.org/details/mysoreagazettee03ricegoog",
+    "quote": "assuming the name of Budi Basavappa",
+    "disputed": {
+      "kn": "ಅವನು ನಿಜವಾಗಿ ನಾಯಕರ ವಂಶದವನೇ ಎಂಬುದನ್ನು ಬ್ರಿಟಿಷ್ ಮೂಲಗಳು ಒಪ್ಪುವುದಿಲ್ಲ; ಅವು ಅವನನ್ನು 'ನಟಿಸುವವನು' ಎನ್ನುತ್ತವೆ. ಜನರ ನೆನಪಿನಲ್ಲಿ ಅವನು ಬೇರೆ ಬಗೆಯಲ್ಲಿ ಉಳಿದಿದ್ದಾನೆ.",
+      "en": "British sources reject his claim to the Nayaka line and call him a pretender. Popular memory keeps him differently."
+    }
+  },
+  {
+    "id": "f-resident-warning",
+    "text": {
+      "kn": "೧೮೩೦ರ ನವೆಂಬರ್ ೨೨ರಂದು ರೆಸಿಡೆಂಟ್ ರಾಜರಿಗೆ ಎಚ್ಚರಿಕೆ ಬರೆದ: ಕಾರಣವಿಲ್ಲದೆ ಮೈಸೂರಿನ ರೈತರು ಇಂಥ ಅತಿರೇಕಕ್ಕೆ ಇಳಿಯುತ್ತಿರಲಿಲ್ಲ; ಜನರನ್ನು ಪೀಡಿಸಿದ ಅಧಿಕಾರಿಗಳ ಬಗ್ಗೆ ಯಾವ ವಿಚಾರಣೆಯೂ ಆಗಿಲ್ಲ.",
+      "en": "On 22 November 1830 the Resident warned the Rajah that the ryots of Mysore would not have committed such excesses without cause, and that no inquiry had been made into the officials who had oppressed them."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, p. 49, quoting the Report on the Insurrection in Mysore (1833), p. 28",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "adding his opinion that the ryots of Mysore would not have committed such excesses without cause"
+  },
+  {
+    "id": "f-king-march",
+    "text": {
+      "kn": "ರಾಜರು ೧೮೩೦ರ ಡಿಸೆಂಬರ್ ೧೩ರಂದು ದೊಡ್ಡ ಸೈನ್ಯದೊಂದಿಗೆ ಚನ್ನರಾಯಪಟ್ಟಣಕ್ಕೆ ಹೊರಟರು; ರೈತರ ಕಷ್ಟಗಳನ್ನು ವಿಚಾರಿಸಲಾಗುವುದು ಎಂದು ಘೋಷಿಸಲಾಯಿತು. ದಾರಿಯಲ್ಲಿ ಕೆಲವು ಅಧಿಕಾರಿಗಳನ್ನು ಶಿಕ್ಷಿಸಿ ಕೆಲಸದಿಂದ ತೆಗೆದರು, ಪಟೇಲರಿಗೆ ಉಡುಗೊರೆ, ರೈತರಿಗೆ ಎಲೆ ಅಡಿಕೆ ಕೊಟ್ಟು ಕಳಿಸಿದರು; ಡಿಸೆಂಬರ್ ೧೮ಕ್ಕೆ ಚನ್ನರಾಯಪಟ್ಟಣ ತಲುಪಿದರು.",
+      "en": "The Rajah set out with a considerable force on 13 December 1830 for Channarayapatna, where it was proclaimed that the ryots' grievances would be inquired into. On the way he punished and dismissed some officers and sent potails home with presents and ryots with betel; he reached Channarayapatna on 18 December."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, p. 427; Lind 2004, p. 51, citing the Report on the Insurrection in Mysore (1833), p. 33",
+    "url": "https://archive.org/details/mysoreagazettee03ricegoog",
+    "quote": "the Rája set out with a considerable force on the 13th December for Chanráypatna, where it was proclaimed that the grievances of the ryots would be inquired into"
+  },
+  {
+    "id": "f-channarayapatna",
+    "text": {
+      "kn": "ಚನ್ನರಾಯಪಟ್ಟಣದ ಕೂಟದ ಸಾವಿರಾರು ರೈತರು ಮುಂದೆ ಬಂದು ದೂರು ಹೇಳುವ ಬದಲು ರಾಜರ ಡೇರೆ ಕಾಣುವಷ್ಟು ಹತ್ತಿರ ಗುಂಪಾಗಿ ನಿಂತು ಡೋಲು ಬಡಿದು ಕೊಂಬು ಊದಿದರು. ಡೋಲು ಕೊಂಬುಗಳನ್ನು ವಶಪಡಿಸಿಕೊಂಡು ಮುಖಂಡರನ್ನು ಬಂಧಿಸಲು ಆಜ್ಞೆಯಾಯಿತು (ಕೆಲವು ಸಾಕ್ಷಿಗಳ ಪ್ರಕಾರ ರೆಸಿಡೆಂಟ್‌ನ ಸಲಹೆಯಂತೆ). ದಿವಾನರ ವಿಚಾರಣೆಯ ನಂತರ ಐದು ಜನರಿಗೆ ಮರಣ ದಂಡನೆ: ಇಬ್ಬರನ್ನು ಚನ್ನರಾಯಪಟ್ಟಣದಲ್ಲಿ, ಮೂವರನ್ನು ಪಕ್ಕದ ತಾಲೂಕುಗಳಲ್ಲಿ ಗಲ್ಲಿಗೇರಿಸಲಾಯಿತು; ಹಲವರಿಗೆ ಚಾಟಿಯೇಟು.",
+      "en": "The kūta of several thousand ryots at Channarayapatna, instead of coming forward with their complaints, stayed in a mass within sight of the Rajah's tent, beating their drums and blowing their horns. Orders were given to seize the drums and horns and restrain the leaders (some witnesses say on the Resident's advice). After the Dewan's inquiry five men were sentenced to death, two executed at Channarayapatna and three in neighbouring taluks; many were flogged."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), paras 90, 98, pp. 34–36; Lind 2004, pp. 51–52",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "beating their drums and blowing their horns"
+  },
+  {
+    "id": "f-children",
+    "text": {
+      "kn": "ಸಾಕ್ಷಿಗಳ ಹೇಳಿಕೆ: ರೆಸಿಡೆಂಟ್‌ನ ಅಭಿಪ್ರಾಯದಂತೆ ಕೆಲವರನ್ನು ಗಲ್ಲಿಗೇರಿಸಬೇಕು ಎಂದು ದಿವಾನರು ವರದಿ ಮಾಡಿದಾಗ, 'ತನ್ನ ಮಕ್ಕಳೆಂದು ಕಾಣುತ್ತಿದ್ದ' ಪ್ರಜೆಗಳ ಮೇಲೆ ಅಂಥ ಕಠಿಣತೆ ತೋರಲು ರಾಜರು ಹಿಂಜರಿದರು. ಬಕ್ಷಿ ರಾಮ ರಾವ್ ರೆಸಿಡೆಂಟ್‌ನ ಸಲಹೆಯಂತೆ ನಡೆಯಲು ಹೇಳಿದ. ದರ್ಬಾರಿನಲ್ಲಿ ಮೋದೀಖಾನೆ ನರಸಿಂಗ ರಾವ್ ರಾಜರ ಕಾಲಿಗೆ ಬಿದ್ದು, 'ಜನ ನಿಮ್ಮ ಮಕ್ಕಳು, ಗಲ್ಲಿನ ಬದಲು ಸೆರೆಮನೆ ಸಾಕು' ಎಂದು ಬೇಡಿದ. ರೆಸಿಡೆಂಟ್‌ನ ಶಿರಸ್ತೇದಾರ ಚೌಡಯ್ಯ ಅವನನ್ನು ಗದರಿ, 'ತಾವು ಮೃದು ಹೃದಯದವರು; ದಿವಾನರಿಗೆ ಆಜ್ಞೆ ಕೊಟ್ಟರೆ ಅವರು ಮರಣ ದಂಡನೆಯನ್ನು ನಡೆಸುತ್ತಾರೆ' ಎಂದ. ರಾಜರು ನರಸಿಂಗ ರಾವ್‌ನನ್ನು ತಡೆದು ಅಪ್ಪಣೆ ಕೊಟ್ಟರು.",
+      "en": "Witnesses testified that when the Dewan reported the Resident's opinion that certain men should be hanged, the Rajah showed a disinclination to such severity towards subjects 'whom he regarded as his children'; Ram Rao the Bukshee advised him to follow the Resident's suggestion; in the durbar Modeekhana Nursing Rao threw himself at the Rajah's feet begging him not to order the executions, 'as the people were his children', but to commute them to imprisonment; the Resident's Serishtadar Chowdiah rebuked him and said 'Your Highness is a tender hearted man; if you will give orders to the Dewan, he will carry the capital sentences into effect'; and the Rajah reproved Nursing Rao and gave his authority."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 101, pp. 37–38 (page images raw/images/report-insurrection-1833-p37-rajah-children.jpg, -p38-tender-hearted.jpg)",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "His Highness on this expressed a disinclination to the exercise of such severity towards any of his subjects, whom he regarded as his children",
+    "disputed": {
+      "kn": "ಸಮಿತಿ ಈ ಸಾಕ್ಷಿಗಳನ್ನು ನಂಬಲಿಲ್ಲ: ಅವರೆಲ್ಲ ರಾಜರ ಸಂಬಂಧಿಕರು, ಆಶ್ರಿತರು ಅಥವಾ ಆಪ್ತರು ಎಂದಿತು. ಆಗಿನ ದಿವಾನರು ಮತ್ತು ರೆಸಿಡೆಂಟ್‌ನ ಮುಖ್ಯ ಶಿರಸ್ತೇದಾರ ವಿರುದ್ಧ ಸಾಕ್ಷಿ ಹೇಳಿದರು: ಮರಣ ದಂಡನೆಯ ನಿರ್ಧಾರ ರಾಜರದೇ; ರೆಸಿಡೆಂಟ್ ತಮ್ಮದೇ ಸಲಹೆಗಾರರನ್ನು ಕೇಳಿ ಬೇಗ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ ಎಂದಷ್ಟೇ ಹೇಳಿದ್ದರು (ಪ್ಯಾರಾ ೧೦೪–೧೦೬). ಆ ಸಮಿತಿಯನ್ನು ನೇಮಿಸಿದ್ದು ಕಂಪನಿಯ ಗವರ್ನರ್ ಜನರಲ್. ರಾಜರ ಕಡೆಯ ಕೆಲವು ಸಾಕ್ಷಿಗಳೇ, ಮೊದಲು ಹೆಚ್ಚು ಕಠಿಣ ಕ್ರಮಕ್ಕೆ ಒತ್ತಾಯಿಸಿದವರು ದಿವಾನರು, ರಾಜರು ಅವರನ್ನು ರೆಸಿಡೆಂಟ್ ಬಳಿಗೆ ಕಳಿಸಿದರು ಎಂದು ಹೇಳಿದರು (ಪ್ಯಾರಾ ೧೦೩).",
+      "en": "The committee distrusted these witnesses, calling them all relatives, dependants or associates of the Rajah. The then Dewan and the Resident's head Serishtadar testified the opposite: the Rajah himself decided on death sentences, and the Resident only told him to consult his own counsellors and act quickly (paras 104–106). The committee was appointed by the Company's Governor-General. Some of the king's own witnesses said the Dewan first urged harsher measures and was sent by the Rajah to the Resident (para 103)."
+    }
+  },
+  {
+    "id": "f-acted-on-advice",
+    "text": {
+      "kn": "ಅದೇ ಸಾಕ್ಷಿಗಳಲ್ಲಿ ಕೆಲವರ ಪ್ರಕಾರ, ಆ ಮರಣ ದಂಡನೆಗಳನ್ನು ತಾವು ಸ್ವಂತ ಮನಸ್ಸಿನಿಂದ ಆಜ್ಞಾಪಿಸಲಿಲ್ಲ, ರೆಸಿಡೆಂಟ್‌ನ ಸಲಹೆಯಂತೆ ಮಾಡಿದ್ದು ಎಂದು ರಾಜರು ಆಮೇಲೆ ಹಲವು ಸಲ ಹೇಳಿದರು.",
+      "en": "Some of the same witnesses said the Rajah later affirmed on several occasions that in ordering the executions he had not acted of his own accord but on the Resident's advice."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 102, p. 38",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "in ordering the executions he did not act of his own accord, but in compliance with the advice of the Resident",
+    "disputed": {
+      "kn": "ಇದೂ ಸಮಿತಿ ಅನುಮಾನಿಸಿದ ಸಾಕ್ಷಿಗಳ ಮಾತು (f-children ನೋಡಿ). ರಾಜರ ಕಡೆಯ ಕೆಲವು ಸಾಕ್ಷಿಗಳೇ, ಮೊದಲು ಹೆಚ್ಚು ಕಠಿಣ ಕ್ರಮಕ್ಕೆ ಒತ್ತಾಯಿಸಿದವರು ದಿವಾನರು, ರಾಜರು ಅವರನ್ನು ರೆಸಿಡೆಂಟ್ ಬಳಿಗೆ ಕಳಿಸಿದರು ಎಂದು ಹೇಳಿದರು (ಪ್ಯಾರಾ ೧೦೩).",
+      "en": "This too is testimony the committee doubted (see f-children). Some of the king's own witnesses said the Dewan first urged harsher measures and was sent by the Rajah to the Resident (para 103)."
+    }
+  },
+  {
+    "id": "f-neem-proclamation",
+    "text": {
+      "kn": "೧೮೩೦ರ ಡಿಸೆಂಬರ್ ೨೧ರ ಘೋಷಣೆ: ಇನ್ನು ಮುಂದೆ ಮೂಳೆ ಮತ್ತು ಬೇವಿನ ಎಲೆ ಹಿಡಿದು ತಿರುಗುವವರನ್ನು ಹಿಡಿದು, ಅಲ್ಲೇ ವಿಚಾರಿಸಿ, ತಪ್ಪು ಸಾಬೀತಾದರೆ ಗಲ್ಲಿಗೇರಿಸಬೇಕು.",
+      "en": "A proclamation of 21 December 1830 ordered that anyone found thenceforward carrying bones and margosa leaves should be seized, tried on the spot and, if convicted, hanged."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 110, p. 42",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "all persons who should thenceforward be found carrying about bones and Margosa leaves (the usual symbols of insurrection in Mysore) should be seized, tried on the spot, and, if convicted, hanged"
+  },
+  {
+    "id": "f-gentleman",
+    "text": {
+      "kn": "ಮರುದಿನ (ಡಿಸೆಂಬರ್ ೨೨) ಬೆಂಗಳೂರಿನ ಫೌಜದಾರನಿಗೆ ಹೋದ ಆಜ್ಞೆ: ಪ್ರತಿ ತಾಲೂಕಿನಲ್ಲಿ ಕೂಟದ ಮುಖಂಡರಲ್ಲಿ ಒಬ್ಬಿಬ್ಬರನ್ನು ಗಲ್ಲಿಗೇರಿಸಿ, ಎದುರಿಸಿದರೆ ಗುಂಡು ಹಾರಿಸಿ. ಅದರ ಕೊನೆಯಲ್ಲಿ ರಾಜರ ಸ್ವಂತ ಕೈಬರಹದ ಸಾಲು: 'ಸಾಹೇಬರು (ರೆಸಿಡೆಂಟ್) ದಂಗೆ ಅಡಗಿಸಲು ಈ ಕ್ರಮಗಳನ್ನು ಬಲವಾಗಿ ಶಿಫಾರಸು ಮಾಡುತ್ತಾರೆ, ಅವರೂ ಇದೇ ಆಜ್ಞೆ ಕೊಟ್ಟಿದ್ದಾರೆ.'",
+      "en": "The next day's instructions (22 December) to the Faujdar of Bangalore said to hang one or two leaders of the assemblies in each taluk and to fire on them if they resisted. They end with a line in the Rajah's own hand: 'The gentleman strongly recommends the adoption of these measures for putting down the insurrection, and has given the same orders.'"
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 110, p. 42",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "The gentleman strongly recommends the adoption of these measures for putting down the insurrection, and has given the same orders."
+  },
+  {
+    "id": "f-king-rough",
+    "text": {
+      "kn": "ರಾಜರೂ ಕಠಿಣ ಕ್ರಮಗಳಿಗೆ ಆಜ್ಞೆ ಕೊಟ್ಟಿದ್ದರು: ೧೮೩೦ರ ನವೆಂಬರ್ ೧೦ ಮತ್ತು ೨೧ರ ಪತ್ರಗಳಲ್ಲಿ ಕಂದಾಯ ತಡೆದು ಅಮಲ್ದಾರರ ವಿರುದ್ಧ ದಂಗೆಯೆದ್ದವರನ್ನು ಹುಡುಕಿ ಗಲ್ಲಿಗೇರಿಸಲು ಬೆಂಗಳೂರು, ಚಿತ್ರದುರ್ಗ, ನಗರದ ಫೌಜದಾರರಿಗೆ ಹೇಳಿದರು; ತಾವು ಅದನ್ನು ವಿರೋಧಿಸಿದ್ದೆವು ಎಂದು ಹಲವು ಅಧಿಕಾರಿಗಳು ಸಮಿತಿಗೆ ಹೇಳಿದರು. ರೆಸಿಡೆಂಟ್‌ಗೆ ತಿಳಿಯದಂತೆ ರಾಜರು ಅಧಿಕಾರಿಗಳಿಗೆ ಗಲ್ಲಿಗೇರಿಸುವ ವಿವೇಚನಾಧಿಕಾರ ಕೊಟ್ಟಿದ್ದರು, ಅದು ತಿಳಿದಾಗ ತಾನು ಬಲವಾಗಿ ಆಕ್ಷೇಪಿಸಿದೆ ಎಂದು ರೆಸಿಡೆಂಟ್ ಹೇಳಿದ. ೧೮೩೦ರ ಡಿಸೆಂಬರ್ ಕೊನೆಯಿಂದ ರಾಜರ ಆಜ್ಞೆಗಳು ಅಧಿಕಾರಿಗಳಿಗೆ ಗಲ್ಲಿಗೇರಿಸುವ ಮಿತಿಯಿಲ್ಲದ ಅಧಿಕಾರ ಕೊಟ್ಟವು ಎಂದು ಸಮಿತಿ ಬರೆಯಿತು: 'ಮರಣಕ್ಕೆ ಅರ್ಹರಾದವರನ್ನು ತಕ್ಷಣ ಗಲ್ಲಿಗೇರಿಸಬೇಕು' (ಪ್ಯಾರಾ ೧೧೭).",
+      "en": "The Rajah had also ordered harsh measures: in letters of 10 and 21 November 1830 he told the Faujdars of Bangalore, Chitaldurga and Nagar to find and hang rebels who withheld rent or rose against the Amildars; several officers told the committee they had opposed these orders. The Resident said the Rajah had given officers discretionary power to hang without his knowledge, and that he strongly remonstrated when he found out. The committee wrote that from the end of December 1830 the Rajah's orders gave officers unlimited authority to hang: 'Those who are deserving of death should be hanged immediately' (para 117)."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, pp. 46, 50; Report on the Insurrection in Mysore (1833), para 118, p. 44; Report para 117, p. 44",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "The Rajah gave orders to use rough methods. Later, when witnessing before the Committee, several of the officers said, they had strongly opposed to these orders.",
+    "disputed": {
+      "kn": "ರಾಜರ ಕಡೆಯ ಕೆಲವು ಸಾಕ್ಷಿಗಳೇ, ಮೊದಲು ಹೆಚ್ಚು ಕಠಿಣ ಕ್ರಮಕ್ಕೆ ಒತ್ತಾಯಿಸಿದವರು ದಿವಾನರು, ರಾಜರು ಅವರನ್ನು ರೆಸಿಡೆಂಟ್ ಬಳಿಗೆ ಕಳಿಸಿದರು ಎಂದು ಹೇಳಿದರು (ಪ್ಯಾರಾ ೧೦೩).",
+      "en": "Some of the king's own witnesses said the Dewan first urged harsher measures and was sent by the Rajah to the Resident (para 103)."
+    }
+  },
+  {
+    "id": "f-annappa",
+    "text": {
+      "kn": "ದಂಗೆಕಾರರ ಜೊತೆ ದಕ್ಷಿಣ ಮರಾಠ ನಾಡಿನಿಂದ ಬೂದಿ ಬಸವಪ್ಪ ಕರೆಸಿದ ಶಸ್ತ್ರಧಾರಿಗಳು ಸೇರಿದರು. ನಗರದ ಹೊಸ ಫೌಜದಾರ, ಮೈಸೂರು ಕುದುರೆ ದಂಡಿನ ಅಣ್ಣಪ್ಪ, ಆರು ವಾರ ಹೋರಾಡಿ ಅನಂತಪುರದ ಕೋಟೆಯಲ್ಲಿ ಮುತ್ತಿಗೆಗೆ ಸಿಕ್ಕ; ಹಸಿವಿನಿಂದ ಸಾಯುವ ಬದಲು 'ಹೋಗಿ ಹೋರಾಡೋಣ, ಸೈನಿಕರಂತೆ ಸಾಯೋಣ' ಎಂದು ಹೊರಗೆ ನುಗ್ಗಿ ಹದಿನೈದು ಮೈಲಿ ಹೋರಾಡುತ್ತ ಕಂಪನಿಯ ನಾಡಿನ ಮಾಸೂರು ತಲುಪಿದ.",
+      "en": "The rebels were joined by armed levies from the Southern Maratha country raised by Budi Basavappa. Annappa of the Mysore Horse, the new Faujdar of Nagar, fought for six weeks, was besieged in Anantapur fort, and rather than starve told his men 'let us go and fight, and die like soldiers'; they fought their way fifteen miles to Masur in Company territory."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, p. 427; Report on the Insurrection in Mysore (1833), paras 121–124, p. 45",
+    "url": "https://archive.org/details/mysoreagazettee03ricegoog",
+    "quote": "Rather than die in this way of starvation, let us go and fight, and die like soldiers."
+  },
+  {
+    "id": "f-casamaijor-drastic",
+    "text": {
+      "kn": "ಬ್ರಿಟಿಷ್ ರೆಸಿಡೆಂಟ್ ಕಾಸಮೇಜರ್ ದಂಗೆಯ ನಾಡಿನಲ್ಲಿ ಸಂಚರಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ದಂಗೆ ಕಂಪನಿಯ ನಾಡಿಗೂ ಹಬ್ಬಬಹುದು ಎಂದು ನೇಣು, ಚಾಟಿಯೇಟು, ದಂಡ, ಸೆರೆಯಂತಹ ಕಠಿಣ ಕ್ರಮಗಳಿಗೆ ಒತ್ತಾಯಿಸಿದ. ಸೈನಿಕ ಕಾನೂನು ಜಾರಿಯಾಯಿತು; ನಗರ ವಿಭಾಗದ ಸೈನಿಕ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ರೆಸಿಡೆಂಟ್ ಸ್ವತಃ ನಡೆಸಿದ, ಅಭಯಪತ್ರ (ಕೌಲ್) ತನ್ನ ಹೆಸರಿನಲ್ಲೇ ಕೊಟ್ಟ. ಇದು ಹೊನ್ನಾಳಿಯ ದಾಳಿಯ ನಂತರ: ಪರಿಸ್ಥಿತಿ ಗಂಭೀರವಾದಾಗ ದಂಗೆ ಅಡಗಿಸಲು ಕಂಪನಿಯ ಇಡೀ ಸಹಾಯಕ ಸೈನ್ಯವನ್ನು ಬಳಸಲಾಯಿತು.",
+      "en": "The British Resident Casamaijor toured the disturbed area and urged drastic measures such as hanging, whipping, fining and confinement, lest the insurrection spread to the Company's territories. Martial law was enforced; the Resident personally directed the military operations in the Nagar Division and issued the cowl (amnesty) in his own name. This came after the storming of Honnali: the situation being now serious, the entire Subsidiary Force was employed to quell the upsurge."
+    },
+    "tier": "scholarship",
+    "source": "Shimoga District Gazetteer 1975, p. 69, citing M. Shama Rao, Modern Mysore vol. I (1936), p. 427",
+    "url": "https://archive.org/details/dli.csl.3220",
+    "quote": "the situation being now serious, the entire Subsidiary Force was employed to quell the upsurge … urged that drastic measures such as hanging, whipping, fining and confinement should be resorted to"
+  },
+  {
+    "id": "f-rochfort",
+    "text": {
+      "kn": "ರೆಸಿಡೆಂಟ್‌ನ ಅಂಗರಕ್ಷಕ ಪಡೆಯ ಲೆಫ್ಟಿನೆಂಟ್ ರಾಕ್‌ಫರ್ಟ್ ಮೈಸೂರು ಸೈನ್ಯದ ನಾಯಕತ್ವ ವಹಿಸಿ ಮಾರ್ಚ್ ೩ರಂದು ಕಮಂದುರ್ಗವನ್ನು ಹಿಡಿದ; ಶಿವಮೊಗ್ಗಕ್ಕೆ ಹೋಗಿ, ದಂಗೆಕಾರರ ದೊಡ್ಡ ಗುಂಪು ಹೊನ್ನಾಳಿಯನ್ನು ಹಿಡಿದಿದೆ ಎಂದು ಕೇಳಿ, ಅಲ್ಲಿಗೆ ಹೋಗಿ ೧೮೩೧ರ ಮಾರ್ಚ್ ೧೨ರಂದು ದಾಳಿ ಮಾಡಿ ಗೆದ್ದ. ಅದಕ್ಕೂ ಮೊದಲು ಮೈಸೂರು ಸರ್ಕಾರ ಬ್ರಿಟಿಷ್ ನೆರವು ಕೇಳಿತ್ತು, ಹರಿಹರದಿಂದ ಒಂದು ರೆಜಿಮೆಂಟ್ ಹೊರಟಿತ್ತು.",
+      "en": "Lieutenant Rochfort of the Resident's escort took command of the Mysore troops and captured Kamandurga on 3 March; marching to Shimoga and hearing that a large body of insurgents had taken Honnali, he went there and took it by assault on 12 March 1831. Before this, British aid had been applied for, and a regiment started from Harihar."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, pp. 427–428",
+    "url": "https://archive.org/details/mysoreagazettee03ricegoog",
+    "quote": "British aid was now applied for, and a regiment started from Harihar. … Lieut. Rochfort, of the Resident's escort, taking command of the Mysore troops"
+  },
+  {
+    "id": "f-honnali-storm",
+    "text": {
+      "kn": "ರಾಕ್‌ಫರ್ಟ್ ಮತ್ತು ದಿವಾನರು ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಅಣ್ಣಪ್ಪ ಮತ್ತು ಕಾಲಾಳಿನ ದಂಡನಾಯಕ ಸೈಯದ್ ಸಾಲಾರ್ ಜೊತೆ ಸೇರಿ ಹೊನ್ನಾಳಿಗೆ ಹೋದರು. ಅಲ್ಲಿ ಕೋಟೆಯನ್ನೂ ಗುಡಿಯನ್ನೂ ದಂಗೆಕಾರರು ಹಿಡಿದಿದ್ದರು. ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ವಿಫಲ ಮಾತುಕತೆಯ ನಂತರ ಮಾರ್ಚ್ ೧೨ರಂದು ದಾಳಿ ಮಾಡಿ ೧೮೦ ದಂಗೆಕಾರರನ್ನು ಸೆರೆ ಹಿಡಿದರು.",
+      "en": "Rochfort and the Dewan joined Annappa and the infantry commander Syed Salar at Shimoga and went to Honnali, where they found the fort and the temple occupied by rebels. After short and unsuccessful negotiations they stormed the fortifications on 12 March and took 180 rebels."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, pp. 53–54, from the 1833 Committee papers",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "In Honelly they found the fort and the temple occupied by rebels.",
+    "disputed": {
+      "kn": "ಆ ಗುಡಿಯ ಹೆಸರು ಯಾವ ಮೂಲದಲ್ಲೂ ಇಲ್ಲ. ಹೊನ್ನಾಳಿ ಪಟ್ಟಣದಲ್ಲಿ ಮಲ್ಲಿಕಾರ್ಜುನನ ಹಳೆಯ ಗುಡಿ ಇದೆ (೧೦೫೫), ಆದರೆ ಅದೇ ಆ ಗುಡಿ ಎನ್ನಲು ಆಧಾರವಿಲ್ಲ; ಅದು ಮಾರಿಕೊಪ್ಪದ ಹಳದಮ್ಮನ ಗುಡಿ ಎಂಬುದಕ್ಕೂ ಆಧಾರವಿಲ್ಲ. ದಾಳಿಯ ವಿವರ (ಪ್ಯಾರಾ ೧೨೬–೧೨೮) ನಮ್ಮ ವರದಿಯ ಪ್ರತಿಯಲ್ಲಿ ಓದಲಾಗಲಿಲ್ಲ.",
+      "en": "No source names the temple. Honnali town has an old Mallikarjuna temple (1055), but nothing says it was this one, and nothing links it to Marikoppa's Haladamma shrine. The Report's account of the assault (paras 126–128) could not be read in our copy."
+    }
+  },
+  {
+    "id": "f-honnali-fort",
+    "text": {
+      "kn": "ಹೊನ್ನಾಳಿಯ ಹಳೆಯ ಊರು ತುಂಗಭದ್ರೆಯ ಎಡದಂಡೆಗೆ ಹತ್ತಿರ ಹರಡಿದೆ; ಅದರಲ್ಲಿ ಸುಮಾರು ಉದ್ದ ಚೌಕಾಕಾರದ ಹಾಳು ಕೋಟೆಗೋಡೆ, ಸುತ್ತ ಕಂದಕ ಇತ್ತು. ನದಿಯ ಬಳಿಯ ಪೂರ್ವ ಬಾಗಿಲು ಗಾರೆಯಿಲ್ಲದೆ ಒರಟು ಕಲ್ಲಿನಿಂದ ಕಟ್ಟಿದ್ದು, ಮೊನಚು ಕಮಾನಿನದು; ಪಕ್ಕದಲ್ಲಿ ಫಿರಂಗಿಯ ಕಟ್ಟೆಯಿರುವ ದುಂಡು ಬುರುಜು.",
+      "en": "Old Honnali extends close to the left bank of the Tungabhadra and has a ruined fort wall roughly oblong in shape, with a moat that ran around it. The east gate near the river is built of rough stones without mortar and has a pointed arch; beside it is a round bastion with a cannon platform."
+    },
+    "tier": "scholarship",
+    "source": "Shimoga District Gazetteer 1975, Places of Interest, p. 642",
+    "url": "https://archive.org/details/dli.csl.3220",
+    "quote": "The old town, which extends close upon the left bank of the Tungabhadra has a ruined fort-wall roughly oblong in shape. A moat ran around it.",
+    "disputed": {
+      "kn": "ಇದು ೧೯೭೫ರಲ್ಲಿ ಉಳಿದ ಅವಶೇಷಗಳ ವರ್ಣನೆ; ೧೮೩೧ರಲ್ಲಿ ಕೋಟೆ ಹೇಗಿತ್ತು ಎಂಬ ವಿವರ ನಮ್ಮ ಮೂಲಗಳಲ್ಲಿ ಇಲ್ಲ.",
+      "en": "This describes the remains as they stood in 1975; our sources do not describe the fort as it was in 1831."
+    }
+  },
+  {
+    "id": "f-99",
+    "text": {
+      "kn": "೧೮೦ ಸೆರೆಯಾಳುಗಳಲ್ಲಿ ತೊಂಬತ್ತೊಂಬತ್ತು ಜನರನ್ನು ಹೊನ್ನಾಳಿಯಲ್ಲೂ ಶಿಕಾರಿಪುರದ ಕಡೆಯ ದಾರಿಯಲ್ಲೂ ಗಲ್ಲಿಗೇರಿಸಲಾಯಿತು. ದಿವಾನರ ದಿನಚರಿಯಲ್ಲಿ ೧೮೩೦ರ ಡಿಸೆಂಬರ್‌ನಿಂದ ೧೮೩೧ರ ಆಗಸ್ಟ್‌ವರೆಗೆ ೧೬೪ ಗಲ್ಲು ದಾಖಲಾಗಿದೆ; ಎಲ್ಲ ಸಾಕ್ಷ್ಯ ಸೇರಿಸಿದರೆ ಸಂಖ್ಯೆ ೨೪೦ಕ್ಕೂ ಮೀರಿತು ಎಂದು ಸಮಿತಿ ಅಂದಾಜಿಸಿತು.",
+      "en": "Of the 180 prisoners, ninety-nine were hanged in Honnali and on the road towards Shikaripur. The Dewan's diary records 164 hangings between December 1830 and August 1831; counting all the evidence, the committee thought the number exceeded 240."
+    },
+    "tier": "scholarship",
+    "source": "Lind 2004, p. 54; Report on the Insurrection in Mysore (1833), para 206, p. 72",
+    "url": "https://web.archive.org/web/20230307203515/https://www.duo.uio.no/bitstream/handle/10852/23415/18305.pdf",
+    "quote": "99 persons were later hanged in Honelly and on the road towards Shirkarpoor."
+  },
+  {
+    "id": "f-who-ordered",
+    "text": {
+      "kn": "ಹೊನ್ನಾಳಿಯ ಗಲ್ಲಿನ ಆಜ್ಞೆ ಯಾರದು ಎಂಬುದಕ್ಕೆ ಎಲ್ಲರೂ ಬೇರೆ ಬೇರೆ ಉತ್ತರ ಕೊಟ್ಟರು. ಕಾಲಾಳಿನ ದಂಡನಾಯಕ ಸೈಯದ್ ಸಾಲಾರ್ ಮೊದಲು ರಾಕ್‌ಫರ್ಟ್‌ನ ಹೆಸರು ಹೇಳಿದ; ಹೊನ್ನಾಳಿ ಬಿಟ್ಟು ಶಿವಮೊಗ್ಗಕ್ಕೆ ಹೊರಡುವ ಮುನ್ನ ದಿವಾನರೇ ಆಜ್ಞೆ ಕೊಟ್ಟರು ಎಂದು ಅಣ್ಣಪ್ಪ ಹೇಳಿದ; ದಿವಾನರು ಅಣ್ಣಪ್ಪನ ಮೇಲೆ ಹೊರಿಸಿದರು; ತನಗೆ ಅಧಿಕಾರವಿರಲಿಲ್ಲ, ರೆಸಿಡೆಂಟ್‌ನ ಸೂಚನೆಯಂತೆ ಸೆರೆಯಾಳುಗಳನ್ನು ಮೈಸೂರಿನ ಸಿವಿಲ್ ಅಧಿಕಾರಿಗೆ ಒಪ್ಪಿಸಿದೆ ಎಂದು ರಾಕ್‌ಫರ್ಟ್ ಹೇಳಿದ. ಆಜ್ಞೆ ದಿವಾನರದು ಎಂದು ಸಮಿತಿ ತೀರ್ಮಾನಿಸಿತು. ಬ್ರಿಟಿಷ್ ಅಧಿಕಾರಿ ಹಾಜರಿದ್ದಾಗ ಮೈಸೂರಿನ ಅಧಿಕಾರಿಗಳು ಅವನೇ ಮುಖ್ಯಸ್ಥ ಎಂದು ಭಾವಿಸುತ್ತಿದ್ದರು ಎಂದು ಲಿಂಡ್ ಬರೆಯುತ್ತಾರೆ.",
+      "en": "Everyone gave a different answer to who ordered the Honnali hangings. The infantry commander Syed Salar first named Rochfort; Annappa swore the Dewan gave the order before leaving Honnali for Shimoga; the Dewan blamed Annappa; Rochfort said he had no authority and had handed the prisoners to the Mysore civil authority as the Resident instructed. The committee concluded the Dewan gave the order. Lind writes that when a British officer was present, the Mysore officers felt he was in charge."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), paras 129–133, pp. 48–49 (page image raw/images/report-insurrection-1833-p48-honelly-executions.jpg); Lind 2004, pp. 53–54",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "seems to us to confirm Annappah's statement that the orders were given by the Dewan"
+  },
+  {
+    "id": "f-king-denial",
+    "text": {
+      "kn": "ಹೊನ್ನಾಳಿಯ ಸುದ್ದಿ ಬಂದಾಗ ರೆಸಿಡೆಂಟ್ ತಕ್ಷಣ ದರ್ಬಾರಿಗೆ ಹೋಗಿ ಈ ಅನಗತ್ಯ ಕ್ರೌರ್ಯವನ್ನು ಖಂಡಿಸಿದ. ದಿವಾನರಿಗಾಗಲೀ ಅಣ್ಣಪ್ಪನಿಗಾಗಲೀ ಮರಣ ದಂಡನೆಯ ಅಧಿಕಾರ ಕೊಟ್ಟಿಲ್ಲ ಎಂದು ರಾಜರು ಬಿಸಿಯಾಗಿ ನಿರಾಕರಿಸಿದರು; ರೆಸಿಡೆಂಟ್ ಎದುರೇ ಅಣ್ಣಪ್ಪನಿಗೆ ಛೀಮಾರಿಯ ಪತ್ರ ಬರೆಸಿದರು. ಆ ಪತ್ರಗಳು ಇಷ್ಟೊಂದು 'ಬಡಪಾಯಿಗಳನ್ನು' ಗಲ್ಲಿಗೇರಿಸಿದ ಕಠಿಣತೆಯನ್ನು ಖಂಡಿಸಿ, ಇನ್ನು ಮುಂದೆ ರಾಜರ ಅಪ್ಪಣೆ ಇಲ್ಲದೆ ಮರಣ ದಂಡನೆ ಬೇಡ ಎನ್ನುತ್ತವೆ.",
+      "en": "When news of Honnali came, the Resident went at once to the durbar and condemned the unnecessary severity. The Rajah warmly denied that the Dewan or Annappa had any authority from him to inflict death, and in the Resident's presence dictated a reproof to Annappa. The letters condemn the severity of executing so many 'poor persons' and order that no capital sentence be carried out in future without his sanction."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), paras 134–135, p. 49; Lind 2004, p. 54",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "he warmly denied that either the Dewan or Annappah had received authority from him to inflict the punishment of death",
+    "disputed": {
+      "kn": "ರೆಸಿಡೆಂಟ್‌ಗೆ ಕೊಟ್ಟ ಪ್ರತಿಗಳಿಗೂ ದಾಖಲೆಯಲ್ಲಿರುವ ಪತ್ರಗಳಿಗೂ ದಿನಾಂಕ ಮತ್ತು ಒಕ್ಕಣೆಯಲ್ಲಿ ವ್ಯತ್ಯಾಸವಿದೆ ಎಂದು ಸಮಿತಿ ಗಮನಿಸಿತು; ಆ ಪತ್ರಗಳು ನಿಜಕ್ಕೂ ಆಗ ಬರೆದವೇ ಎಂದು ಅದು ಅನುಮಾನಿಸಿತು.",
+      "en": "The committee noted discrepancies in date and wording between the letters on record and the copies given to the Resident, and doubted that the letters were written at the time."
+    }
+  },
+  {
+    "id": "f-strangers",
+    "text": {
+      "kn": "ಹೊನ್ನಾಳಿಯಲ್ಲಿ ಗಲ್ಲಿಗೇರಿದವರಲ್ಲಿ ಯಾರೂ ರೈತರಲ್ಲ, ಮೈಸೂರು ನಾಡಿನವರೂ ಅಲ್ಲ; ಸಂಬಳ ಮತ್ತು ಲೂಟಿಗಾಗಿ ಪಾಳೆಯಗಾರರ ಧ್ವಜ ಸೇರಿದ್ದ ದಕ್ಷಿಣ ಮರಾಠ ನಾಡಿನ ಹೊರಗಿನವರು ಎಂದು ಸಾಕ್ಷ್ಯದಲ್ಲಿ ಹೇಳಲಾಗಿದೆ.",
+      "en": "It is stated in the evidence that none of those executed at Honnali were ryots or even natives of Mysore, but strangers from the Southern Maratha country who had joined the Poligars for pay and plunder."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), para 136, p. 49",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "none of the persons executed at Honelly were ryots, or indeed natives of the Mysore country",
+    "disputed": {
+      "kn": "ಈ ಮಾತು ಯಾರು ಹೇಳಿದರು ಎಂದು ವರದಿ ತಿಳಿಸುವುದಿಲ್ಲ; ಗಲ್ಲಿಗೇರಿದವರ ಹೆಸರುಗಳು ನಮ್ಮ ಮೂಲಗಳಲ್ಲಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಇದನ್ನು ಪರೀಕ್ಷಿಸಲು ಆಗುವುದಿಲ್ಲ.",
+      "en": "The Report does not say who gave this evidence, and our sources give no names of the men hanged, so it cannot be checked."
+    }
+  },
+  {
+    "id": "f-nagar-dead",
+    "text": {
+      "kn": "ಮಾರ್ಚ್ ೨೬ರಂದು ಮೈಸೂರು ಸೈನ್ಯ ನಗರ (ಬಿದನೂರು) ತಲುಪಿದಾಗ ದಂಗೆಕಾರರು ಹಿಂದಿನ ರಾತ್ರಿಯೇ ಊರು ಬಿಟ್ಟಿದ್ದರು; ಹೋಗುವ ಮುನ್ನ ತಾವು ಸೆರೆ ಹಿಡಿದಿದ್ದ ಇಪ್ಪತ್ತಕ್ಕೂ ಹೆಚ್ಚು ಜನರನ್ನು, ಮೈಸೂರು ಸರ್ಕಾರದ ನೌಕರರು ಮತ್ತು ಇತರರನ್ನು, ಕೊಂದು ಹೋಗಿದ್ದರು.",
+      "en": "When the Mysore troops reached Nagar (Bidanur) on 26 March the rebels had left the night before, having first put to death more than twenty persons they had seized, public servants of the Mysore Government and others."
+    },
+    "tier": "scholarship",
+    "source": "Report on the Insurrection in Mysore (1833), paras 137–138, pp. 49–50; Lind 2004, p. 55",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "they had first put to death more than twenty persons"
+  },
+  {
+    "id": "f-takeover",
+    "text": {
+      "kn": "ದುರಾಡಳಿತದ ಆರೋಪದ ಮೇಲೆ ಗವರ್ನರ್ ಜನರಲ್ ಬೆಂಟಿಂಕ್ ಮೈಸೂರಿನ ಸಂಪೂರ್ಣ ಆಡಳಿತವನ್ನು ಬ್ರಿಟಿಷ್ ಅಧಿಕಾರಿಗಳ ಕೈಗೆ ವರ್ಗಾಯಿಸಲು ನಿರ್ಧರಿಸಿದ. ರಾಜರು ೧೮೩೧ರ ಅಕ್ಟೋಬರ್ ೧೯ರಂದು ಆಡಳಿತವನ್ನು ಕಂಪನಿಗೆ ಒಪ್ಪಿಸಿ ಮೈಸೂರಿನ ತಮ್ಮ ಅರಮನೆಯಲ್ಲೇ ವಾಸ ಮುಂದುವರಿಸಿದರು. ಬ್ರಿಟಿಷ್ ಕಮಿಷನರ್ ಐವತ್ತು ವರ್ಷ, ೧೮೮೧ರವರೆಗೆ, ಮೈಸೂರನ್ನು ಆಳಿದ.",
+      "en": "On charges of maladministration, Governor-General Bentinck decided to transfer the entire administration of Mysore into the hands of British officers. The Rajah surrendered the government to the Company on 19 October 1831 and continued to live in his palace at Mysore. A British Commissioner ruled the State for fifty years, until 1881."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, pp. 428–429; Lind 2004, p. 19; Shimoga District Gazetteer 1975, p. 70",
+    "url": "https://archive.org/details/mysoreagazettee03ricegoog",
+    "quote": "it will be necessary to transfer the entire administration of the country into the hands of British officers",
+    "disputed": {
+      "kn": "೧೯೭೫ರ ಗೆಜೆಟಿಯರ್ ಇದನ್ನು 'ಆಪಾದಿತ ದುರಾಡಳಿತದ ಆರೋಪದ ಮೇಲೆ' ರಾಜರ ಅಧಿಕಾರ ಕಿತ್ತುಕೊಂಡದ್ದು ಎನ್ನುತ್ತದೆ; ಬ್ರಿಟಿಷ್ ಮೂಲಗಳು ರಾಜರ ಆಡಳಿತವನ್ನೇ ದಂಗೆಗೆ ಕಾರಣ ಎನ್ನುತ್ತವೆ.",
+      "en": "The 1975 Gazetteer calls it depriving the Maharaja of his powers 'on charges of alleged maladministration'; the British sources blame his government for the rising."
+    }
+  },
+  {
+    "id": "f-committee",
+    "text": {
+      "kn": "ದಂಗೆಯ 'ಮೂಲ, ಬೆಳವಣಿಗೆ ಮತ್ತು ದಮನ'ವನ್ನು ವಿಚಾರಿಸಲು ಗವರ್ನರ್ ಜನರಲ್ ನೇಮಿಸಿದ ಸಮಿತಿ (ಮೇಜರ್ ಜನರಲ್ ಹಾಕರ್, ಕರ್ನಲ್ ಮಾರಿಸನ್, ಜೆ. ಎಂ. ಮೆಕ್‌ಲಿಯಾಡ್, ಲೆಫ್ಟಿನೆಂಟ್ ಕರ್ನಲ್ ಮಾರ್ಕ್ ಕಬ್ಬನ್) ತನ್ನ ವರದಿಯನ್ನು ೧೮೩೩ರ ಡಿಸೆಂಬರ್ ೧೨ರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸಲ್ಲಿಸಿತು. ಈ ಕಥೆಯ ಮುಖ್ಯ ದಾಖಲೆ ಅದೇ.",
+      "en": "The committee appointed by the Governor-General to inquire into the 'origin, progress and suppression' of the disturbances (Major-General Hawker, Colonel Morison, J. M. Macleod and Lt-Col. Mark Cubbon) submitted its report at Bangalore on 12 December 1833. It is this story's main record."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, p. 428 and n.; Report on the Insurrection in Mysore (1833), title page",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127086",
+    "quote": "origin, progress and suppression of the recent disturbances in Mysore"
+  },
+  {
+    "id": "f-surjappa",
+    "text": {
+      "kn": "ಕಂಪನಿಯ ನೇರ ಆಳ್ವಿಕೆ ಶುರುವಾದ ಮೇಲೂ ಹೋರಾಟ ನಿಲ್ಲಲಿಲ್ಲ: ಹಿರಿಯ ಕಮಿಷನರ್ ಬ್ರಿಗ್ಸ್ ೧೮೩೨ರ ಫೆಬ್ರವರಿಯಲ್ಲಿ ಶಿವಮೊಗ್ಗದಿಂದ ಘೋಷಣೆ ಹೊರಡಿಸಿದ, ನಗರವನ್ನು ೧೮೩೨ರ ಜೂನ್‌ನಲ್ಲಿ ಹಿಡಿಯಲಾಯಿತು. ೧೮೩೩ರ ನಂತರ ಬೂದಿ ಬಸವಪ್ಪನ ಸುದ್ದಿಯೇ ಇಲ್ಲ. ಹೋರಾಟ ಮುಂದುವರಿಸಿದ ತರೀಕೆರೆಯ ಹಳೆಯ ಪಾಳೆಯಗಾರರ ವಂಶದ ಸರ್ಜಪ್ಪ ನಾಯಕನನ್ನು ಹಿಡಿದು ೧೮೩೪ರಲ್ಲಿ ಗಲ್ಲಿಗೇರಿಸಲಾಯಿತು.",
+      "en": "The struggle did not stop with direct Company rule: Senior Commissioner Briggs issued a proclamation from Shimoga in February 1832, and Nagar was occupied in June 1832. After 1833 nothing more is heard of Budi Basavappa. Surjappa Naik, a descendant of the old Tarikere chiefs who tried to continue the fight, was captured and hanged in 1834."
+    },
+    "tier": "scholarship",
+    "source": "Shimoga District Gazetteer 1975, p. 69",
+    "url": "https://archive.org/details/dli.csl.3220",
+    "quote": "Surjappa Naik, a descendant of the old Tarikere chiefs, who tried to continue the fight, was captured and hanged in 1834."
+  },
+  {
+    "id": "f-vidurashwatha",
+    "text": {
+      "kn": "೧೯೩೮ರ ಏಪ್ರಿಲ್ ೨೫ರಂದು ಆಗಿನ ಕೋಲಾರ ಜಿಲ್ಲೆಯ (ಈಗ ಗೌರಿಬಿದನೂರು ತಾಲೂಕು) ವಿದುರಾಶ್ವತ್ಥದಲ್ಲಿ ಧ್ವಜ ಸತ್ಯಾಗ್ರಹಕ್ಕೆ ಸೇರಿದ್ದ ಜನರ ಮೇಲೆ ಮೈಸೂರು ಸಂಸ್ಥಾನದ ಪೊಲೀಸರು ಗುಂಡು ಹಾರಿಸಿದರು. ಇದನ್ನು ದಕ್ಷಿಣದ ಅಥವಾ ಕರ್ನಾಟಕದ ಜಲಿಯನ್‌ವಾಲಾ ಬಾಗ್ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಅದು ಬೇರೆ ಘಟನೆ, ಮುಂದಿನ ಪುಸ್ತಕದ ಕಥೆ.",
+      "en": "On 25 April 1938, at Vidurashwatha (then Kolar district, now Gauribidanur taluk), Mysore State police fired on a crowd gathered for a flag satyagraha. It is called the Jallianwala Bagh of the South, or of Karnataka. That is a different event, the subject of a later book."
+    },
+    "tier": "scholarship",
+    "source": "The Hindu, K.V. Aditya Bharadwaj, 'Vidurashwatha firing changed course of freedom struggle in Mysore', 14 Aug 2022; Govt of Mysore, Disturbances at Viduraswatha, 1938: Report of the Committee of Enquiry",
+    "url": "https://www.thehindu.com/news/national/karnataka/vidurashwatha-firing-changed-course-of-freedom-struggle-in-mysore/article65768597.ece",
+    "quote": "violently suppressed in the Mysore kingdom under the rule of Krishnaraja Wadiyar IV and Sir Mirza Ismail as the Diwan"
+  },
+  {
+    "id": "f-subsidiary",
+    "text": {
+      "kn": "ಮೈಸೂರು ಕಂಪನಿಯೊಂದಿಗೆ ಸಹಾಯಕ ಸೈನ್ಯ ಒಪ್ಪಂದದಲ್ಲಿ (subsidiary treaty) ಕಟ್ಟುಬಿದ್ದಿತ್ತು: ಕಂಪನಿ ಆಸ್ಥಾನದಲ್ಲಿ ಒಬ್ಬ ರೆಸಿಡೆಂಟ್ ಮತ್ತು ರಾಜ್ಯದಲ್ಲಿ ಒಂದು ಸಹಾಯಕ ಸೈನ್ಯವನ್ನು ಇಟ್ಟಿತ್ತು; ರಾಜ್ಯದ ಆಡಳಿತ ಕೆಟ್ಟರೆ ಬ್ರಿಟಿಷರು ಮಧ್ಯೆ ಬರಲು ಒಪ್ಪಂದದ ನಾಲ್ಕನೇ ಮತ್ತು ಐದನೇ ವಿಧಿಗಳು ಅವಕಾಶ ಕೊಡುತ್ತಿದ್ದವು.",
+      "en": "Mysore was bound to the Company by a subsidiary treaty; the Company kept a Resident at the court and a subsidiary force in the State, and the treaty's fourth and fifth articles let the British intervene if the State was misgoverned."
+    },
+    "tier": "scholarship",
+    "source": "Rice 1897, vol. I, pp. 425–428 (Munro 1825: 'would justify the Government in acting upon the Fourth Article of the Treaty'; Bentinck: 'the protective character which the British Government holds towards the State of Mysore')",
+    "url": "https://archive.org/details/mysoreagazettee03ricegoog",
+    "quote": "determined upon acting on the fourth and fifth articles of the subsidiary treaty"
+  }
+]
