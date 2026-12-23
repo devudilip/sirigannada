@@ -12,7 +12,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "data": "npm run data:dict && npm run data:books && npm run data:search && npm run data:stories && npm run data:picturebooks && npm run data:children && npm run data:history",
+    "data": "npm run data:dict && npm run data:books && npm run data:search && npm run data:stories && npm run data:picturebooks && npm run data:children && npm run data:history && npm run data:thumbs",
     "data:dict": "tsx scripts/build-dictionary.ts",
     "data:books": "tsx scripts/build-books.ts",
     "data:search": "tsx scripts/build-search.ts",
@@ -23,7 +23,8 @@
     "check:bundle": "tsx scripts/check-bundle.ts",
     "check:assets": "tsx scripts/check-assets.ts",
     "data:children": "node --import tsx scripts/validate-children.ts",
-    "data:history": "node --import tsx scripts/validate-history.ts"
+    "data:history": "node --import tsx scripts/validate-history.ts",
+    "data:thumbs": "tsx scripts/build-thumbs.ts"
   },
   "dependencies": {
     "next": "^16.3.4",
@@ -38,6 +39,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "js-yaml": "^4.1.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.13",
     "typescript": "^5.9.0",

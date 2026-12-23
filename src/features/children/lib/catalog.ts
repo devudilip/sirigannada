@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { readPicturebooksManifest } from "@/features/picturebooks/lib/readManifest";
-import type { ChildStory, HubSection, StoryCollection } from "../types";
+import type { ChildStory, HubSection, ShelfStory, StoryCollection } from "../types";
 
 export { storyUrl } from "./storyUrl";
 
@@ -36,6 +36,11 @@ export function readChildStories(): ChildStory[] {
 /** The adults-only library section (16+), kept out of every children's surface and count. */
 export function readAdultStories(): ChildStory[] {
   return readStories(readCollections().filter(isAdults));
+}
+
+/** The card-sized part of a story: the full text stays on the story's own page. */
+export function shelfStory({ slug, collection, title, teaser, age, image, scenes }: ChildStory): ShelfStory {
+  return { slug, collection, title, teaser, age, image, alt: scenes[0]?.imageAlt ?? title.kn };
 }
 
 export function readAdultCollection(): StoryCollection | undefined {

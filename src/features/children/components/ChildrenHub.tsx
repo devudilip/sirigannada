@@ -8,7 +8,7 @@ import { localiseDigits } from "@/features/library/lib/readPercent";
 import type { StringKey } from "@/lib/i18n";
 import type { HubSection } from "../types";
 import { sectionUrl } from "../lib/sections";
-import { StoryArt } from "./StoryArt";
+import { StoryThumb } from "./StoryThumb";
 
 const HUB_SUMMARIES: Record<string, StringKey> = {
   panchatantra: "childrenHubPanchatantra",
@@ -59,11 +59,7 @@ function SectionCard({ section }: { section: HubSection }) {
     >
       <span className="w-20 shrink-0 sm:w-full">
         {section.story ? (
-          <StoryArt
-            image={section.story.image}
-            panel={0}
-            alt={section.story.alt}
-          />
+          <StoryThumb image={section.story.image} alt={section.story.alt} />
         ) : (
           <CoverFan covers={section.covers} />
         )}

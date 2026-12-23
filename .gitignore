@@ -49,3 +49,7 @@ public/data/stories/manifest.json
 
 # recordings awaiting a recorded licence (GH #80): kept locally, never committed until then
 public/data/stories/*.mp3
+
+# small shelf covers (rebuilt by `npm run data:thumbs`)
+public/stories/**/*-thumb.webp
+public/history/**/*-thumb.webp

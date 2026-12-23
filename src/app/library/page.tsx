@@ -27,7 +27,7 @@ function chitrakatheTile(): ShelfTile | undefined {
     href: ADULT_STORIES_URL,
     title: section.title.kn,
     sub: `${strings.childrenStoryCount.kn.replace("{n}", toKannadaDigits(tales.length))} · ೧೬+`,
-    cover: { kind: "storyboard", image: first.image, alt: first.scenes[0]?.imageAlt ?? first.title.kn },
+    cover: { kind: "picture", image: first.image, alt: first.scenes[0]?.imageAlt ?? first.title.kn },
   };
 }
 

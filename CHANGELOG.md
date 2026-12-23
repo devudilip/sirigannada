@@ -13,6 +13,9 @@ All notable changes to Sirigannada are recorded here. Dates are UTC.
 - Google Analytics 4 is back for visitor counts and countries: page path only (no query string), no custom events, Signals and ad personalisation off. `/privacy` updated to match
 
 ### Fixes
+- Slow phones: a shelf (library, picture books) no longer jumps back to the top when you scroll before it has finished loading
+- Slow phones: story and history shelves load small covers as they come into view, not every full-size picture at once, and story lists no longer carry the text of every story
+- App and offline: on a weak signal a saved page opens after 3 seconds instead of waiting for the network; build files are no longer downloaded again on every open; the offline download starts after the page has loaded
 - ಪದಬಂಧ clues: Kannada grammar slips (ತನಗಿಂತ, ನೇಯ್ದ), clues that gave away their own answer or another answer in the same grid, and English clues that used a rare dictionary sense (ಬಾಳೆ "sea fish", ಲೋಹ "red", ತತ್ವ "the letter ತ")
 
 ### Removed

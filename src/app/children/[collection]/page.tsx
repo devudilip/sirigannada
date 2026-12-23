@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ChildrenSectionHeader } from "@/features/children/components/ChildrenSectionHeader";
 import { ChildrenShelf } from "@/features/children/components/ChildrenShelf";
-import { readChildCollections, readChildStories, readHubSections } from "@/features/children/lib/catalog";
+import { readChildCollections, readChildStories, readHubSections, shelfStory } from "@/features/children/lib/catalog";
 import { PicturebooksHub } from "@/features/picturebooks/components/PicturebooksHub";
 
 type Props = { params: Promise<{ collection: string }> };
@@ -19,7 +19,7 @@ export default async function CollectionPage({ params }: Props) {
   const section = readHubSections().find((s) => s.collection.slug === collection);
   if (!section) notFound();
   if (section.collection.kind === "stories") {
-    return <ChildrenShelf collection={section.collection} stories={readChildStories()} />;
+    return <ChildrenShelf collection={section.collection} stories={readChildStories().filter((s) => s.collection === collection).map(shelfStory)} />;
   }
   return (
     <div className="mx-auto max-w-5xl px-5 pt-8 pb-12">

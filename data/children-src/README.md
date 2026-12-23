@@ -51,6 +51,7 @@ The interface follows the user's locale; the story itself stays explicitly label
 | `<collection>/<story>/image-prompt.txt` | Exact final generation prompt and tool used |
 | `<collection>/<story>/review.json` | Final reviewer decision and exact content/image hashes |
 | `public/stories/<collection>/<story>/storyboard.webp` | Optimized six-panel illustration |
+| `public/stories/<collection>/<story>/storyboard-thumb.webp` | Shelf cover cut from panel 1 by `npm run data:thumbs`; generated, never committed |
 | `src/features/children/types.ts` | Data contract |
 | `src/features/children/lib/catalog.ts` | Automatic story discovery at build time |
 | `scripts/lib/children.ts` | Publication checks |

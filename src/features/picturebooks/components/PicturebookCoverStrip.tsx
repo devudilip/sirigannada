@@ -9,7 +9,7 @@ import Link from "next/link";
 import { VolumeIcon } from "@/components/icons";
 import { useApp } from "@/components/providers/AppProviders";
 import { Skeleton } from "@/components/ui/Card";
-import { StoryArt } from "@/features/children/components/StoryArt";
+import { StoryThumb } from "@/features/children/components/StoryThumb";
 import { bookTitle } from "../lib/display";
 import { usePicturebooksManifest } from "../lib/manifest";
 
@@ -55,12 +55,7 @@ export function PicturebookCoverStrip({
         <li>
           <Link href={lead.href} className="group block">
             <span className="relative block aspect-[5/5] overflow-hidden rounded-md bg-elevated border border-line transition-colors group-hover:border-accent-strong">
-              <StoryArt
-                image={lead.image}
-                panel={0}
-                alt={lead.alt}
-                className="absolute inset-y-0 left-1/2 h-full aspect-square -translate-x-1/2 rounded-none"
-              />
+              <StoryThumb image={lead.image} alt={lead.alt} className="size-full" />
             </span>
             <span
               className="mt-1.5 block break-words font-serif text-base font-semibold leading-snug text-ink"
