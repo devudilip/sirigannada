@@ -4,6 +4,7 @@ import Link from "next/link";
 import { CheckIcon, DownloadIcon } from "@/components/icons";
 import { useApp, useT } from "@/components/providers/AppProviders";
 import { formatEra } from "@/lib/kannada";
+import { thumbUrl } from "@/lib/thumbUrl";
 import type { BookMeta } from "@/lib/types";
 import type { Progress } from "@/features/reader/types";
 import { FORM_KEYS } from "../lib/formKeys";
@@ -17,9 +18,7 @@ const COVER = "aspect-[3/4] w-full rounded-none";
 
 /** How a section box fills its 3:4 cover frame. */
 export type ShelfTileCover =
-  /** Six-panel storyboard; panel 1 is cropped to the frame. */
-  | { kind: "storyboard"; image: string; alt: string }
-  /** A plain picture (a 16:9 story cover), object-fit cover. */
+  /** A story picture (a storyboard or a 16:9 cover): its small shelf copy, object-fit cover. */
   | { kind: "picture"; image: string; alt: string }
   /** No picture yet: the title set in serif on gold. */
   | { kind: "text" };
@@ -75,18 +74,9 @@ export function SectionTile({ tile }: { tile: ShelfTile }) {
   const { cover } = tile;
   return (
     <Link href={tile.href} className={BOX}>
-      {cover.kind === "storyboard" ? (
-        <span
-          role="img"
-          aria-label={cover.alt}
-          lang="kn"
-          className={`block bg-paper bg-no-repeat ${COVER}`}
-          // A square panel filling a 3:4 frame: scale the 2×3 sheet to the frame's height and centre panel 1.
-          style={{ backgroundImage: `url(${cover.image})`, backgroundSize: "266.67% 300%", backgroundPosition: "10% 0%" }}
-        />
-      ) : cover.kind === "picture" ? (
+      {cover.kind === "picture" ? (
         <span className={`block overflow-hidden bg-elevated ${COVER}`}>
-          <img src={cover.image} alt={cover.alt} width={480} height={640} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+          <img src={thumbUrl(cover.image)} alt={cover.alt} width={480} height={640} loading="lazy" decoding="async" className="h-full w-full object-cover" />
         </span>
       ) : (
         <span aria-hidden="true" className={`flex items-center justify-center bg-gold-soft px-3 text-center font-serif text-lg font-bold leading-tight text-ink ${COVER}`} lang="kn">

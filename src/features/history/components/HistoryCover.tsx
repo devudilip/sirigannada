@@ -1,5 +1,7 @@
 "use client";
 
+import { thumbUrl } from "@/lib/thumbUrl";
+
 /**
  * A 16:9 cover frame: the first story's picture when one exists, otherwise the title set in
  * serif on paper, so a series (or the whole box) can be shelved before its first story ships.
@@ -8,7 +10,7 @@ export function HistoryCover({ image, alt, title, className = "" }: { image?: st
   if (image) {
     return (
       <span className={`block overflow-hidden bg-elevated ${className}`}>
-        <img src={image} alt={alt ?? title} width={1280} height={720} loading="lazy" decoding="async" className="aspect-video h-full w-full object-cover" />
+        <img src={thumbUrl(image)} alt={alt ?? title} width={853} height={480} loading="lazy" decoding="async" className="aspect-video h-full w-full object-cover" />
       </span>
     );
   }

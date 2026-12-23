@@ -2,7 +2,11 @@
  * Sirigannada service worker — hand-written, no build step.
  *
  * Strategy:
- *  - App shell (HTML, JS, CSS, fonts, icons): stale-while-revalidate. Fast, and updates in the background.
+ *  - Build files (/_next/static/**): cache-first. Their names carry a content hash, so a cached
+ *    copy is never out of date and asking the network again only costs a slow phone time.
+ *  - Pages: network first, but after NAVIGATION_TIMEOUT_MS a saved copy is shown if everything it
+ *    needs is saved too, so a weak signal does not hold the app on its splash screen.
+ *  - Other shell files (icons, pictures): stale-while-revalidate. Fast, and updates in the background.
  *    Only the core routes (home, dictionary, library, proverbs, games, hubs, offline manager) are
  *    precached at install; every other page is cached the first time it is opened, so recently
  *    visited pages work offline and the rest need the network once.
@@ -16,7 +20,7 @@
  *    with CORS so the stored response is a real 200 and can answer Range requests offline.
  *  - Navigation fallback: if offline and the page is not cached, serve the cached home page.
  */
-const SHELL_CACHE = "sg-shell-v24";
+const SHELL_CACHE = "sg-shell-v25";
 const ASSET_BASE = new URL(self.location.href).searchParams.get("assets") || null;
 const ASSET_ORIGIN = ASSET_BASE ? new URL(ASSET_BASE).origin : null;
 // Keep DATA_CACHE in lockstep with src/lib/cacheNames.ts (enforced by cacheNames.test.ts).
@@ -125,7 +129,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   if (request.mode === "navigate") {
-    event.respondWith(networkFirstWithFallback(request));
+    event.respondWith(networkFirstWithFallback(request, (work) => event.waitUntil(work)));
+    return;
+  }
+  if (url.pathname.startsWith("/_next/static/")) {
+    event.respondWith(cacheFirst(request, SHELL_CACHE));
     return;
   }
   event.respondWith(staleWhileRevalidate(request, SHELL_CACHE));
@@ -172,16 +180,39 @@ async function staleWhileRevalidate(request, cacheName) {
   return hit || refresh;
 }
 
-async function networkFirstWithFallback(request) {
+const NAVIGATION_TIMEOUT_MS = 3000;
+
+async function networkFirstWithFallback(request, keepAlive) {
   const cache = await caches.open(SHELL_CACHE);
   // Pages are static HTML; the query string (e.g. ?q=word) is handled client-side, so cache by path.
   const key = new URL(request.url);
   key.search = "";
-  try {
-    const res = await fetch(request);
+  const network = fetch(request).then((res) => {
     if (res.ok) cache.put(key.href, res.clone());
     return res;
+  });
+  // The page still refreshes for next time when the saved copy wins the race.
+  keepAlive(network.catch(() => undefined));
+  let timer;
+  const slow = new Promise((resolve) => {
+    timer = setTimeout(() => resolve(savedCompletePage(cache, key.href).catch(() => undefined)), NAVIGATION_TIMEOUT_MS);
+  });
+  try {
+    return (await Promise.race([network, slow])) || (await network);
   } catch {
     return (await cache.match(key.href, { ignoreSearch: true })) || (await cache.match("/")) || Response.error();
+  } finally {
+    clearTimeout(timer);
   }
+}
+
+/** A saved page, only if every build file it names is saved too: after a deploy the old files may be gone from the server. */
+async function savedCompletePage(cache, href) {
+  const page = await cache.match(href);
+  if (!page) return undefined;
+  // `noModule` scripts are for browsers too old to run this worker: they are never fetched, so never saved.
+  const html = (await page.clone().text()).replace(/<script\b[^>]*\bnoModule\b[^>]*>/gi, "");
+  const files = new Set(html.match(/\/_next\/static\/[^"'\\\s)]+\.(?:js|css)/g) || []);
+  const saved = await Promise.all([...files].map((file) => cache.match(file)));
+  return saved.every(Boolean) ? page : undefined;
 }

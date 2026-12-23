@@ -34,6 +34,9 @@ export interface ChildStory {
   contentNote: LocalizedText;
 }
 
+/** What a shelf card shows. Shelves are client components, so only this much of each story is sent to the phone. */
+export type ShelfStory = Pick<ChildStory, "slug" | "collection" | "title" | "teaser" | "age" | "image"> & { alt: string };
+
 interface CollectionBase {
   slug: string;
   title: LocalizedText;

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ChildrenShelf } from "@/features/children/components/ChildrenShelf";
-import { readAdultCollection, readAdultStories } from "@/features/children/lib/catalog";
+import { readAdultCollection, readAdultStories, shelfStory } from "@/features/children/lib/catalog";
 import { ADULT_STORIES_URL } from "@/features/children/lib/sections";
 
 export function generateMetadata(): Metadata {
@@ -12,5 +12,5 @@ export function generateMetadata(): Metadata {
 export default function AdultStoriesPage() {
   const collection = readAdultCollection();
   if (!collection) notFound();
-  return <ChildrenShelf collection={collection} stories={readAdultStories()} />;
+  return <ChildrenShelf collection={collection} stories={readAdultStories().map(shelfStory)} />;
 }
