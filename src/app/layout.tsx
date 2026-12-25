@@ -1,31 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Anek_Kannada, Archivo, Noto_Serif_Kannada } from "next/font/google";
 import "@/styles/globals.css";
+import { fontVariables } from "./fonts";
 import { AppProviders } from "@/components/providers/AppProviders";
 import { AppShell } from "@/components/shell/AppShell";
 import { ServiceWorkerRegistrar } from "@/components/pwa/ServiceWorkerRegistrar";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
-
-const anek = Anek_Kannada({
-  subsets: ["kannada", "latin"],
-  variable: "--font-anek",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const archivo = Archivo({
-  subsets: ["latin"],
-  variable: "--font-archivo",
-  display: "swap",
-  weight: ["400", "600", "800"],
-});
-
-const notoSerif = Noto_Serif_Kannada({
-  subsets: ["kannada", "latin"],
-  variable: "--font-noto-serif",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
 
 export const metadata: Metadata = {
   title: { default: "ಸಿರಿಗನ್ನಡ · Sirigannada", template: "%s · ಸಿರಿಗನ್ನಡ" },
@@ -62,7 +41,7 @@ const themeScript = `(function(){try{var t=JSON.parse(localStorage.getItem('sg:t
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="kn" suppressHydrationWarning className={`${anek.variable} ${archivo.variable} ${notoSerif.variable}`}>
+    <html lang="kn" suppressHydrationWarning className={fontVariables}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
