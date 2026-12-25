@@ -2,6 +2,16 @@
 @import "./tokens.css";
 
 /*
+ * Each typeface is one self-hosted file per script (src/app/fonts.ts). latin-ext must come before
+ * latin, whose variable ends in a system fallback that would otherwise catch ā, ḷ, ṇ …
+ */
+:root {
+  --font-anek: var(--font-anek-kannada), var(--font-anek-latin-ext), var(--font-anek-latin);
+  --font-archivo: var(--font-archivo-latin-ext), var(--font-archivo-latin);
+  --font-noto-serif: var(--font-noto-serif-kannada), var(--font-noto-serif-latin-ext), var(--font-noto-serif-latin);
+}
+
+/*
  * Map Sirigannada tokens (--sg-*) onto Tailwind's theme so components use
  * semantic utilities: bg-surface, text-secondary, border-line, rounded-md, font-serif …
  * `inline` keeps the var() reference so dark mode / paper themes switch live.
