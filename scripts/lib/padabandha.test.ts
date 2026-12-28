@@ -108,7 +108,7 @@ describe("generatePuzzle", () => {
 
   it("numbers titles in Kannada digits", () => {
     expect(kannadaDigits(12)).toBe("೧೨");
-    expect(generatePuzzle(WORDS, 3, 12)?.title.kn).toBe("ಪದಬಂಧ · ೧೨");
+    expect(generatePuzzleSet(WORDS, 12)[11]?.title.kn).toBe("ಪದಬಂಧ · ೧೨");
   });
 
   it("trims dictionary definitions to one short sense", () => {
