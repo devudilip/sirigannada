@@ -138,6 +138,20 @@ Every commit needs a DCO sign-off (`git commit -s`); there is no CLA.
 Sources and rights must be checked before importing content. Each work needs provenance covering its text, translation, illustrations and recordings.
 Do not copy code or curated data from another Kannada project.
 
+## ಕೊಡುಗೆದಾರರು · Contributors
+
+ಸಿರಿಗನ್ನಡಕ್ಕೆ ನೆರವಾದ ಎಲ್ಲರಿಗೂ ಧನ್ಯವಾದಗಳು. Thank you to everyone who has helped build Sirigannada.
+
+| Contributor | What they helped with |
+|---|---|
+| [Madhu S Gowda](https://github.com/MadhuS-1605) | Image share cards, continue on another device, faster dictionary search and browse-by-letter, alphabet letter popup, listen-and-pick practice quizzes |
+| [greeshma0x](https://github.com/greeshma0x) | Top navigation, wordmark, More page footer, mobile back button |
+| [0xlisacodes](https://github.com/0xlisacodes) | Proposed and co-authored the navigation and wordmark refresh |
+| [Nithyananda Gowda H G](https://github.com/Gowda1007) | Kannada and English clues for 87 word-game words |
+
+Thanks also to everyone who tested the Android app before release, reviewed Kannada text and reported problems.
+Every merged change is listed in the [commit history](https://github.com/devudilip/sirigannada/graphs/contributors).
+
 ## Development
 
 Next.js static export, React, TypeScript and Tailwind CSS; no application backend.
