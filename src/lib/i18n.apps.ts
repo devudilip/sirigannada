@@ -27,6 +27,11 @@ export const appsStrings = {
     kn: "ಕರ್ನಾಟಕ CET (ಎಂಜಿನಿಯರಿಂಗ್) ತಯಾರಿ: ಅಧ್ಯಾಯವಾರು ಅಭ್ಯಾಸ, ಟಿಪ್ಪಣಿ, ಹಿಂದಿನ ವರ್ಷಗಳ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ಅಣಕು ಪರೀಕ್ಷೆಗಳು. ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ.",
     en: "Karnataka CET (engineering) preparation: chapter-wise practice, notes, past papers, and mock tests. In English.",
   },
+  appsExamTitle: { kn: "ಪರೀಕ್ಷೆ", en: "ಪರೀಕ್ಷೆ · Pareekshe" },
+  appsExamSub: {
+    kn: "ಕರ್ನಾಟಕ FDA, SDA ಮತ್ತು PDO ಪರೀಕ್ಷೆಗಳ ತಯಾರಿ: ಪಾಠಗಳು, ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಹಿಂದಿನ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು. ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ. ಇದು ಸರ್ಕಾರಿ ತಾಣ ಅಲ್ಲ.",
+    en: "Karnataka FDA, SDA, and PDO exam preparation: study chapters, practice questions, and past papers. In Kannada and English. Not a government site.",
+  },
   appsOpen: { kn: "ತೆರೆಯಿರಿ", en: "Open" },
   appsNote: {
     kn: "ಪ್ರತಿ ಆ್ಯಪ್ ತನ್ನದೇ ತಾಣದಲ್ಲಿದೆ: ಅದರ ಸಂಗ್ರಹ, ಆಫ್‌ಲೈನ್ ಸ್ಥಾಪನೆ ಮತ್ತು ಗೌಪ್ಯತಾ ಪುಟ ಪ್ರತ್ಯೇಕ. ಇಲ್ಲಿ ಉಳಿಸಿದ್ದು ಅಲ್ಲಿಗೆ ಹೋಗುವುದಿಲ್ಲ.",

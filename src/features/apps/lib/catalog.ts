@@ -1,7 +1,7 @@
 import type { StringKey } from "@/lib/i18n";
 
 export interface SiblingApp {
-  id: "kcet";
+  id: "kcet" | "exam";
   titleKey: StringKey;
   subKey: StringKey;
   /** Absolute origin of the sibling site: its own subdomain, never a path on this site. */
@@ -17,4 +17,5 @@ export interface SiblingApp {
  */
 export const SIBLING_APPS: readonly SiblingApp[] = [
   { id: "kcet", titleKey: "appsKcetTitle", subKey: "appsKcetSub", href: "https://pu.sirigannada.in/", lang: "en" },
+  { id: "exam", titleKey: "appsExamTitle", subKey: "appsExamSub", href: "https://exam.sirigannada.in/", lang: "kn" },
 ];
