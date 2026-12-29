@@ -1,18 +1,24 @@
 name: Fork PR preview
 
 # Cloudflare Pages only builds preview deployments for branches inside this repository, never for
-# forks. This workflow mirrors a fork PR's head commit to `preview/pr-<N>` so Cloudflare builds it,
-# posts the resulting URL on the PR, keeps it in sync on every push, and deletes the branch when
-# the PR closes.
+# forks. When a maintainer comments `/preview` on a fork PR, this workflow mirrors the PR's head
+# commit to `preview/pr-<N>` so Cloudflare builds it, and posts the resulting URL on the PR.
+# Comment `/preview` again after a new push. A daily run deletes the branches of closed PRs.
 #
-# Safety: `pull_request_target` runs with this repository's write token, so the workflow never
-# checks out or executes PR code. It only moves a commit ref. The mirror is created only after a
-# maintainer adds the `preview` label, which means "I have read this diff and it may be built
-# on our Cloudflare project". Pushes made with GITHUB_TOKEN do not trigger other workflows.
+# Safety: the job has this repository's write token, so it never checks out or executes PR code.
+# It only moves a commit ref. `/preview` means "I have read this diff and it may be built on our
+# Cloudflare project", so only the owner and collaborators can use it, once per push. Pushes made
+# with GITHUB_TOKEN do not trigger other workflows.
+#
+# This used to run on `pull_request_target`, which GitHub blocks by default on public
+# repositories since 2026-12-02.
 
 on:
-  pull_request_target:
-    types: [labeled, synchronize, reopened, closed]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: "30 20 * * *" # 02:00 IST
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -26,60 +32,58 @@ jobs:
   mirror:
     name: mirror to preview branch
     if: >-
-      github.event.pull_request.head.repo.full_name != github.repository &&
-      github.event.action != 'closed' &&
-      contains(github.event.pull_request.labels.*.name, 'preview') &&
-      (github.event.action != 'labeled' || github.event.label.name == 'preview')
+      github.event_name == 'issue_comment' &&
+      github.event.issue.pull_request &&
+      github.event.issue.state == 'open' &&
+      startsWith(github.event.comment.body, '/preview') &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)
     runs-on: ubuntu-latest
+    concurrency: fork-pr-preview-${{ github.event.issue.number }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
       - name: Push the PR head commit to preview/pr-N
+        id: push
         env:
-          PR: ${{ github.event.pull_request.number }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR: ${{ github.event.issue.number }}
         run: |
           git fetch --no-tags origin "refs/pull/$PR/head:refs/remotes/pr/$PR"
-          test "$(git rev-parse "refs/remotes/pr/$PR")" = "$HEAD_SHA"
-          git push --force origin "$HEAD_SHA:refs/heads/preview/pr-$PR"
+          sha="$(git rev-parse "refs/remotes/pr/$PR")"
+          git push --force origin "$sha:refs/heads/preview/pr-$PR"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
       - name: Post or update the preview comment
         uses: actions/github-script@v7
         env:
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_SHA: ${{ steps.push.outputs.sha }}
         with:
           script: |
-            const pr = context.payload.pull_request.number;
+            const pr = context.payload.issue.number;
             const url = `https://preview-pr-${pr}.${process.env.PAGES_PROJECT}.pages.dev`;
             const sha = process.env.HEAD_SHA.slice(0, 7);
-            const body = `${process.env.MARKER}\n**Preview** (commit \`${sha}\`): ${url}\n\nCloudflare needs a minute or two to build after each push. Test on a phone width. The branch \`preview/pr-${pr}\` is deleted automatically when this PR closes.`;
-            const { data: comments } = await github.rest.issues.listComments({ ...context.repo, issue_number: pr, per_page: 100 });
+            const body = `${process.env.MARKER}\n**Preview** (commit \`${sha}\`): ${url}\n\nCloudflare needs a minute or two to build. Test on a phone width. After a new push, a maintainer comments \`/preview\` again to update it. The branch \`preview/pr-${pr}\` is deleted within a day of this PR closing.`;
+            const comments = await github.paginate(github.rest.issues.listComments, { ...context.repo, issue_number: pr, per_page: 100 });
             const mine = comments.find((c) => c.body && c.body.startsWith(process.env.MARKER));
             if (mine) await github.rest.issues.updateComment({ ...context.repo, comment_id: mine.id, body });
             else await github.rest.issues.createComment({ ...context.repo, issue_number: pr, body });
 
   cleanup:
-    name: delete preview branch
-    if: >-
-      github.event.action == 'closed' &&
-      github.event.pull_request.head.repo.full_name != github.repository
+    name: delete preview branches of closed PRs
+    if: github.event_name != 'issue_comment'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-      - name: Delete preview/pr-N if it exists
-        env:
-          PR: ${{ github.event.pull_request.number }}
-        run: |
-          if git ls-remote --exit-code --heads origin "preview/pr-$PR" >/dev/null; then
-            git push origin --delete "preview/pr-$PR"
-          fi
-      - name: Note the teardown on the PR
-        uses: actions/github-script@v7
+      - uses: actions/github-script@v7
         with:
           script: |
-            const pr = context.payload.pull_request.number;
-            const { data: comments } = await github.rest.issues.listComments({ ...context.repo, issue_number: pr, per_page: 100 });
-            const mine = comments.find((c) => c.body && c.body.startsWith(process.env.MARKER));
-            if (mine) await github.rest.issues.updateComment({ ...context.repo, comment_id: mine.id, body: `${process.env.MARKER}\nPreview branch \`preview/pr-${pr}\` was deleted when this PR closed.` });
+            const refs = await github.paginate(github.rest.git.listMatchingRefs, { ...context.repo, ref: "heads/preview/pr-", per_page: 100 });
+            for (const { ref } of refs) {
+              const pr = Number(/^refs\/heads\/preview\/pr-(\d+)$/.exec(ref)?.[1]);
+              if (!pr) continue;
+              const { data: pull } = await github.rest.pulls.get({ ...context.repo, pull_number: pr });
+              if (pull.state !== "closed") continue;
+              await github.rest.git.deleteRef({ ...context.repo, ref: ref.replace("refs/", "") });
+              core.info(`Deleted ${ref}`);
+              const comments = await github.paginate(github.rest.issues.listComments, { ...context.repo, issue_number: pr, per_page: 100 });
+              const mine = comments.find((c) => c.body && c.body.startsWith(process.env.MARKER));
+              if (mine) await github.rest.issues.updateComment({ ...context.repo, comment_id: mine.id, body: `${process.env.MARKER}\nPreview branch \`preview/pr-${pr}\` was deleted after this PR closed.` });
+            }
