@@ -3,6 +3,7 @@ import { childrenStrings } from "./i18n.children";
 import type { Locale } from "./types";
 import { collectionsStrings } from "./i18n.collections";
 import { contactStrings } from "./i18n.contact";
+import { thanksStrings } from "./i18n.thanks";
 import { contextLensStrings } from "./i18n.contextlens";
 import { continueStrings } from "./i18n.continue";
 import { gamesStrings } from "./i18n.games";
@@ -268,6 +269,7 @@ export const strings = {
   ...historyStrings,
   ...privacyStrings,
   ...appsStrings,
+  ...thanksStrings,
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export type StringKey = keyof typeof strings;
