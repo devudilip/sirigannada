@@ -146,7 +146,6 @@ Do not copy code or curated data from another Kannada project.
 |---|---|
 | [Madhu S Gowda](https://github.com/MadhuS-1605) | Image share cards, continue on another device, faster dictionary search and browse-by-letter, alphabet letter popup, listen-and-pick practice quizzes |
 | [greeshma0x](https://github.com/greeshma0x) | Top navigation, wordmark, More page footer, mobile back button |
-| [0xlisacodes](https://github.com/0xlisacodes) | Proposed and co-authored the navigation and wordmark refresh |
 | [Nithyananda Gowda H G](https://github.com/Gowda1007) | Kannada and English clues for 87 word-game words |
 
 Thanks also to everyone who tested the Android app before release, reviewed Kannada text and reported problems.
