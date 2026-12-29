@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useApp } from "@/components/providers/AppProviders";
 import { SeeCreditsLink } from "@/features/credits/components/SeeCreditsLink";
+import { ThanksSection } from "./ThanksSection";
 
 const GITHUB = "https://github.com/devudilip/sirigannada";
 const WIKISOURCE = "https://kn.wikisource.org";
@@ -28,6 +29,8 @@ export function AboutBody() {
           </Link>
         </p>
       </section>
+
+      <ThanksSection />
 
       <section className="flex flex-col gap-3 text-base text-secondary" lang={locale}>
         <h2 className="text-lg font-semibold text-ink">{t("navCredits")}</h2>
