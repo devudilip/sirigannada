@@ -1,7 +1,7 @@
 import type { Locale } from "./types";
 
 /**
- * Strings for the two traditional board games, ಆಡು ಹುಲಿ ಆಟ and ಚೌಕಾಬಾರ. Spread into `strings` in
+ * Strings for the traditional board games. Spread into `strings` in
  * `i18n.ts`. The rules of each game live beside it, in `features/<game>/lib/rules.ts`, so other pages do not carry them.
  */
 export const boardGamesStrings = {
@@ -61,4 +61,7 @@ export const boardGamesStrings = {
   chowkaBoardLabel: { kn: "ಚೌಕಾಬಾರ ಹಲಗೆ", en: "Chowka Bara board" },
   chowkaSquare: { kn: "ಸಾಲು {row}, ಮನೆ {col}", en: "Row {row}, square {col}" },
   chowkaMoveHere: { kn: "ಈ ಕಾಯಿ ನಡೆಸಿ", en: "move this pawn" },
+
+  aliguliTitle: { kn: "ಅಳಿಗುಳಿ ಮಣೆ", en: "Aliguli Mane" },
+  aliguliSub: { kn: "ಹದಿನಾಲ್ಕು ಗುಳಿ, ಎಪ್ಪತ್ತು ಬೀಜ. ಬೀಜ ಹಂಚುತ್ತಾ ಹೋಗಿ, ಹೆಚ್ಚು ಗೆಲ್ಲಿ.", en: "Fourteen pits, seventy seeds. Sow them round the board and win the most." },
 } as const satisfies Record<string, Record<Locale, string>>;

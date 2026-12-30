@@ -143,6 +143,11 @@
   padding-top: 3.75rem;
 }
 
+/* Header section link. One name, because the header is repeated in every page saved for offline use. */
+@utility nav-link {
+  @apply min-h-11 rounded-md px-4 py-2 text-base font-semibold text-secondary hover:bg-surface hover:text-ink aria-[current=page]:bg-accent-soft aria-[current=page]:text-accent-text;
+}
+
 /* Kicker: 10 px uppercase label that sits directly above a 2 px rule. */
 @utility kicker {
   font-family: var(--font-sans);

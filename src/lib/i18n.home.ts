@@ -6,9 +6,8 @@ export const homeStrings = {
   homeFeaturedBook: { kn: "ಇಂದಿನ ಓದಿನ ಆಯ್ಕೆ", en: "Today’s reading pick" },
   homeStartReading: { kn: "ಪುಸ್ತಕ ಓದಿ", en: "Open the book" },
   languageSwitchLabel: { kn: "English", en: "ಕನ್ನಡ" },
-  homeGamesSub: { kn: "ದಿನದ ಪದ, ಪದಬಂಧ, ಆಡು ಹುಲಿ, ಚೌಕಾಬಾರ.", en: "Daily word and crossword, Goats and Tigers, Chowka Bara." },
+  homeGamesSub: { kn: "ದಿನದ ಪದ, ಪದಬಂಧ, ಆಡು ಹುಲಿ, ಚೌಕಾಬಾರ, ಅಳಿಗುಳಿ ಮಣೆ.", en: "Daily word, crossword and traditional board games." },
   homeLearnDescription: { kn: "ಅಕ್ಷರ ಪರಿಚಯ ಮತ್ತು ಬರವಣಿಗೆ ಅಭ್ಯಾಸ.", en: "Meet the alphabet and practise writing." },
-  navDictionaryShort: { kn: "ನಿಘಂಟು", en: "Words" },
   navLibraryShort: { kn: "ಪುಸ್ತಕ", en: "Books" },
   navStoriesShort: { kn: "ಕಥೆ", en: "Stories" },
   navSections: { kn: "ವಿಭಾಗಗಳು", en: "Sections" },
@@ -22,12 +21,6 @@ export const homeStrings = {
     kn: "ಕನ್ನಡದ ಜೊತೆ, ಪ್ರತಿದಿನ.",
     en: "A little more Kannada, every day.",
   },
-  /** Counts are filled from the books manifest and the proverbs file, so they never go stale. */
-  homeHeroBody: {
-    kn: "ಪದ ಹುಡುಕಿ, {books} ಸಾರ್ವಜನಿಕ ಪುಸ್ತಕಗಳಲ್ಲಿ ಮತ್ತು {proverbs} ಗಾದೆಗಳಲ್ಲಿ ಅದರ ಬಳಕೆ ನೋಡಿ, ಉಳಿಸಿ, ಉಲ್ಲೇಖಿಸಿ. ಖಾತೆ ಬೇಡ. ಆಫ್‌ಲೈನ್ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
-    en: "Find a word, see it used in {books} public-domain books and {proverbs} proverbs, save it, cite it. No account. Works offline.",
-  },
-  /** Shown until both counts have loaded. */
   homeHeroBodyPlain: {
     kn: "ಪದದ ಅರ್ಥ, ಓದಲು ಪುಸ್ತಕ, ಮಕ್ಕಳಿಗೆ ಕಥೆ. ಕನ್ನಡದ ಜ್ಞಾನಲೋಕಕ್ಕೆ ಸ್ವಾಗತ.",
     en: "A word to discover. A book to read. A story to share. Welcome to your home for Kannada.",
@@ -52,7 +45,6 @@ export const homeStrings = {
   homeGuessesResume: { kn: "{n} / {total} · ಮುಂದುವರಿಸಿ", en: "{n} / {total} · Resume" },
   homeDoneSeeAnswer: { kn: "ಮುಗಿದಿದೆ · ಉತ್ತರ ನೋಡಿ", en: "Done · see answer" },
   homeShelfLink: { kn: "ಕಪಾಟು", en: "Shelf" },
-  continuePageOf: { kn: "ಪುಟ {n} / {total}", en: "page {n} / {total}" },
   libraryBookCount: { kn: "{n} ಪುಸ್ತಕಗಳು", en: "{n} books" },
   libraryAllOnDevice: { kn: "ಎಲ್ಲವೂ ಸಾಧನದಲ್ಲಿ", en: "all on device" },
   libraryChipAll: { kn: "ಎಲ್ಲ", en: "All" },

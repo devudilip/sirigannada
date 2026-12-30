@@ -36,11 +36,11 @@ export function TopNav() {
         <div className="mx-auto max-w-7xl px-5 md:px-10 grid grid-cols-2 gap-1 py-2 min-[1033px]:flex min-[1033px]:flex-wrap">
           {DESKTOP_NAV_ITEMS.map((item) => (
             <Link key={item.href} href={item.href} onClick={() => setOpen(false)} aria-current={isActive(pathname, item.href) ? "page" : undefined}
-              className={`min-h-11 px-4 py-2 rounded-md text-base font-semibold ${isActive(pathname, item.href) ? "bg-accent-soft text-accent-text" : "text-secondary hover:bg-surface hover:text-ink"}`}>
+              className="nav-link">
               {t(item.labelKey)}
             </Link>
           ))}
-          <Link href="/more" onClick={() => setOpen(false)} className="min-h-11 px-4 py-2 rounded-md text-base font-semibold text-secondary hover:bg-surface">{t("navMore")}</Link>
+          <Link href="/more" onClick={() => setOpen(false)} className="nav-link">{t("navMore")}</Link>
         </div>
       </nav>
     </header>

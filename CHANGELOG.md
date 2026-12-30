@@ -5,6 +5,8 @@ All notable changes to Sirigannada are recorded here. Dates are UTC.
 ## [Unreleased]
 
 ### Features
+- Phone tab bar is now ಮನೆ · ಕಥೆ · ಆಟಗಳು · ಪುಸ್ತಕ · ಇನ್ನಷ್ಟು, and the header follows the same order; ನಿಘಂಟು is at the top of More
+- ಅಳಿಗುಳಿ ಮಣೆ at `/games/aliguli-mane`, against the phone or a friend, with every seed shown as it is sown
 - Android app (Trusted Web Activity) project in `apps/android/`, package `in.sirigannada.app` (#47)
 - Android 1.0.1 (versionCode 4): long-press shortcuts for ಮಕ್ಕಳ ಕಥೆ and ಆಟಗಳು next to ನಿಘಂಟು and ಗ್ರಂಥಾಲಯ
 - ಗೌಪ್ಯತೆ · Privacy page at `/privacy`, linked from the footer and More

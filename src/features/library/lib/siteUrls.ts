@@ -39,6 +39,7 @@ const STATIC_ENTRIES: readonly StaticEntry[] = [
   { path: "/games/padabandha", changeFrequency: "daily", priority: 0.6 },
   { path: "/games/aadu-huli", changeFrequency: "yearly", priority: 0.6 },
   { path: "/games/chowka-bara", changeFrequency: "yearly", priority: 0.6 },
+  { path: "/games/aliguli-mane", changeFrequency: "yearly", priority: 0.6 },
 ];
 
 /**
