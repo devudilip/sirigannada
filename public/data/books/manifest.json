@@ -445,6 +445,26 @@
       "blockCount": 289
     },
     {
+      "slug": "venkatacharya-malati",
+      "title": "ಮಾಲತೀ",
+      "titleEn": "Malati",
+      "author": "ಬಿ. ವೆಂಕಟಾಚಾರ್ಯ",
+      "authorEn": "B. Venkatacharya",
+      "era": "1913",
+      "form": "prose",
+      "description": "ಬಂಗಾಳದ ಲೇಖಕಿ ಸ್ವರ್ಣಕುಮಾರೀ ದೇವಿಯವರ ಕಥೆಯನ್ನು ಆಧರಿಸಿ ಬಿ. ವೆಂಕಟಾಚಾರ್ಯರು ೧೯೧೩ರಲ್ಲಿ ಕನ್ನಡದಲ್ಲಿ ಬರೆದ ನಾಲ್ಕು ಪರಿಚ್ಛೇದಗಳ ಕಿರುಕಾದಂಬರಿ ಇದು. ಸುಖಮಯಿ ನದಿಯ ತೀರದ ಮನೆಯಲ್ಲಿ ಅಣ್ಣತಂಗಿಯರಂತೆ ಬೆಳೆದ ರಮೇಶ ಮತ್ತು ಮಾಲತಿ, ರಮೇಶನ ಹೆಂಡತಿ ಶೋಭನೆ — ಈ ಮೂವರ ನಡುವೆ ಸ್ನೇಹ, ಪ್ರಣಯ ಮತ್ತು ಸಂಶಯ ತಂದ ನೋವನ್ನು ಕಥೆ ಹಿಂಬಾಲಿಸುತ್ತದೆ.",
+      "provenance": {
+        "source": "https://kn.wikisource.org/wiki/ಪರಿವಿಡಿ:ಮಾಲತಿ.djvu",
+        "license": "public-domain",
+        "licenseNote": "B. Venkatacharya (ಬಿ. ವೆಂಕಟಾಚಾರ್ಯ, 1845–1914), named as author on both title pages and signing the ವಿಜ್ಞಾಪನೆ, died on 26 June 1914 (Kannada Wikipedia ಬಿ.ವೆಂಕಟಾಚಾರ್ಯ; ಮೈಸೂರು ವಿಶ್ವವಿದ್ಯಾನಿಲಯ ವಿಶ್ವಕೋಶ, entry ವೆಂಕಟಾಚಾರ್ಯ, ಬಿ, which gives 1845–1914). His ವಿಜ್ಞಾಪನೆ says the book is based on a Bengali original by Swarnakumari Devi (ಸ್ವರ್ಣಕುಮಾರಿದೇವಿ), who died on 3 July 1932 (English Wikipedia 'Swarnakumari Devi'; IndiaNetzone 'Swarnakumari Devi'). Both the Kannada version and the original are therefore public domain in India (life + 60). Text is the Kannada Wikisource transcription of the 1913 edition (Narasimharaja Wadiyar Series; printed by S. Nanjunda Sastri at the Sreenivasa Press, Mysore), scanned as ಪರಿವಿಡಿ:ಮಾಲತಿ.djvu; of the pages used (ಪುಟ ೯–೪೧) all are at ProofreadPage quality level 4 ('validated') except ಪುಟ ೨೧, which is at level 3 ('proofread'). The exact ಪುಟ: pages per chapter are listed in sources.txt beside this file. Only the text of the novella was taken: the title pages, the ವಿಜ್ಞಾಪನೆ and press opinions, the woodcut and invocation above the first chapter, the errata list and colophon and the blank pages were dropped, as were running headers, page numbers, signature marks and ornaments; the short song on ಪುಟ ೪೦, which the print credits to another hand by the initials ಸೊ. ಅ., was also left out. Every page used was checked against the scan image 2026-12-30; paragraphs were re-joined across print-line and page breaks, and the OCR slips of the Wikisource text and the plain misprints of the 1913 print were corrected as summarised in sources.txt and listed in proofread-notes.txt.",
+        "author": "ಬಿ. ವೆಂಕಟಾಚಾರ್ಯ",
+        "authorDied": 1914,
+        "retrieved": "2026-12-30"
+      },
+      "chapterCount": 4,
+      "blockCount": 96
+    },
+    {
       "slug": "venkatacharya-yugalanguriya",
       "title": "ಯುಗಳಾಂಗುರೀಯ",
       "titleEn": "Yugalanguriya",

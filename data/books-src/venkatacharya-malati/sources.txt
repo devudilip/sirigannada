@@ -1,0 +1,82 @@
+# Kannada Wikisource pages used for each chapter of ಮಾಲತೀ (ಬಿ. ವೆಂಕಟಾಚಾರ್ಯ's Kannada novella based on Swarnakumari Devi's Bengali
+# original; Narasimharaja Wadiyar Series; printed by S. Nanjunda Sastri at the Sreenivasa Press, Mysore, 1913).
+# Index: https://kn.wikisource.org/wiki/ಪರಿವಿಡಿ:ಮಾಲತಿ.djvu (47 scans; there is no work page).
+# Every page listed below is quality level 4 (validated) on Wikisource except ಪುಟ ೨೧, level 3 (proofread). Retrieved 2026-12-30.
+#
+# WHO WROTE IT: title pages ಪುಟ ೫ and ೭ name ಬಿ. ವೆಂಕಟಾಚಾರ್ಯ; the ವಿಜ್ಞಾಪನೆ on ಪುಟ ೮ is signed by him and names ಸ್ವರ್ಣಕುಮಾರಿದೇವಿ as the author of
+#   the original he drew on (ಅವಲಂಬನ). S. Nanjunda Sastri is the printer (colophon, ಪುಟ ೪೨).
+#
+# PROOFREAD AGAINST THE SCAN IMAGES 2026-12-30: every text page (scan pages 9–41, 33 page images) was read in three full-width crops,
+#   with zooms on doubtful letters and a second pass over the line ends, and the text set to what is printed. The author's spelling is
+#   kept; only plain misprints are corrected. The full page-by-page log is in proofread-notes.txt beside this file.
+#
+# NOTE: these chapter files were NOT produced by `fetch-wikisource.ts --sources` and must not be regenerated with it.
+# Chapter boundaries and titles follow the ಪರಿಚ್ಛೇದ headings printed in the scan. The running heads in the third chapter wrongly say
+#   ಎರಡನೆಯ ಪರಿಚ್ಛೇದ on at least ಪುಟ ೩೧; they are not used.
+#
+# Left out (not the novella's text): ಪುಟ ೧–೪, ೬ and ೪೩–೪೭ (blank or cover; quality level 0), ೫ and ೭ (title pages), ೮ (ವಿಜ್ಞಾಪನೆ and English
+#   press opinions), ೪೨ (errata list ಶುದ್ಧಾಶುದ್ಧ, applied to the text, and colophon).
+# LEFT OUT INSIDE THE TEXT: the song (ಪದ್ಯ) at the top of ಪುಟ ೪೦, about eight print lines in verses numbered up to ೩, which Malati sings.
+#   The print credits it "(ಸೊ. ಅ.)", so it is by another hand. The initials may stand for ಸೋಸಲೆ ಅಯ್ಯಾಶಾಸ್ತ್ರಿ (1854–1934), but no source
+#   confirms that, so it is not cleared. It stood between "…ಸಂಗೀತವನ್ನು ಆಲೈಸಿ ಕೇಳಿದರು." and "ಸಂಗೀತವು ಅವರ ಹೃದಯದ ತಲವನ್ನು ಮುಟ್ಟಿತು."
+# Also dropped: the woodcut and ಶ್ರೀಃ / ಶ್ರಿಯೈನಮಃ / ಮಾಲತೀ above the first chapter on ಪುಟ ೯; running heads, page numbers, ornaments and rules;
+#   signature marks "2" (ಪುಟ ೧೭) and "3" (ಪುಟ ೨೫); a reader's pen underlining (ಪುಟ ೨೦, ೩೧);
+#   the bracketed English gloss "(Lecture)" after ಭಾಷಣೆಯಂ on ಪುಟ ೧೮ (the corpus allows Kannada script only).
+# Normalised: quote marks → curly; the print's space before ? and ! removed (the space before ; and : kept as printed); -- and - in dialogue → —;
+#   speaker labels set as "ಹೆಸರು—…"; compounds printed as one word kept joined.
+#
+# Corrections: 326 places where the Wikisource wording differed from the text given here (spacing-only and punctuation-only changes not
+#   counted; one place may be several words, especially on the worn ಪುಟ ೨೧, ೨೬, ೨೭ and ೩೬). 53 plain misprints and missing or misplaced marks of the 1913 print were
+#   corrected, including the two in the book's own errata list. All are in proofread-notes.txt.
+# Restored or uncertain readings (worn print, read from the surviving strokes and the sense):
+#   scan 21 (right half badly worn): ಕಷ್ಟಬೋಧೆಯಾಗಿ; ಅದುವರೆಗೂ; ಹೇಳಿದಳು; ಅವಳೇ ಸಂಗಾತಿಯಾಗಿರುವಳು; ಅಳುತ್ತಿರಲಿಲ್ಲ (ಅ/ಆ); ಸ್ನೇಹಿಸುತ್ತಿದ್ದಿರಿ;
+#     ನಿರ್ವಿಘ್ನವಾಗಿದ್ದಿತಾದುದರಿಂದ; ಪ್ರೇಮವೆಂದಾಗಲಿ; ಇಷ್ಟಬಂದಾಗ; ಮಾತಾಡುವುದಕ್ಕೆ; ಜತೆಯಲ್ಲಿರಬೇಕಾಗಿದೆ; ಹೋಗಲಾಡಿಸುವುದಕ್ಕೆ; ಪಂಡಿತರತ್ನರಲ್ಲಿ; ಮುಗಿಯಿತೋ
+#   scan 26: ಹೊಸಹೂವು; ಶೋಕಾಕುಲವಾಗಿದ್ದಾ; ಹರುಷೋಚ್ಛ್ವಾಸದಿಂದ
+#   scan 27: ಹುಸಿಯಾಗಿ; ಮಧುತರ (could be ಮಧುಕರ); ಆದರದಿಂದೊಡಗೂಡಿದ; the stop after ಬಂದಿತು
+#   scan 30: ಮಾಡಿರಬೇಕೆಂದೂ
+#   scan 35: ಹುಟ್ಟಿ ‘ನಾನಾರು?
+#   scan 36: ಬಂದು ಮನೆಯಲ್ಲಿ (Wikisource ಒಂದು; ಬ and ಒ are nearly alike); ವಿವಾಹವಾದ ಮೊದಲ್ಗೊಂಡು ಇಬ್ಬರೂ ಏಕತ್ರ ಇದ್ದು; ಸಾಧನಗಳು; ಉಂಟಾಗಿ
+#   scan 38: ಬಾಹ್ಯಪ್ರಪಂಚದ ವ್ಯಾಪಾರದ; ಆನುಪೂರ್ವಿಕವಾಗಿ (ಅ/ಆ); ಹಿಡಿದ
+
+# 01-modalaneya-parichchheda.txt | ಮೊದಲನೆಯ ಪರಿಚ್ಛೇದ | page
+ಪುಟ:ಮಾಲತಿ.djvu/೯
+ಪುಟ:ಮಾಲತಿ.djvu/೧೦
+ಪುಟ:ಮಾಲತಿ.djvu/೧೧
+ಪುಟ:ಮಾಲತಿ.djvu/೧೨
+ಪುಟ:ಮಾಲತಿ.djvu/೧೩
+ಪುಟ:ಮಾಲತಿ.djvu/೧೪
+
+# 02-eradaneya-parichchheda.txt | ಎರಡನೆಯ ಪರಿಚ್ಛೇದ | page
+ಪುಟ:ಮಾಲತಿ.djvu/೧೫
+ಪುಟ:ಮಾಲತಿ.djvu/೧೬
+ಪುಟ:ಮಾಲತಿ.djvu/೧೭
+ಪುಟ:ಮಾಲತಿ.djvu/೧೮
+ಪುಟ:ಮಾಲತಿ.djvu/೧೯
+ಪುಟ:ಮಾಲತಿ.djvu/೨೦
+ಪುಟ:ಮಾಲತಿ.djvu/೨೧
+ಪುಟ:ಮಾಲತಿ.djvu/೨೨
+ಪುಟ:ಮಾಲತಿ.djvu/೨೩
+ಪುಟ:ಮಾಲತಿ.djvu/೨೪
+ಪುಟ:ಮಾಲತಿ.djvu/೨೫
+ಪುಟ:ಮಾಲತಿ.djvu/೨೬
+ಪುಟ:ಮಾಲತಿ.djvu/೨೭
+
+# 03-muraneya-parichchheda.txt | ಮೂರನೆಯ ಪರಿಚ್ಛೇದ | page
+ಪುಟ:ಮಾಲತಿ.djvu/೨೭
+ಪುಟ:ಮಾಲತಿ.djvu/೨೮
+ಪುಟ:ಮಾಲತಿ.djvu/೨೯
+ಪುಟ:ಮಾಲತಿ.djvu/೩೦
+ಪುಟ:ಮಾಲತಿ.djvu/೩೧
+ಪುಟ:ಮಾಲತಿ.djvu/೩೨
+ಪುಟ:ಮಾಲತಿ.djvu/೩೩
+ಪುಟ:ಮಾಲತಿ.djvu/೩೪
+ಪುಟ:ಮಾಲತಿ.djvu/೩೫
+ಪುಟ:ಮಾಲತಿ.djvu/೩೬
+
+# 04-nalkaneya-parichchheda.txt | ನಾಲ್ಕನೆಯ ಪರಿಚ್ಛೇದ | page
+ಪುಟ:ಮಾಲತಿ.djvu/೩೬
+ಪುಟ:ಮಾಲತಿ.djvu/೩೭
+ಪುಟ:ಮಾಲತಿ.djvu/೩೮
+ಪುಟ:ಮಾಲತಿ.djvu/೩೯
+ಪುಟ:ಮಾಲತಿ.djvu/೪೦
+ಪುಟ:ಮಾಲತಿ.djvu/೪೧
