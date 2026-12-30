@@ -1,0 +1,207 @@
+# Kannada Wikisource pages used for each chapter of ಪರಂತಪ ವಿಜಯ (novel by ಎಂ. ವೆಂಕಟಕೃಷ್ಣಯ್ಯ; title page: PARANTAPAVIJAYA /
+# ಪರಂತಪವಿಜಯ / BY M. VENKATAKRISHNAYYA / (SECOND EDITION) / MYSORE: PRINTED AT THE G.T.A. PRESS / 1914 / (Copyright Registered)).
+# Index: https://kn.wikisource.org/wiki/ಪರಿವಿಡಿ:ಪರಂತಪ_ವಿಜಯ_೨.djvu (151 scans: 139 validated, 12 blank).
+# Every page listed below is proofread quality level 4 (validated) on Wikisource. Retrieved 2026-12-30.
+#
+# PROOFREAD AGAINST THE SCAN IMAGES 2026-12-30: every text page (scans 9 and 11–146, 137 page images at 1280px, the largest size
+#   served) was read in three full-width horizontal crops, with zooms on doubtful letters. One pass by three readers (9–55, 56–100,
+#   101–146); eight pages of the second and third readers (60, 72 in part, 73, 80, 109, 122, 137, 142) were read again, with no further errors.
+#   1380 places on 137 pages were changed from the Wikisource text, mostly line-end word splits and transcription slips.
+#   Every change, every corrected misprint and every doubtful reading is listed in proofread-notes.txt beside this file.
+#
+# Chapters: the headings are those printed in the book (stops dropped). The seventh is printed ಪರಿಚ್ಛೇದ. ೭. while its running heads say
+#   ಅಧ್ಯಾಯ ೭; kept as printed. The book has NO heading for ಅಧ್ಯಾಯ ೧೧: the numbers go from ೧೦ (scan 90) to ೧೨ (scan 101), and only the
+#   running head of scan 99 says ಅಧ್ಯಾಯ ೧೧ (those of scans 91–97 still say ಅಧ್ಯಾಯ ೯). No break is marked in the text, so scans 90–101
+#   are given as one chapter, ಅಧ್ಯಾಯ ೧೦. No page is missing: the printed page numbers run on.
+#
+# Left out: the title pages (scans 5 and 7) and the blank scans 1–4, 6, 8, 10 and 147–151.
+# Dropped inside the text: the invocation ಶ್ರೀಃ and the title above ಅಧ್ಯಾಯ ೧, running heads, page numbers, signature marks, ornaments and rules.
+# The ಪೀಠಿಕೆ (scan 9) is the author's own; its printed signature "M. V." is set as ಎಂ. ವಿ.
+# Normalised: straight quotes set as “ ” and ‘ ’ of the kind printed; the print's space before stops removed; the dash after speakers'
+#   names set as —; the old ರ್ಯ letter form set as ರ್ಯ. The author's spelling (e.g. …ತಿದ್ದನು with a single ತ, ಪೂರಯಿಸು, ವುಯಿಲು) is kept.
+# Slips of name corrected from the context: scan 72, the last speaker is labelled ಪರಂತಪ but is ಸುಮಿತ್ರ; scan 73, the one who opens the
+#   letter is printed ಶಂಬರನು but is ಪರಂತಪನು.
+# Four quotations opened in the print and never closed (scans 36, 38, 77, 79) are closed at the end of the speech.
+# Doubtful: scan 108, the broken first letter of ಪಕ್ಷವಾಗಿ is read from the sense.
+#
+# 01-pithike.txt | ಪೀಠಿಕೆ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯
+
+# 02-adhyaya-ondu.txt | ಅಧ್ಯಾಯ ೧ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೨
+
+# 03-adhyaya-eradu.txt | ಅಧ್ಯಾಯ ೨ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೫
+
+# 04-adhyaya-muru.txt | ಅಧ್ಯಾಯ ೩ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೨೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೯
+
+# 05-adhyaya-nalku.txt | ಅಧ್ಯಾಯ ೪ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೩೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೪೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೧
+
+# 06-adhyaya-aidu.txt | ಅಧ್ಯಾಯ ೫ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೫೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೧
+
+# 07-adhyaya-aru.txt | ಅಧ್ಯಾಯ ೬ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೮
+
+# 08-adhyaya-elu.txt | ಪರಿಚ್ಛೇದ ೭ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೬೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೩
+
+# 09-adhyaya-entu.txt | ಅಧ್ಯಾಯ ೮ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೭೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೧
+
+# 10-adhyaya-ombhattu.txt | ಅಧ್ಯಾಯ ೯ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೮೯
+
+# 11-adhyaya-hattu.txt | ಅಧ್ಯಾಯ ೧೦ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೯೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೧
+
+# 12-adhyaya-hanneradu.txt | ಅಧ್ಯಾಯ ೧೨ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೫
+
+# 13-adhyaya-hadimuru.txt | ಅಧ್ಯಾಯ ೧೩ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೦೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೧
+
+# 14-adhyaya-hadinalku.txt | ಅಧ್ಯಾಯ ೧೪ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೧೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೫
+
+# 15-adhyaya-hadinaidu.txt | ಅಧ್ಯಾಯ ೧೫ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೨೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೨
+
+# 16-adhyaya-hadinaru.txt | ಅಧ್ಯಾಯ ೧೬ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೬
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೭
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೮
+
+# 17-adhyaya-hadinelu.txt | ಅಧ್ಯಾಯ ೧೭ | page
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೮
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೩೯
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೦
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೧
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೨
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೩
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೪
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೫
+ಪುಟ:ಪರಂತಪ ವಿಜಯ ೨.djvu/೧೪೬

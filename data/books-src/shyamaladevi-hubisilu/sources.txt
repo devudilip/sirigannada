@@ -1,0 +1,160 @@
+# Kannada Wikisource pages used for each story of ಹೂಬಿಸಿಲು (ಸೌ॥ ಶ್ಯಾಮಲಾ ಬೆಳಗಾಂವಕರ), ಜಯಕರ್ನಾಟಕ ಗ್ರಂಥಮಾಲೆ ೨೨, first printing, 1936.
+# Work page: https://kn.wikisource.org/wiki/ಹೂಬಿಸಿಲು  (index ಪರಿವಿಡಿ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf; scan file ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf on Wikimedia Commons).
+# Retrieved 2026-12-30.
+#
+# NOTE: these story files must not be regenerated with `fetch-wikisource.ts --sources`. The ಪುಟ: pages were fetched through the
+# MediaWiki API and EVERY story page (ಪುಟ ೧೬–೧೨೮, 113 pages) was compared by eye with the scan (page images from the Commons PDF
+# at 600 ppi, three full-width strips a page) and set to what is printed. Three readers shared the pages: ೧೬–೪೮, ೪೯–೯೦, ೯೧–೧೨೮.
+# Fourteen pages of the second and third shares were then read against the scan again by the first reader (೫೨, ೫೮, ೬೨, ೭೦, ೮೩, ೯೯, ೧೦೪,
+# ೧೦೯, ೧೧೩, ೧೧೬, ೧೧೮, ೧೨೦, ೧೨೩, ೧೨೬); one broken letter was re-read (೧೧೮). The other pages of ೯೧–೧೨೮ had one full reading only.
+#
+# Edition (from the scan): title page ಪುಟ ೬ reads ಜಯಕರ್ನಾಟಕ ಗ್ರಂಥಮಾಲೆಯ ೨೨ನೆಯ ಪುಷ್ಪ / ಹೂಬಿಸಿಲು / (ಕಥಾಲಹರಿ) / ಕತೆಗಾರ್ತಿ: ಸೌ॥ ಶ್ಯಾಮಲಾ
+#   ಬೆಳಗಾಂವಕರ / ಮೊದಲನೆಯ ಮುದ್ರಣ / ಬೆಲೆ ಹತ್ತು ಆಣೆಗಳು / ೧೯೩೬; imprint ಪುಟ ೭: printer ಮಾಧವ ನಾರಾಯಣ ಮಂಗಳವೇಢೆಕರ, ಕಲಾಸಿಂಧು ಮುದ್ರಣಾಲಯ,
+#   ರೈಟರ ಓಣಿ, ಧಾರವಾಡ; publisher ರಾಮಚಂದ್ರ ಪಾಂಡುರಂಗ ಬೆಳಗಾಂವಕರ, ಜಯಕರ್ನಾಟಕ ಕಾರ್ಯಾಲಯ, ರೈಟರ ಓಣಿ, ಧಾರವಾಡ.
+# Authorship: the title page credits the stories to her. In her ಅರಿಕೆ (ಪುಟ ೧೨–೧೩, signed ಶ್ಯಾಮಲೆ, 26-12-36) she says they come from
+#   life around her. No story is marked as a translation or adaptation and none shows a sign of being one.
+#
+# Left out: ಪುಟ ೧–೫, ೧೫, ೧೨೯–೧೩೩ (cover, stamps, blank), ೬ title, ೭ imprint, ೮ ಎರಡು ಮಾತು (the publisher, her husband, 22-12-36), ೯–೧೧
+#   ಮುನ್ನುಡಿ (ಬೆಟಗೇರಿ ಕೃಷ್ಣಶರ್ಮ, 22-12-36), ೧೨–೧೩ ಅರಿಕೆ (the author's own note; hers, but not a story), ೧೪ contents.
+# Dropped: running headers, page numbers, title typography (the dash after ನನ್ನನ್ನು ನೋಡಲಿಕ್ಕೆ ಬಂದಾಗ— in the heading), rules at story ends,
+#   and the rows of asterisks between scenes on ೬೧/೬೨, ೬೫, ೮೪, ೧೦೫, ೧೧೩ and ೧೨೭ (the paragraph break is kept).
+# Kept: the author's Dharwad spelling and speech (ನಾನ್ನ, ನಾನಗ, ಹತ್ಯಾರ, ಬರೂದುಲ್ಲ), her spelling variants (ಮಧ್ಯಾನ್ಹ/ಮಧ್ಯಾಹ್ನ, ಪೋಲೀಸ/ಪೋಲಿಸ), the
+#   number of dots in each printed row of dots.
+# Changed because the corpus validator rejects them (the print is right):
+#   Latin letters: A. V. School (೨೭) is written ಎ. ವ್ಹಿ. ಸ್ಕೂಲ್, Silent Film (೬೪) ಸೈಲೆಂಟ್ ಫಿಲ್ಮ್, Exchange (೯೪) ಎಕ್ಸ್ಚೇಂಜ್; the gloss
+#   (Wounded Soldier) after ವೂಂಡೆಡ್ ಸೋಲ್ಜರ (೪೫) is left out.
+#   Round brackets with a question inside: the bride's 13 silent asides in ನನ್ನನ್ನು ನೋಡಲಿಕ್ಕೆ ಬಂದಾಗ (೭೩–೭೬) are printed in ( ) and
+#   are set here in [ ]. They are the author's words, not editor's notes.
+# Normalised throughout: straight quotes → “ ” and ‘ ’; space inside quote marks and before ? ! removed; the raised s-like mark of
+#   the print is written ಽ; the old form ವಿೂ is written ಮೀ/ಮಿೂ as the word needs; a short hyphen doing the work of a dash is written —, the
+#   hyphen of a word pair stays -. Where the print closes up a word after a visible halant (ಇಂಜೆಕ್ಶನ್ ಗಳು, ಹೆಡ್ ಮಾಸ್ತರರು, ಕ್ರಿಸ್ ಮಸ್) a
+#   space is written, because joiner characters are not allowed.
+# Word joins: halves of a word split at a line or page end were joined.
+# Print damage: ೧೨೦ (first paragraph, faint), ೧೨೩–೧೨೪ (white patches over a few words) and ೪೭ (ink blot on ಮೈಯೆಲ್ಲಾ). The words there were
+#   restored from the remaining strokes and the sense and are listed as doubtful in proofread-notes.txt. No word was left out.
+# Changes: 45 misprints of the book itself were corrected and 52 readings are marked doubtful; both lists, and the
+#   page-by-page differences between the Wikisource transcription and the print, are in proofread-notes.txt.
+#
+# 01-moovaru-nagarikaru.txt | ಮೂವರು ನಾಗರಿಕರು | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೪
+# 02-neeleya-samsara.txt | ನೀಲೆಯ ಸಂಸಾರ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೨೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೫
+# 03-mahashivaratri.txt | ಮಹಾಶಿವರಾತ್ರಿ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೩೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೮
+# 04-dajibana-byanku.txt | ದಾಜೀಬಾನ ಬ್ಯಾಂಕು | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೪೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೫
+# 05-doddamma-nodida-vara.txt | ದೊಡ್ಡಮ್ಮ ನೋಡಿದ ವರ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೫೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೬
+# 06-nannannu-nodalikke-bandaga.txt | ನನ್ನನ್ನು ನೋಡಲಿಕ್ಕೆ ಬಂದಾಗ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೬೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೭೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೦
+# 07-karula-kattari.txt | ಕರುಳ ಕತ್ತರಿ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೮೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೦
+# 08-bakapakshi.txt | ಬಕಪಕ್ಷಿ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೭
+# 09-nadedubanda-lakshmi.txt | ನಡೆದುಬಂದ ಲಕ್ಷ್ಮಿ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೯೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೦೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೧
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೮
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೧೯
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೦
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೧
+# 10-tayi-matayi.txt | ತಾಯಿ ಮಾತಾಯಿ | page
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೨
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೩
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೪
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೫
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೬
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೭
+ಪುಟ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf/೧೨೮

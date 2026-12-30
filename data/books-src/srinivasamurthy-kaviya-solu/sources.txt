@@ -1,0 +1,137 @@
+# Kannada Wikisource pages used for each piece of ಕವಿಯ ಸೋಲು (ಎಂ. ಆರ್. ಶ್ರೀನಿವಾಸಮೂರ್ತಿ), ೧೯೩೩.
+# Work page: https://kn.wikisource.org/wiki/ಕವಿಯ_ಸೋಲು  (index ಪರಿವಿಡಿ:ಕವಿಯ ಸೋಲು.pdf; scan file ಕವಿಯ ಸೋಲು.pdf on Wikimedia Commons).
+# Pages used: ಪುಟ ೧೧, ೨೭–೯೪ and ೯೬–೧೦೫ (printed page = scan − ೧೦). Quality level 4 (validated), except ೧೦೨, ೧೦೩ and ೧೦೪,
+#   which are level 1 (not proofread). Retrieved 2026-12-30.
+#
+# NOTE: these files were NOT produced by `fetch-wikisource.ts --sources` and must not be regenerated with it. EVERY
+# page of text was compared by eye with the scan image (Commons renders at 1920 px, read in full-width strips, at least
+# three per page), corrected to the print, and then read against the print a second time, line by line. The three
+# level-1 pages were checked the same way. The changes are listed in proofread-notes.txt beside this file (509 entries for the
+# whole book; those for the omitted poem are not shown).
+#
+# Edition (from the scan): title page ಪುಟ ೫ reads ಕವಿಯ ಸೋಲು / ಎಂ. ಆರ್. ಶ್ರೀನಿವಾಸಮೂರ್ತಿ / ಬೆಲೆ ೧೨ ಆಣೆ. Imprint ಪುಟ ೬: ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನೂ
+#   ಕಾದಿಡಲಾಗಿದೆ; printed at ಬೆಂಗಳೂರು ಪ್ರೆಸ್, ಬೆಂಗಳೂರು ಸಿಟಿ, by its superintendent ಟಿ. ಸುಬ್ರಹ್ಮಣ್ಯ ಅಯ್ಯರ್; ೧೯೩೩. No publisher is named on the
+#   scan; ಸತ್ಯಶೋಧನ ಪ್ರಕಟನ ಮಂದಿರ appears only in the index data. The contents page (ಪುಟ ೭) lists 17 pieces; 16 are used here.
+# Omitted: the second poem, ತತ್ವಜ್ಞಾನಿ (ಪುಟ ೧೨–೨೬), by an editorial decision of the site owner, 2026-12-30, because of its
+#   religious content. It is in the scan and on Wikisource. Nothing else in the book was cut.
+# Authorship: the title page credits the whole book to ಶ್ರೀನಿವಾಸಮೂರ್ತಿ. No piece is marked as a translation or as by anyone else,
+#   and there is no foreword.
+#
+# Left out: ಪುಟ ೧ library label; ೨–೪, ೮, ೧೦, ೧೦೬–೧೦೯ blank; ೫ title page; ೬ imprint; ೭ contents; ೯ half title; ೯೫ half title of the play.
+# Dropped: running headers, page numbers, signature numbers, closing rules, the indent of alternate verse lines, and the
+#   indent showing that two speakers share one verse line in the play.
+# Kept: line breaks and stanza breaks as printed, one stanza per block; stanzas divided by a page end were joined. In the
+#   play each speech is one block with the printed label (ಘೂ. ರಾ.— for ಘೂಕರಾಜ, ಕವಿ ರಾ.— for ಕವಿರಾಜ), and the cast list (ಪುಟ ೯೬) and
+#   the stage directions stand as their own blocks. The opening direction is prose, so its print lines were joined.
+# Normalised: straight quotes → ‘ ’ and “ ”; space inside quote marks and before punctuation removed.
+#
+# Kept as printed, though unusual: ಮಾನರಕ್ಷಣಗೆ (೮೮); ಕೊರಡಿ (೯೭);
+#   ದಾಮ್ರೆಯುಂ and ಚೌಷಷ್ಠಿ (೧೦೦; the mother of the birds is usually ತಾಮ್ರೆ); ಜಿರ್ರೆಂದು (೧೦೧); ಹುಡು ಹುಡುಕಿ (೧೦೩). Words the print divides
+#   over two verse lines without a hyphen stay divided: ಕಾಲ/ದಲ್ಲಿ (೩೩), ರಾಜ/ನೀತಿಯಲಿ (೧೦೦), ಏನಿಲ್ಲ/ಮೆಂದೊಡಂ (೧೦೩). Some stanzas have
+#   no closing stop in the print (೬೦, ೮೨). In ಪುಣ್ಯಶಾಲಿ the quotation opened at “ಎಲೆ ದೇವಿ! (೫೫) closes only at ಬೇಡಲದೇಕೆ” (೫೬).
+#
+# Read by sense, because the type is worn or two letters look alike:
+#   ಥ and ಧ are hardly distinguishable in this type: ಸಾಮರ್ಥ್ಯ (೨೭, ೩೦), ಪಂಥಗಳ (೩೦), ಇಂಥ (೩೮), ಬೆಳಸಿದಂಥ and ಬೆಳಗಿದಂಥ (೭೪),
+#   ನಿನ್ನಂಥ (೭೭), ದಂಡನಾಥನ (೮೫, ೮೭, ೮೯, ೯೦, ೯೪), ಭೂತನಾಥನ (೯೦), ಕಥೆಯು (೧೦೦).
+#   ಬ whose top stroke is worn looks like ಒ: ಬಯಸುತಾ (೩೨), ಬಣ್ಣ (೫೩).
+#   ಛಾಂದಸಂ (೭೮): the first letter looks like ಭ. ಹಠವಿಲ್ಲ (೫೫) and the first ಹಠಮಾಡಿದನು (೭೯): the print looks like ಹರ-; ಹಠ- is
+#   clear in the same poems (ಹಠತೊಟ್ಟು, the second ಹಠಮಾಡಿದನು).
+# Supplied: the last letter of ಸೊಗಸು (೩೦, “ಈ ಹುಚ್ಚು … ಬಲು ಸೊಗಸು), cut off at the scan edge; the full stop after ಅಗಲವಿದೆ (೯೭), where the
+#   print has a gap; the stop in one label ಘೂ. ರಾ.— (೧೦೧).
+# Nothing else in the text is unreadable.
+#
+# 01-devarige.txt | ದೇವರಿಗೆ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೧
+# 02-bootatike.txt | ಬೂಟಾಟಿಕೆ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೨೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೨೮
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೨೯
+# 03-ekagabaradu.txt | ಏಕಾಗಬಾರದು? | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೧
+# 04-devayani.txt | ದೇವಯಾನಿ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೨
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೪
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೫
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೬
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೮
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೩೯
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೨
+# 05-yaru-hecchu.txt | ಯಾರು ಹೆಚ್ಚು? | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೪
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೫
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೬
+# 06-ellige.txt | ಎಲ್ಲಿಗೆ? | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೮
+# 07-hiriya-dani.txt | ಹಿರಿಯ ದಾನಿ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೪೯
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೨
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೪
+# 08-punyashali.txt | ಪುಣ್ಯಶಾಲಿ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೫
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೬
+# 09-poojari.txt | ಪೂಜಾರಿ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೮
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೫೯
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೨
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೪
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೫
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೬
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೮
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೬೯
+# 10-ondu-kagada.txt | ಒಂದು ಕಾಗದ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೨
+# 11-vedanta.txt | ವೇದಾಂತ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೪
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೫
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೬
+# 12-chandige-more.txt | ಚಂಡಿಗೆ ಮೊರೆ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೮
+# 13-jana-kona.txt | ಜಾಣ-ಕೋಣ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೭೯
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೦
+# 14-muppu.txt | ಮುಪ್ಪು | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೨
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೩
+# 15-lalitangi.txt | ಲಲಿತಾಂಗಿ | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೪
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೫
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೬
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೮
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೮೯
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೨
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೪
+# 16-kaviya-solu.txt | ಕವಿಯ ಸೋಲು (ಏಕಾಂಕ ನಾಟಕ) | page
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೬
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೭
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೮
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೯೯
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೦೦
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೦೧
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೦೨
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೦೩
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೦೪
+ಪುಟ:ಕವಿಯ ಸೋಲು.pdf/೧೦೫
