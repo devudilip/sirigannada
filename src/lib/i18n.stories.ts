@@ -27,7 +27,6 @@ export const storiesStrings = {
   storiesFilterFamily: { kn: "ಮನೆ", en: "Family" },
   storiesSearch: { kn: "ಕಥೆ ಹುಡುಕಿ…", en: "Search a story…" },
   storiesFilterLabel: { kn: "ಕಥೆಗಳ ಆಯ್ಕೆ", en: "Filter stories" },
-  storiesKidsMode: { kn: "ಮಕ್ಕಳ ಮೋಡ್", en: "Kids mode" },
   playerOf: { kn: "{n} / {total}", en: "{n} of {total}" },
   playerCollapse: { kn: "ಪ್ಲೇಯರ್ ಮುಚ್ಚಿ", en: "Collapse player" },
   playerQueue: { kn: "ಸರತಿ", en: "Queue" },
@@ -72,5 +71,4 @@ export const storiesStrings = {
   miniPlayerClose: { kn: "ಕಥೆ ನಿಲ್ಲಿಸಿ ಮುಚ್ಚಿ", en: "Stop and close" },
   offlineCategoryStories: { kn: "ಮಕ್ಕಳ ಕಥೆಗಳು", en: "Stories" },
   licencePending: { kn: "ಅನುಮತಿ ಬಾಕಿ · ಸ್ಥಳೀಯ ಪರೀಕ್ಷೆ ಮಾತ್ರ", en: "permission pending · local test only" },
-  homeStoriesSub: { kn: "Stories", en: "Listen, read along" },
 } as const satisfies Record<string, Record<Locale, string>>;

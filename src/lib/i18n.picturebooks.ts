@@ -2,7 +2,6 @@ import type { Locale } from "./types";
 
 /** Strings for ಚಿತ್ರಪುಸ್ತಕಗಳು — StoryWeaver picture books: hub, reader, attribution. */
 export const picturebooksStrings = {
-  navPicturebooks: { kn: "ಚಿತ್ರಪುಸ್ತಕಗಳು", en: "Picture books" },
   picturebooksTitle: { kn: "ಚಿತ್ರಪುಸ್ತಕಗಳು", en: "Picture books" },
   picturebooksListenRead: { kn: "ಕೇಳಿ ಓದಿ", en: "Listen and read" },
   picturebooksSub: { kn: "ಚಿತ್ರಗಳೊಂದಿಗೆ ಓದುವ ಮಕ್ಕಳ ಕಥೆಗಳು", en: "Children's stories to read with pictures" },
@@ -40,5 +39,4 @@ export const picturebooksStrings = {
   picturebooksRestartAudio: { kn: "ಮೊದಲಿನಿಂದ ಕೇಳಿ", en: "Hear from the start" },
   picturebooksSeeAll: { kn: "ಎಲ್ಲ", en: "All" },
   picturebooksCreditsBack: { kn: "ಪುಸ್ತಕಕ್ಕೆ ಹಿಂತಿರುಗಿ", en: "Back to the book" },
-  homePicturebooksSub: { kn: "Picture books", en: "Turn pages, tap words" },
 } as const satisfies Record<string, Record<Locale, string>>;

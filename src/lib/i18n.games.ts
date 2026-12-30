@@ -4,7 +4,7 @@ import type { Locale } from "./types";
 export const gamesStrings = {
   navGames: { kn: "ಆಟಗಳು", en: "Games" },
   gamesTitle: { kn: "ಆಟಗಳು", en: "Games" },
-  gamesSub: { kn: "ಇಂದಿನ ಪದ ಮತ್ತು ಪದಬಂಧ. ದಿನಕ್ಕೊಂದು, ಎಲ್ಲರಿಗೂ ಒಂದೇ; ನಾಳೆ ಹೊಸದು. ಆಫ್‌ಲೈನ್.", en: "Daily word and Kannada crossword. One shared puzzle a day, a new one tomorrow. Offline." },
+  gamesSub: { kn: "ದಿನಕ್ಕೊಂದು ಪದ ಮತ್ತು ಪದಬಂಧ; ಆಡು ಹುಲಿ ಮತ್ತು ಚೌಕಾಬಾರ ಯಾವಾಗ ಬೇಕಾದರೂ. ಆಫ್‌ಲೈನ್.", en: "A daily word and crossword, plus Goats and Tigers and Chowka Bara any time. Offline." },
   gamesWordSub: { kn: "ಇಂದಿನ ಪರಿಚಿತ ಕನ್ನಡ ಪದವನ್ನು 6 ಪ್ರಯತ್ನಗಳಲ್ಲಿ ಊಹಿಸಿ.", en: "Guess today's familiar Kannada word in 6 tries." },
   gameDailyLabel: { kn: "ಇಂದಿನ ಆಟ", en: "Today's puzzle" },
   padabandhaComeBackTomorrow: { kn: "ನಾಳೆ ಹೊಸ ಪದಬಂಧ ಬರುತ್ತದೆ.", en: "A new crossword arrives tomorrow." },
