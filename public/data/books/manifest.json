@@ -479,6 +479,26 @@
       "blockCount": 132
     },
     {
+      "slug": "srinivasamurthy-kaviya-solu",
+      "title": "ಕವಿಯ ಸೋಲು",
+      "titleEn": "Kaviya Solu",
+      "author": "ಎಂ. ಆರ್. ಶ್ರೀನಿವಾಸಮೂರ್ತಿ",
+      "authorEn": "M. R. Srinivasamurthy",
+      "era": "1933",
+      "form": "poem",
+      "description": "ಕಚನಿಗಾಗಿ ಹಂಬಲಿಸುವ ದೇವಯಾನಿ, ದೇವರ ಮರೆಯಲ್ಲಿ ನಿಂತು ಭರವಸೆ ನೀಡಿ ಪರಿತಪಿಸುವ ಪೂಜಾರಿ, ರಾವುತರಿಂದ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಹೊಳೆಯ ಪಾಲಾಗುವ ಲಲಿತಾಂಗಿ: ಹೀಗೆ ಕಥನ, ವಿಡಂಬನೆ ಮತ್ತು ಚಿಂತನೆ ಬೆರೆತ ಹದಿನೈದು ಕವಿತೆಗಳು ಇಲ್ಲಿವೆ. ಕೊನೆಯ ಏಕಾಂಕ ‘ಕವಿಯ ಸೋಲು’ ನಾಟಕದಲ್ಲಿ, ತನ್ನ ಕುಲವನ್ನು ಉಪಮಾನವಾಗಿ ಬಳಸಿ ಅಪಮಾನ ಮಾಡಿದ ಕವಿಯನ್ನು ಗೂಬೆಗಳ ರಾಜ ಬೆಳಗಿನ ಜಾವ ಎಬ್ಬಿಸಿ ತಪ್ಪೊಪ್ಪಿಸುತ್ತಾನೆ.",
+      "provenance": {
+        "source": "https://kn.wikisource.org/wiki/ಕವಿಯ_ಸೋಲು",
+        "license": "public-domain",
+        "licenseNote": "M. R. Srinivasamurthy (ಎಂ. ಆರ್. ಶ್ರೀನಿವಾಸಮೂರ್ತಿ, 1892–1953) died in 1953: English Wikipedia and Wikidata (Q15716827) give 16 November 1953, Kannada Wikipedia 16 September 1953 (the sources differ on the day, not the year), so the work is public domain in India (life + 60) since 1 January 2014. Kannada Wikipedia lists this 1933 collection among his works beside ರಂಗಣ್ಣನ ಕನಸಿನ ದಿನಗಳು, so he is the same writer. Text is the Kannada Wikisource transcription of the 1933 printing, printed at the Bangalore Press, Bangalore City, as the imprint page states (no publisher is named on the scan); scanned as ಪರಿವಿಡಿ:ಕವಿಯ ಸೋಲು.pdf, where the text pages are at ProofreadPage quality level 4 ('validated') except scans 102–104, which are level 1. Fifteen of the sixteen poems and the one-act verse play are included; the second poem, ತತ್ವಜ್ಞಾನಿ, was omitted by editorial decision. The whole book is credited to him; the book marks no translation and has no foreword. Every text page was compared with the scan and corrected to the print (509 changes in the whole book, listed in proofread-notes.txt). Dropped: library label, half titles, title, imprint and contents pages, blank leaves, running headers and page numbers. Printed line and stanza breaks and the speaker labels of the play are kept. Uncertain letters, the few supplied characters and the exact ಪುಟ: pages used per piece are listed in sources.txt beside this file.",
+        "author": "ಎಂ. ಆರ್. ಶ್ರೀನಿವಾಸಮೂರ್ತಿ",
+        "authorDied": 1953,
+        "retrieved": "2026-12-30"
+      },
+      "chapterCount": 16,
+      "blockCount": 278
+    },
+    {
       "slug": "gowramma-kambani",
       "title": "ಕಂಬನಿ",
       "titleEn": "Kambani",
