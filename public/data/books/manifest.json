@@ -479,6 +479,26 @@
       "blockCount": 132
     },
     {
+      "slug": "venkatakrishnayya-parantapa-vijaya",
+      "title": "ಪರಂತಪ ವಿಜಯ",
+      "titleEn": "Parantapa Vijaya",
+      "author": "ಎಂ. ವೆಂಕಟಕೃಷ್ಣಯ್ಯ",
+      "authorEn": "M. Venkatakrishnayya",
+      "era": "1914",
+      "form": "prose",
+      "description": "ಗಂಧರ್ವಪುರಿಯ ದ್ಯೂತಗೃಹದಲ್ಲಿ ಇರಿತಕ್ಕೆ ಗುರಿಯಾದ ಉದಾರಿ ಗೆಳೆಯ ಮಾಧವನ ಉಯಿಲಿನ ಹೊಣೆಯನ್ನು ಹೊತ್ತು, ಪರಂತಪನು ಕಲ್ಯಾಣಪುರಕ್ಕೆ ಹೊರಡುತ್ತಾನೆ. ಅಲ್ಲಿ ಒಲ್ಲದ ಮದುವೆಯಿಂದ ಪಾರಾಗಲು ಅವನ ನೆರವು ಬೇಡುವ ಕಾಮಮೋಹಿನಿ, ಅವಳನ್ನೂ ಆಸ್ತಿಯನ್ನೂ ಬಯಸುವ ಶಂಬರ, ಕಳ್ಳ ಉಯಿಲು ಮತ್ತು ರತ್ನಾಕರವೆಂಬ ನಿಗೂಢ ಕಟ್ಟಡ ಇವುಗಳ ನಡುವೆ ಪಾಪ ಪುಣ್ಯಗಳ ಫಲವನ್ನು ತೋರಿಸುತ್ತ ಸಾಗುವ ಸಾಹಸಕಥೆ ಇದು.",
+      "provenance": {
+        "source": "https://kn.wikisource.org/wiki/ಪರಿವಿಡಿ:ಪರಂತಪ_ವಿಜಯ_೨.djvu",
+        "license": "public-domain",
+        "licenseNote": "Author M. Venkatakrishnayya (ಎಂ. ವೆಂಕಟಕೃಷ್ಣಯ್ಯ, 1844–1933, the Mysore teacher and journalist known as ತಾತಯ್ಯ) died on 8 November 1933 (biography at mysorethathayya.org/biography.html; ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು, kannadasahithyaparishattu.in/?p=489; English Wikipedia 'M. Venkatakrishnaiah' gives 1844–1933), so his work is public domain in India (life + 60). The title page names him as the author, and both the mysorethathayya.org list of his writings and the ಪರಿಷತ್ತು page (ಪರಂತಪವಿಜಯ (ಕಾದಂಬರಿ)) list the novel as his. The title page and preface name no other source or original. Text is the Kannada Wikisource transcription of the second edition (Mysore: printed at the G.T.A. Press, 1914), scanned as ಪರಿವಿಡಿ:ಪರಂತಪ ವಿಜಯ ೨.djvu; every page used (ಪುಟ ೯, ೧೧–೧೪೬) is at ProofreadPage quality level 4 ('validated'). The pages per chapter are listed in sources.txt beside this file. The author's own ಪೀಠಿಕೆ, signed M. V., is included; the title pages, running headers, page numbers, signature marks, ornaments and blank pages were dropped. Every page was checked against the scan image 2026-12-30; paragraphs were re-joined across print-line and page breaks, and the transcription slips and the plain misprints of the 1914 print were corrected as listed in proofread-notes.txt.",
+        "author": "ಎಂ. ವೆಂಕಟಕೃಷ್ಣಯ್ಯ",
+        "authorDied": 1933,
+        "retrieved": "2026-12-30"
+      },
+      "chapterCount": 17,
+      "blockCount": 599
+    },
+    {
       "slug": "srinivasamurthy-kaviya-solu",
       "title": "ಕವಿಯ ಸೋಲು",
       "titleEn": "Kaviya Solu",
