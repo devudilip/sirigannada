@@ -539,6 +539,26 @@
       "blockCount": 278
     },
     {
+      "slug": "shyamaladevi-hubisilu",
+      "title": "ಹೂಬಿಸಿಲು",
+      "titleEn": "Hubisilu",
+      "author": "ಶ್ಯಾಮಲಾ ಬೆಳಗಾಂವಕರ",
+      "authorEn": "Shyamala Devi Belgaumkar",
+      "era": "1936",
+      "form": "kathe",
+      "description": "ತುಂಟ ಗೋವಿಂದನ ಬಾಲ್ಯದಿಂದ ಮಹಾಶಿವರಾತ್ರಿಯ ದುಃಖದವರೆಗೆ, ಹೆಣ್ಣು ನೋಡುವ ಶಾಸ್ತ್ರದ ನಗೆಯಿಂದ ಮಗನ ಪ್ರೀತಿಗಾಗಿ ಊರನ್ನೇ ಎದುರಿಸುವ ಜೋಗಿತಿ ದ್ಯಾಂವಕ್ಕನ ಧೈರ್ಯದವರೆಗೆ, ಧಾರವಾಡ ಸೀಮೆಯ ಮನೆ-ಓಣಿ-ಜಾತ್ರೆಗಳ ಬದುಕನ್ನು ಹೇಳುವ ಹತ್ತು ಕತೆಗಳು ಇಲ್ಲಿವೆ. ಪಾತ್ರಗಳು ಆಡುವ ಅಪ್ಪಟ ಧಾರವಾಡದ ಮಾತಿನಲ್ಲಿ ಹಾಸ್ಯವೂ, ಹೆಣ್ಣುಮಕ್ಕಳು ಸಹಿಸುವ ಅನ್ಯಾಯದ ನೋವೂ ಜೊತೆಜೊತೆಯಾಗಿ ಸಾಗುತ್ತವೆ.",
+      "provenance": {
+        "source": "https://kn.wikisource.org/wiki/ಹೂಬಿಸಿಲು",
+        "license": "public-domain",
+        "licenseNote": "Shyamala Devi Belgaumkar (ಶ್ಯಾಮಲಾ ಬೆಳಗಾಂವಕರ, ಶ್ಯಾಮಲಾದೇವಿ ಬೆಳಗಾವಿ / ಬೆಳಗಾಂವಕರ, born Dharwad 1910) died in 1943: Dr L. G. Meera's column on ಆರ್. ಕಲ್ಯಾಣಮ್ಮ and ಶ್ಯಾಮಲಾದೇವಿ in Kendasampige gives 1910–1943 and names ಹೂಬಿಸಿಲು as hers; Kannada Wikipedia ಶ್ಯಾಮಲಾದೇವಿ ಬೆಳಗಾವಿ gives 1 November 1943; Women Writing in India vol. I (Tharu and Lalita) is reported to give 1910–1943 (seen only through a search summary of a review, not in the book itself). The work is therefore public domain in India (life + 60) since 1 January 2004. Text is the Kannada Wikisource transcription of the first printing (ಜಯಕರ್ನಾಟಕ ಗ್ರಂಥಮಾಲೆಯ ೨೨ನೆಯ ಪುಷ್ಪ, 1936; printed at ಕಲಾಸಿಂಧು ಮುದ್ರಣಾಲಯ, ಧಾರವಾಡ; publisher ರಾಮಚಂದ್ರ ಪಾಂಡುರಂಗ ಬೆಳಗಾಂವಕರ, ಜಯಕರ್ನಾಟಕ ಕಾರ್ಯಾಲಯ, ಧಾರವಾಡ), scanned as ಪರಿವಿಡಿ:ಹೂಬಿಸಿಲು-ಶ್ಯಾಮಲಾದೇವಿ.pdf. Only the author's ten stories were taken (ಪುಟ ೧೬–೧೨೮). The publisher's note ಎರಡು ಮಾತು by her husband, the foreword ಮುನ್ನುಡಿ by ಬೆಟಗೇರಿ ಕೃಷ್ಣಶರ್ಮ, the author's own ಅರಿಕೆ, the title, imprint and contents pages, running headers and page numbers were left out. Every story page was compared with the scan image and set to the printed reading; the print's own unmistakable misprints were corrected and are listed in proofread-notes.txt, and the pages used are listed in sources.txt.",
+        "author": "ಶ್ಯಾಮಲಾ ಬೆಳಗಾಂವಕರ",
+        "authorDied": 1943,
+        "retrieved": "2026-12-30"
+      },
+      "chapterCount": 10,
+      "blockCount": 456
+    },
+    {
       "slug": "gowramma-kambani",
       "title": "ಕಂಬನಿ",
       "titleEn": "Kambani",
