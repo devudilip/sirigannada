@@ -5,27 +5,26 @@ export interface NavItem {
   /** Kannada label (always shown first). */
   labelKey: StringKey;
   icon: "home" | "search" | "book" | "stories" | "games" | "more" | "info";
-  /** Shown in the desktop header only; the five-slot bottom bar stays legible at 320 px. */
+  /** Shown in the header and its section menu only; the five-slot bottom bar stays legible at 320 px. */
   desktopOnly?: boolean;
   /** Shown in the bottom bar only. */
   mobileOnly?: boolean;
 }
 
 /**
- * Five-tab phone shell: ಮನೆ · ಹುಡುಕು · ಮಕ್ಕಳ ಕಥೆ · ಗ್ರಂಥಾಲಯ · ಇನ್ನಷ್ಟು. Owner decision 2026-09-26:
- * children's stories were hard to find behind More, so they take the middle tab, the library moves
- * one slot right, and ಆಟ moves into More (the home page's ಇಂದು block still opens the daily games).
- * Search points at the dictionary. Desktop lists the sections directly instead of More.
+ * One order everywhere: ಮನೆ · ಕಥೆ · ಆಟಗಳು · ಪುಸ್ತಕ, then the rest. Owner decision 2026-12-30: games were
+ * hard to find behind More on a phone, so they take the middle tab. ನಿಘಂಟು moves to the top of More;
+ * the home page's search box and its first card still open it.
  */
 export const NAV_ITEMS: NavItem[] = [
-  { href: "/", labelKey: "navHome", icon: "home", mobileOnly: true },
+  { href: "/", labelKey: "navHome", icon: "home" },
+  { href: "/children", labelKey: "navStoriesShort", icon: "stories", mobileOnly: true },
+  { href: "/children", labelKey: "navChildren", icon: "stories", desktopOnly: true },
+  { href: "/games", labelKey: "navGames", icon: "games" },
+  { href: "/library", labelKey: "navLibraryShort", icon: "book", mobileOnly: true },
+  { href: "/library", labelKey: "navLibrary", icon: "book", desktopOnly: true },
   { href: "/dictionary", labelKey: "navDictionary", icon: "search", desktopOnly: true },
-  { href: "/dictionary", labelKey: "navDictionary", icon: "search", mobileOnly: true },
-  { href: "/children", labelKey: "navChildrenShort", icon: "stories", mobileOnly: true },
-  { href: "/library", labelKey: "navLibrary", icon: "book" },
-  { href: "/children", labelKey: "navChildren", icon: "book", desktopOnly: true },
   { href: "/proverbs", labelKey: "proverbsTitle", icon: "info", desktopOnly: true },
-  { href: "/games", labelKey: "navGames", icon: "games", desktopOnly: true },
   { href: "/learn", labelKey: "learnTitle", icon: "info", desktopOnly: true },
   { href: "/tools", labelKey: "navTools", icon: "info", desktopOnly: true },
   { href: "/more", labelKey: "navMore", icon: "more", mobileOnly: true },
@@ -45,11 +44,11 @@ export function isActive(pathname: string, href: string): boolean {
 }
 
 /**
- * Phone tab bar: More covers the sections it lists (games included); the children's tab covers the
+ * Phone tab bar: More covers the sections it lists (the dictionary included); the children's tab covers the
  * hub, its story pages and the picture-book reader, so a reader is never told they are "in the
  * library" while looking at picture books.
  */
 export function isTabActive(pathname: string, href: string): boolean {
-  if (href === "/more") return ["/more", "/games", "/collections", "/tools", "/about", "/credits", "/contact", "/learn", "/proverbs"].some((p) => isActive(pathname, p));
+  if (href === "/more") return ["/more", "/dictionary", "/search", "/collections", "/tools", "/about", "/credits", "/contact", "/learn", "/proverbs"].some((p) => isActive(pathname, p));
   return isActive(pathname, href);
 }

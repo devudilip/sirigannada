@@ -28,7 +28,7 @@ export function BottomNav() {
                 }`}
               >
                 <NavIcon icon={item.icon} />
-                <span className="text-base font-semibold leading-none">{t(item.href === "/dictionary" ? "navDictionaryShort" : item.href === "/library" ? "navLibraryShort" : item.href === "/children" ? "navStoriesShort" : item.labelKey)}</span>
+                <span className="text-base font-semibold leading-none">{t(item.labelKey)}</span>
               </Link>
             </li>
           );

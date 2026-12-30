@@ -14,16 +14,16 @@ export function MoreIndex() {
   return (
     <div className="flex flex-col gap-8">
       <section>
+        <SectionHeading k="moreExplore" />
+        <ul>{EXPLORE.map((row) => <li key={row.href}><DestinationLink href={row.href} titleKey={row.titleKey} subKey={row.subKey} compact /></li>)}</ul>
+      </section>
+      <section>
         <SectionHeading k="moreMine" />
         <ul>
           {MINE.map((row) => (
             <li key={row.href}><DestinationLink href={row.href} titleKey={row.titleKey} subKey={row.subKey} compact /></li>
           ))}
         </ul>
-      </section>
-      <section>
-        <SectionHeading k="moreExplore" />
-        <ul>{EXPLORE.map((row) => <li key={row.href}><DestinationLink href={row.href} titleKey={row.titleKey} subKey={row.subKey} compact /></li>)}</ul>
       </section>
       <section>
         <SectionHeading k="moreTools" />

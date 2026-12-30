@@ -3,6 +3,7 @@
 import { useT } from "@/components/providers/AppProviders";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BoardLines } from "@/features/aaduhuli/components/BoardLines";
+import { Seeds } from "@/features/aliguli/components/Seeds";
 import { PawnMark } from "@/features/chowkabara/components/PawnMark";
 import { BoardGameBlock } from "./BoardGameBlock";
 import { CrosswordBlock } from "./CrosswordBlock";
@@ -27,6 +28,18 @@ export function GamesIndex() {
             <div className="grid size-full grid-cols-2 place-items-center border border-line-strong bg-elevated">
               {([0, 1, 2, 3] as const).map((seat) => (
                 <PawnMark key={seat} seat={seat} className="size-7" />
+              ))}
+            </div>
+          }
+        />
+        <BoardGameBlock
+          href="/games/aliguli-mane"
+          titleKey="aliguliTitle"
+          subKey="aliguliSub"
+          art={
+            <div className="grid size-full grid-cols-2 gap-1 rounded-md border border-line-strong bg-elevated p-1">
+              {[5, 3, 1, 4].map((count) => (
+                <Seeds key={count} count={count} className="size-full rounded-full border border-line-strong bg-surface" />
               ))}
             </div>
           }

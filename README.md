@@ -21,7 +21,7 @@ Screenshots updated **5 November 2026**. Daily selections and saved reading prog
 
 ## ಆರಂಭಿಸಿ · Start here
 
-- **Phone:** the bottom bar opens Home, Dictionary, Children's stories, Library and More. The header's section menu also reaches Proverbs, Games, Learn and Tools.
+- **Phone:** the bottom bar opens Home, Stories, Games, Books and More. The dictionary opens from the search box on Home, from More, and from the header's section menu, which also reaches Proverbs, Learn and Tools.
 - **Computer:** use the section navigation below the header.
 - **Language and theme:** available in the header on both screen sizes.
 - **Home:** search for a word, resume a book, or choose a destination. Story and classic shelves rotate daily with a mix of reading levels, narration and literary forms; refreshes keep the same selection while your reading state is unchanged. “Continue reading” returns to your latest unfinished classic; “Today's reading pick” suggests an unstarted, unfinished book and hides when none remain.
@@ -37,7 +37,7 @@ Catalogue snapshot: **5 November 2026**.
 | [ಮಕ್ಕಳ ಕಥೆಗಳು · Children's stories](https://www.sirigannada.in/children) | Explore Panchatantra and folk retellings, and **967 picture books**, including **93 with narration**. |
 | [ಗಾದೆಗಳು · Proverbs](https://www.sirigannada.in/proverbs) | Browse **2,194 source sayings** by search or letter; punctuation-only variants are grouped. |
 | [ಕಲಿ · Learn](https://www.sirigannada.in/learn) | Explore the alphabet, letter recognition, word meanings, gunitakshara and favourite-word practice. |
-| [ಆಟಗಳು · Games](https://www.sirigannada.in/games) | Play the daily Kannada word game and Kannada/English crosswords. |
+| [ಆಟಗಳು · Games](https://www.sirigannada.in/games) | Play the daily Kannada word game, Kannada/English crosswords, and three traditional board games. |
 | [ಸಲಕರಣೆಗಳು · Tools](https://www.sirigannada.in/tools) | Transliterate, convert numbers or Nudi/Baraha text, check text and manage offline storage. |
 | [ನನ್ನ ಸಂಗ್ರಹಗಳು · Collections](https://www.sirigannada.in/collections) | Keep words, verses and proverbs together on your device; import or export collections. |
 
@@ -84,6 +84,8 @@ Practice includes letter sounds, first letters, Kannada-to-English meanings, gun
 
 - **Daily word:** guess a familiar 2–4-akshara Kannada word in six tries. A conjunct such as `ನ್ನ` occupies one square. Use your keyboard or the built-in Kannada keyboard. Valid guesses come from the dictionary; daily answers are curated.
 - **Padabandha:** choose Kannada or English and solve crossing words from clues, with hints, checking and local progress.
+
+- **Traditional board games:** ಆಡು ಹುಲಿ ಆಟ, ಚೌಕಾಬಾರ and ಅಳಿಗುಳಿ ಮಣೆ, against the phone or with friends on one phone.
 
 Home's **Today** section links to both daily games and shows your progress. New puzzles follow your device's local date.
 

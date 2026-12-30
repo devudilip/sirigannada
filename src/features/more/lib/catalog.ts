@@ -7,16 +7,16 @@ export interface MoreEntry {
 }
 
 /**
- * ನನ್ನದು · Mine: what the reader has saved, plays or is learning. ಮಕ್ಕಳ ಕಥೆಗಳು has its own phone
- * tab, so it is not repeated here; ಆಟಗಳು lives here since it left the tab bar (2026-09-26).
+ * ನನ್ನದು · Mine: what the reader has saved or is learning. ಮಕ್ಕಳ ಕಥೆಗಳು and ಆಟಗಳು
+ * have their own phone tabs, so they are not repeated here.
  */
 export const MINE: readonly MoreEntry[] = [
   { href: "/collections", titleKey: "collectionsTitle", subKey: "collectionsSub" },
 ];
 
 export const EXPLORE: readonly MoreEntry[] = [
+  { href: "/dictionary", titleKey: "navDictionary", subKey: "homeDictionarySub" },
   { href: "/learn", titleKey: "learnTitle", subKey: "learnSub" },
-  { href: "/games", titleKey: "gamesTitle", subKey: "gamesSub" },
   { href: "/proverbs", titleKey: "proverbsTitle", subKey: "proverbsSub" },
 ];
 
