@@ -16,7 +16,6 @@ export const offlineStrings = {
   offlineCategoryBooks: { kn: "ಪುಸ್ತಕಗಳು", en: "Books" },
   offlineCategoryProverbs: { kn: "ಗಾದೆಗಳು", en: "Proverbs" },
   offlineFilesOf: { kn: "{done} / {total} ಕಡತಗಳು", en: "{done} of {total} files" },
-  offlineSizeLabel: { kn: "ಗಾತ್ರ", en: "Size" },
   offlineStatusReady: { kn: "ಸಿದ್ಧವಾಗಿದೆ", en: "Ready offline" },
   offlineStatusPartial: { kn: "ಭಾಗಶಃ ಸಿದ್ಧ", en: "Partially ready" },
   offlineStatusEmpty: { kn: "ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಇಲ್ಲ", en: "Not available offline" },
@@ -31,5 +30,4 @@ export const offlineStrings = {
     en: "Clear {category} from offline storage? You'll need to download it again to use it offline.",
   },
   offlineClearConfirmAction: { kn: "ಹೌದು, ಅಳಿಸಿ", en: "Yes, clear it" },
-  offlineRefresh: { kn: "ಸ್ಥಿತಿ ಮರುಪರಿಶೀಲಿಸಿ", en: "Recheck status" },
 } as const satisfies Record<string, Record<Locale, string>>;

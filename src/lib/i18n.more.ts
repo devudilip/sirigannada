@@ -9,9 +9,7 @@ export const moreStrings = {
   // 1h Games hub
   gamesSamePuzzles: { kn: "ಎಲ್ಲರಿಗೂ ಒಂದೇ ಒಗಟುಗಳು", en: "same puzzles for everyone" },
   gamesPlay: { kn: "ಆಡಿ", en: "Play" },
-  gamesResume: { kn: "ಮುಂದುವರಿಸಿ", en: "Resume" },
   gamesTomorrowNote: { kn: "ನಾಳೆ ಮಧ್ಯರಾತ್ರಿಗೆ ಹೊಸದು — ನಿಮ್ಮ ಸಮಯದಲ್ಲಿ.", en: "Tomorrow is new at midnight, your time." },
-  gamesCrosswordPreview: { kn: "ಪದಬಂಧದ ಮಾದರಿ", en: "Crossword preview" },
 
   // 1i Word game
   wordGameDayKicker: { kn: "ಪದ · #{n} · {date}", en: "Word · #{n} · {date}" },

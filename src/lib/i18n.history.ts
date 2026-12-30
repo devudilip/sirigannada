@@ -47,13 +47,10 @@ export const historyStrings = {
   historyTierLegend: { kn: "ಐತಿಹ್ಯ", en: "Legend" },
   historyDisputed: { kn: "ವಿವಾದಿತ", en: "Disputed" },
   historyQuote: { kn: "ಉಲ್ಲೇಖ", en: "Quotation" },
-  historySourceLink: { kn: "ಮೂಲ ನೋಡಿ", en: "View source" },
   historyMapLink: { kn: "ಸ್ಥಳ ನೋಡಿ", en: "Find the place" },
   historyAbout: { kn: "ಈ ಕಥೆಯ ಬಗ್ಗೆ", en: "About this story" },
-  historyIllustrations: { kn: "ಚಿತ್ರಗಳ ಬಗ್ಗೆ", en: "About the pictures" },
   historyContentNote: { kn: "ಸೂಚನೆ", en: "Note" },
   historyLicense: { kn: "ಬರಹದ ಪರವಾನಗಿ", en: "Text licence" },
   historyProvenance: { kn: "ಬರಹದ ಮೂಲ", en: "Text source" },
-  historyBackToSeries: { kn: "ಸರಣಿಗೆ", en: "Back to series" },
   historyAge: { kn: "{age} ವಯಸ್ಸಿನವರಿಗೆ", en: "Ages {age}" },
 } as const;

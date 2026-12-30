@@ -20,7 +20,4 @@ export const shareCardStrings = {
   shareCardCopyLink: { kn: "ಕೊಂಡಿ ನಕಲಿಸಿ", en: "Copy link" },
   shareCardCopied: { kn: "ನಕಲಾಯಿತು", en: "Copied" },
   shareCardRefused: { kn: "ಈ ಪಠ್ಯದಿಂದ ಚಿತ್ರ ಮಾಡಲಾಗಲಿಲ್ಲ", en: "Can’t make an image from this text" },
-  shareCardSizePortrait: { kn: "4:5", en: "4:5" },
-  shareCardSizeSquare: { kn: "1:1", en: "1:1" },
-  shareCardPreviewTitle: { kn: "ಹಂಚಿಕೆ ಚಿತ್ರ ಮುನ್ನೋಟ", en: "Share card preview" },
 } as const satisfies Record<string, Record<Locale, string>>;
