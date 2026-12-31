@@ -3,6 +3,7 @@
 import { useT } from "@/components/providers/AppProviders";
 import { SAFE_SQUARES, SIZE, squareAt, type Seat } from "../lib/board";
 import type { GameState } from "../lib/game";
+import type { Scene } from "../lib/scenes";
 import { PawnMark } from "./PawnMark";
 
 interface Props {
@@ -10,11 +11,13 @@ interface Props {
   /** Pawns the person may move now; empty while the phone plays. */
   movable: readonly number[];
   names: readonly string[];
+  /** What is being played back; its square is marked. */
+  scene: Scene | null;
   onPawn: (pawn: number) => void;
 }
 
 /** The 5×5 board. Pawns of one player on one square are drawn once, with a count. */
-export function ChowkaBoard({ state, movable, names, onPawn }: Props) {
+export function ChowkaBoard({ state, movable, names, scene, onPawn }: Props) {
   const t = useT();
   const { seats, pawns, turn } = state;
   return (
@@ -31,9 +34,11 @@ export function ChowkaBoard({ state, movable, names, onPawn }: Props) {
           ...(pawn === undefined ? [] : [t("chowkaMoveHere")]),
         ].join(", ");
         const content = <SquareContent safe={SAFE_SQUARES.has(square)} groups={groups} />;
+        const marked = scene?.square === square;
+        const tone = !marked ? "bg-elevated" : scene.kind === "step" ? "bg-gold-soft" : "square-flash z-10 bg-accent-soft outline-4 -outline-offset-2 outline-accent-strong";
         const base = "relative flex aspect-square items-center justify-center border border-line-strong";
         return pawn === undefined ? (
-          <div key={square} role="img" aria-label={label} className={`${base} bg-elevated`}>{content}</div>
+          <div key={square} role="img" aria-label={label} className={`${base} ${tone}`}>{content}</div>
         ) : (
           <button key={square} type="button" aria-label={label} onClick={() => onPawn(pawn)} className={`${base} z-10 bg-accent-soft outline-3 -outline-offset-2 outline-accent-strong`}>
             {content}
