@@ -3,20 +3,16 @@
 import { useApp } from "@/components/providers/AppProviders";
 import { Button } from "@/components/ui/Button";
 import { ChoiceRow } from "@/features/games/components/ChoiceRow";
+import { OpponentSetup } from "@/features/online/components/OpponentSetup";
 import type { Session } from "../lib/session";
 import { text } from "../lib/text";
+import { ALIGULI_ONLINE } from "./AliguliOnline";
 
 /** Choices before a game: the phone or a friend, who starts, and how clever the phone is. */
 export function AliguliSetup({ session, onChange, onStart }: { session: Session; onChange: (patch: Partial<Session>) => void; onStart: () => void }) {
   const { locale, t } = useApp();
   return (
-    <div className="flex flex-col gap-5">
-      <ChoiceRow
-        legend={t("boardOpponent")}
-        value={session.mode}
-        onChange={(mode) => onChange({ mode })}
-        choices={[{ value: "phone", label: t("boardVsPhone") }, { value: "friends", label: t("boardVsFriend") }]}
-      />
+    <OpponentSetup info={ALIGULI_ONLINE} value={session.mode} onChange={(mode) => onChange({ mode })}>
       {session.mode === "phone" && (
         <>
           <ChoiceRow
@@ -36,6 +32,6 @@ export function AliguliSetup({ session, onChange, onStart }: { session: Session;
       <Button size="lg" onClick={onStart} className="self-start">
         {t("boardStart")}
       </Button>
-    </div>
+    </OpponentSetup>
   );
 }

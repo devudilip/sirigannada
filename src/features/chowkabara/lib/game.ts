@@ -1,11 +1,11 @@
-import { HOME_STEP, OUTER_LENGTH, SAFE_SQUARES, squareAt, type Seat } from "./board";
+import { HOME_STEP, LAST_OUTER_STEP, SAFE_SQUARES, squareAt, type Seat } from "./board";
 
 export const PAWNS = 4;
 export const SHELLS = 4;
 /** The third ಚೌಕ or ಬಾರ in a row is lost, and so is the turn. */
 const BIG_THROWS_LIMIT = 3;
 
-export type Note = "bust" | "noMove" | "hit" | "home" | null;
+export type Note = "bust" | "noMove" | "hit" | "home" | "draw" | null;
 
 export interface GameState {
   seats: readonly Seat[];
@@ -52,12 +52,14 @@ export function randomShells(random: () => number = Math.random): boolean[] {
   return Array.from({ length: SHELLS }, () => random() < 0.5);
 }
 
-/** Where a pawn lands, or null if it would overshoot the centre. Without a hit it keeps circling. */
+/** Where a pawn lands, or null if the throw is too big: the centre, or without a hit the last square before the pawn's own home, is as far as it goes. */
 export function destination(step: number, value: number, hasHit: boolean): number | null {
-  if (step === HOME_STEP) return null;
-  if (!hasHit) return (step + value) % OUTER_LENGTH;
-  return step + value <= HOME_STEP ? step + value : null;
+  const to = step + value;
+  return to <= (hasHit ? HOME_STEP : LAST_OUTER_STEP) ? to : null;
 }
+
+/** Every pawn of every player waits before a closed inner ring, so nobody can move again. */
+const isDeadlock = ({ pawns, hasHit }: GameState) => !hasHit.some(Boolean) && pawns.every((steps) => steps.every((step) => step === LAST_OUTER_STEP));
 
 /** Pawns of the player in turn that can use `value`. */
 export function movablePawns(state: GameState, value: number): number[] {
@@ -93,7 +95,10 @@ export function movePawn(state: GameState, pawn: number): GameState {
   const value = throwValue(state.shells);
   const from = state.pawns[turn]![pawn];
   const to = from === undefined ? null : destination(from, value, state.hasHit[turn]!);
-  if (to === null) return state;
+  if (to === null) {
+    // A throw that moves nothing never gets this far, except in a game begun when pawns could still go round again.
+    return movablePawns(state, value).length > 0 ? state : { ...state, phase: "throw", note: "noMove", noteBy: turn, turn: nextTurn(state), bigThrows: 0 };
+  }
   const hits = pawnsHitAt(state, turn, to);
   const pawns = state.pawns.map((steps, player) =>
     steps.map((step, i) => {
@@ -109,6 +114,7 @@ export function movePawn(state: GameState, pawn: number): GameState {
     noteBy: turn,
   };
   if (pawns[turn]!.every((step) => step === HOME_STEP)) return { ...moved, phase: "over" };
+  if (isDeadlock(moved)) return { ...moved, phase: "over", note: "draw" };
   const again = isBig(value) || hits.length > 0;
   return again ? { ...moved, phase: "throw" } : { ...moved, phase: "throw", turn: nextTurn(state), bigThrows: 0 };
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { useApp } from "@/components/providers/AppProviders";
+import { TurnBar } from "@/features/games/components/TurnBar";
 import type { Frame, GameState, Player } from "../lib/game";
 import { text } from "../lib/text";
 import type { LastTurn } from "./AliguliGame";
@@ -14,21 +15,18 @@ interface Props {
   you: Player | null;
   /** What to say while someone else plays, in place of their name. */
   otherTurn?: string;
+  /** The person holding this phone may play now. */
+  ready: boolean;
 }
 
 /** Two lines above the board: whose turn it is, and what the last turn brought. */
-export function AliguliStatus({ game, frame, last, names, you, otherTurn }: Props) {
+export function AliguliStatus({ game, frame, last, names, you, otherTurn, ready }: Props) {
   const { locale, t } = useApp();
   const result = last ? text(locale, last.taken > 0 ? "took" : "tookNone", { name: names[last.by], n: last.taken }) : "";
 
   if (frame && last) {
     const detail = frame.kind === "capture" ? result : frame.kind === "empty" ? text(locale, "empty") : text(locale, "hand", { n: frame.hand });
-    return (
-      <div className="mb-1 min-h-14">
-        <p className="text-lg font-semibold text-ink">{text(locale, "sowing", { name: names[last.by] })}</p>
-        <p className="text-sm text-secondary">{detail}</p>
-      </div>
-    );
+    return <TurnBar strong={false} headline={text(locale, "sowing", { name: names[last.by] })} detail={detail} />;
   }
 
   let headline: string;
@@ -38,10 +36,5 @@ export function AliguliStatus({ game, frame, last, names, you, otherTurn }: Prop
   else headline = otherTurn ?? text(locale, "turnOf", { name: names[game.turn] });
   const hint = you !== null ? "hint" : game.turn === 0 ? "hintNear" : "hintFar";
   const note = game.outcome !== null ? text(locale, "leftovers") : result || (you === null || game.turn === you ? text(locale, hint) : "");
-  return (
-    <div aria-live="polite" className="mb-1 min-h-14">
-      <p className="text-lg font-semibold text-ink">{headline}</p>
-      <p className="text-sm text-secondary">{note}</p>
-    </div>
-  );
+  return <TurnBar strong={ready} headline={headline} detail={note} />;
 }

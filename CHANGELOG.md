@@ -7,6 +7,10 @@ All notable changes to Sirigannada are recorded here. Dates are UTC.
 ### Features
 - ಚೌಕಾಬಾರ, ಆಡು ಹುಲಿ ಆಟ and ಅಳಿಗುಳಿ ಮಣೆ online (`/games/<game>/online`): make a link, send it to friends, and play from your own phones, with no account. A lost connection or a refresh returns you to your seat, and the phone can play for someone who has gone. When the free server plan runs out for the day, players are told why and when it opens again. Needs the room server in `apps/game-rooms`; `/privacy` updated to match
 - ಚೌಕಾಬಾರ is easier to follow: a clear turn bar, the player's mark on the throw button, tumbling cowries, pawns that walk square by square, and a hit shown on the board before the pawn goes back. Cowrie and hit sounds, with a mute button
+- ಆಡು ಹುಲಿ ಆಟ is easier to follow, above all online: a clear turn bar on both phones, pieces that slide, a tiger that leaps, the goat shown being taken, and a trail and a cross that stay until the next move. ಅಳಿಗುಳಿ ಮಣೆ has the same turn bar
+- ಆಡು ಹುಲಿ ಆಟ has sounds too, on one phone and online: a tap for a goat, a heavier one for a tiger, a knock for a capture. One mute choice for both games
+- ಚೌಕಾಬಾರ rule: until you hit a pawn, yours stop on the square just before their home instead of going round again. If every player's pawns end up waiting there, the game is a draw
+- Playing online is now one of the answers to ಯಾರ ಜೊತೆ? in all three board games, and the link is made right there; the home page and `/games` say so
 - Phone tab bar is now ಮನೆ · ಕಥೆ · ಆಟಗಳು · ಪುಸ್ತಕ · ಇನ್ನಷ್ಟು, and the header follows the same order; ನಿಘಂಟು is at the top of More
 - ಅಳಿಗುಳಿ ಮಣೆ at `/games/aliguli-mane`, against the phone or a friend, with every seed shown as it is sown
 - Android app (Trusted Web Activity) project in `apps/android/`, package `in.sirigannada.app` (#47)

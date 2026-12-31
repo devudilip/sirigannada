@@ -4,16 +4,17 @@ import type { ReactNode } from "react";
 import { useApp } from "@/components/providers/AppProviders";
 import { GameRules } from "@/features/games/components/GameRules";
 import { PlayHeader } from "@/features/games/components/PlayHeader";
+import { SoundToggle } from "@/features/games/components/SoundToggle";
+import { TurnBar } from "@/features/games/components/TurnBar";
+import { wakeSound } from "@/features/games/lib/sound";
 import { caption, type Cast } from "../lib/captions";
 import { movablePawns, throwValue, type GameState } from "../lib/game";
 import { RULES } from "../lib/rules";
 import type { Scene } from "../lib/scenes";
-import { wakeSound } from "../lib/sound";
 import { ChowkaBoard } from "./ChowkaBoard";
+import { PawnMark } from "./PawnMark";
 import { ScoreRow } from "./ScoreRow";
-import { SoundToggle } from "./SoundToggle";
 import { ThrowRow } from "./ThrowRow";
-import { TurnBar } from "./TurnBar";
 
 interface Props {
   game: GameState;
@@ -45,11 +46,8 @@ export function ChowkaTable({ game, scene, cast, ready, waitLabel, soundOn, onSo
   const thrower = game.shells ? (scene?.by ?? (game.phase === "move" ? game.turn : game.noteBy)) : game.turn;
   return (
     <>
-      <div className="flex items-start justify-between">
-        <PlayHeader k="chowkaTitle" />
-        <div className="-mt-5"><SoundToggle on={soundOn} onChange={(on) => { wakeSound(); onSound(on); }} /></div>
-      </div>
-      <TurnBar seat={seat} strong={ready} {...caption(locale, cast, game, scene)} />
+      <PlayHeader k="chowkaTitle"><SoundToggle on={soundOn} onChange={onSound} /></PlayHeader>
+      <TurnBar icon={<PawnMark seat={seat} className="size-9 shrink-0" />} strong={ready} {...caption(locale, cast, game, scene)} />
       {notice}
       <ChowkaBoard
         state={shown}

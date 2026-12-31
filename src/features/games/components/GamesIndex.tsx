@@ -19,6 +19,7 @@ export function GamesIndex() {
       <p className="rule-section pt-3 text-sm text-muted">{t("gamesTomorrowNote")}</p>
       <section className="flex flex-col gap-6">
         <SectionHeading k="gamesTraditional" />
+        <p className="-mt-3 text-base text-secondary">{t("gamesTraditionalSub")}</p>
         <BoardGameBlock href="/games/aadu-huli" titleKey="huliTitle" subKey="huliSub" art={<BoardLines strokeWidth={2} className="size-full" />} />
         <BoardGameBlock
           href="/games/chowka-bara"

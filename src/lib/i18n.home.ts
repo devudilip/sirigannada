@@ -6,7 +6,7 @@ export const homeStrings = {
   homeFeaturedBook: { kn: "ಇಂದಿನ ಓದಿನ ಆಯ್ಕೆ", en: "Today’s reading pick" },
   homeStartReading: { kn: "ಪುಸ್ತಕ ಓದಿ", en: "Open the book" },
   languageSwitchLabel: { kn: "English", en: "ಕನ್ನಡ" },
-  homeGamesSub: { kn: "ದಿನದ ಪದ, ಪದಬಂಧ, ಆಡು ಹುಲಿ, ಚೌಕಾಬಾರ, ಅಳಿಗುಳಿ ಮಣೆ.", en: "Daily word, crossword and traditional board games." },
+  homeGamesSub: { kn: "ಪದಬಂಧ, ಆಡು ಹುಲಿ, ಚೌಕಾಬಾರ, ಅಳಿಗುಳಿ ಮಣೆ. ಗೆಳೆಯರ ಜೊತೆ ಆನ್‌ಲೈನ್ ಕೂಡ ಆಡಿ.", en: "Crossword and traditional board games. Play online with friends too." },
   homeLearnDescription: { kn: "ಅಕ್ಷರ ಪರಿಚಯ ಮತ್ತು ಬರವಣಿಗೆ ಅಭ್ಯಾಸ.", en: "Meet the alphabet and practise writing." },
   navLibraryShort: { kn: "ಪುಸ್ತಕ", en: "Books" },
   navStoriesShort: { kn: "ಕಥೆ", en: "Stories" },

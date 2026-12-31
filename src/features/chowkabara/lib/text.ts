@@ -15,13 +15,13 @@ export const TEXT = {
   hit: { kn: "ಹೊಡೆತ! {whose} ಕಾಯಿ ಸಿಕ್ಕಿಬಿತ್ತು.", en: "Hit! It landed on {whose} pawn." },
   back: { kn: "{whose} ಕಾಯಿ ಶುರುವಿನ ಮನೆಗೆ ವಾಪಸ್.", en: "Back to the start for {whose} pawn." },
   lastHit: { kn: "{name}: ಕಾಯಿ ಹೊಡೆದಾಯಿತು!", en: "{name} hit a pawn!" },
+  draw: { kn: "ಆಟ ಸಮ!", en: "It is a draw!" },
+  drawWhy: { kn: "ಯಾರೂ ಕಾಯಿ ಹೊಡೆದಿಲ್ಲ, ಯಾರಿಗೂ ಒಳದಾರಿ ತೆರೆದಿಲ್ಲ.", en: "Nobody hit a pawn, so the inner ring is closed to everyone." },
   shellsOf: { kn: "{name}: ಕವಡೆ", en: "{name}: cowries" },
   shellsValue: { kn: "{name}: {n} ಬಿತ್ತು", en: "{name}: {n}" },
   phoneTurn: { kn: "ಫೋನ್ ಸರದಿ", en: "Phone's turn" },
   wait: { kn: "ತಾಳಿ…", en: "Wait…" },
   pickPawn: { kn: "ಕಾಯಿ ನಡೆಸಿ", en: "Move a pawn" },
-  soundOff: { kn: "ಸದ್ದು ನಿಲ್ಲಿಸಿ", en: "Mute" },
-  soundOn: { kn: "ಸದ್ದು ಬರಲಿ", en: "Turn sound on" },
   turnOther: { kn: "{name}: ಸರದಿ", en: "{name}'s turn" },
 } as const satisfies Record<string, Record<Locale, string>>;
 

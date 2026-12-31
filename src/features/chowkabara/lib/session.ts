@@ -1,5 +1,5 @@
 import { readStorage, writeStorage } from "@/lib/storage";
-import type { GameState } from "./game";
+import { movablePawns, movePawn, throwValue, type GameState } from "./game";
 
 export type PlayerCount = 2 | 3 | 4;
 
@@ -19,7 +19,9 @@ export function loadSession(): Session {
   if (!stored || (stored.mode !== "phone" && stored.mode !== "friends") || ![2, 3, 4].includes(stored.players ?? 0)) return DEFAULT_SESSION;
   const players = stored.players as PlayerCount;
   const game = stored.game?.pawns?.length === players ? stored.game : null;
-  return { mode: stored.mode, players, game };
+  // A game begun when pawns could still go round again may hold a throw that no pawn can use now.
+  const stuck = game?.phase === "move" && game.shells && movablePawns(game, throwValue(game.shells)).length === 0;
+  return { mode: stored.mode, players, game: stuck ? movePawn(game, 0) : game };
 }
 
 export function saveSession(session: Session): void {

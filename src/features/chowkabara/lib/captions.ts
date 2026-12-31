@@ -68,6 +68,7 @@ export function caption(locale: Locale, { names, owners, you, controls }: Cast, 
     }[scene.kind]();
     return { headline: turn(scene.by), detail };
   }
+  if (game.note === "draw") return { headline: text(locale, "draw"), detail: text(locale, "drawWhy") };
   if (game.phase === "over") return { headline: translate(locale, "chowkaWon", { name: names[game.turn]! }), detail: "" };
   const yours = controls(game.turn);
   if (game.phase === "move") {

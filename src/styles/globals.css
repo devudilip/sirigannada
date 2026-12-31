@@ -150,6 +150,41 @@
 @utility square-flash {
   animation: square-flash 300ms ease-in-out infinite alternate;
 }
+/* ಆಡು ಹುಲಿ: `MovingPiece` gives the point a piece comes from; it ends where it stands. */
+@utility piece-place {
+  animation: piece-place 300ms ease-out;
+}
+@utility piece-walk {
+  animation: piece-walk 600ms ease-in-out both;
+}
+@utility piece-leap {
+  animation: piece-walk 750ms ease-in-out both, piece-jump 750ms ease-in-out;
+}
+@utility goat-taken {
+  animation: goat-taken 1500ms ease-in both;
+}
+@utility goat-ring {
+  animation: goat-ring 750ms ease-out 2 both;
+}
+@keyframes piece-place {
+  from { scale: 2; opacity: 0; }
+}
+@keyframes piece-walk {
+  from { left: var(--from-x); top: var(--from-y); }
+}
+@keyframes piece-jump {
+  50% { scale: 1.7; }
+}
+@keyframes goat-taken {
+  10%, 30% { transform: rotate(-16deg); }
+  20%, 40% { transform: rotate(16deg); }
+  55% { transform: none; opacity: 1; }
+  to { transform: scale(0.2); opacity: 0; }
+}
+@keyframes goat-ring {
+  from { scale: 0.7; }
+  to { scale: 1.8; opacity: 0; }
+}
 @keyframes cowrie-toss {
   to { transform: translateY(-14px) rotate(200deg); }
 }

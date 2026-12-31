@@ -21,10 +21,10 @@ describe("scenes of a throw", () => {
 });
 
 describe("scenes of a move", () => {
-  it("walks one square at a time, round the corner of the outer ring too", () => {
-    const before = thrown(3, { pawns: [[14, 0, 0, 0], [0, 0, 0, 0]] });
+  it("walks one square at a time, from the outer ring into the inner one", () => {
+    const before = thrown(3, { pawns: [[14, 0, 0, 0], [0, 0, 0, 0]], hasHit: [true, false] });
     const scenes = moveScenes(before, 0, movePawn(before, 0));
-    expect(scenes.map((s) => s.square)).toEqual([15, 0, 1].map((step) => squareAt(0, step)));
+    expect(scenes.map((s) => s.square)).toEqual([15, 16, 17].map((step) => squareAt(0, step)));
     expect(scenes.every((s) => s.kind === "step")).toBe(true);
   });
   it("shows both pawns on the square at the hit, then the hit pawn back on its start", () => {
@@ -43,6 +43,10 @@ describe("scenes of a move", () => {
 });
 
 describe("captions", () => {
+  it("says why a game is a draw", () => {
+    const before = thrown(1, { pawns: [[14, 15, 15, 15], [15, 15, 15, 15]] });
+    expect(caption("en", localCast("en", "phone", 2), movePawn(before, 0), null)).toMatchObject({ headline: "It is a draw!" });
+  });
   it("names the owner of the pawn that was hit", () => {
     const before = thrown(1, { pawns: [[0, 0, 0, 0], [9, 0, 0, 0]] });
     const after = movePawn(before, 0);

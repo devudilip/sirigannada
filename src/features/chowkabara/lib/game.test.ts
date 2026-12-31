@@ -43,9 +43,32 @@ describe("throws", () => {
 });
 
 describe("moves", () => {
-  it("circles the outer ring until the player has hit someone", () => {
-    expect(destination(15, 2, false)).toBe(1);
+  it("stops just before home until the player has hit someone", () => {
+    expect(destination(13, 2, false)).toBe(15);
+    expect(destination(14, 2, false)).toBeNull();
+    expect(destination(15, 1, false)).toBeNull();
     expect(destination(15, 2, true)).toBe(17);
+  });
+  it("lets a waiting pawn in as soon as another of the player's pawns hits", () => {
+    const before = at([[15, 0, 15, 15], [9, 0, 0, 0]]);
+    const hit = movePawn(throwShells(before, up(1)), 1);
+    expect(hit.hasHit[0]).toBe(true);
+    expect(movePawn(throwShells(hit, up(1)), 0).pawns[0]![0]).toBe(16);
+  });
+  it("passes a player who waits, and the others play on", () => {
+    expect(throwShells(at([[15, 15, 15, 15], [3, 0, 0, 0]]), up(3))).toMatchObject({ note: "noMove", turn: 1, phase: "throw" });
+  });
+  it("is a draw once every pawn of every player waits", () => {
+    const last = throwShells(at([[15, 15, 15, 14], [15, 15, 15, 15]]), up(1));
+    expect(movePawn(last, 3)).toMatchObject({ phase: "over", note: "draw" });
+    expect(movePawn(throwShells(at([[15, 15, 15, 14], [15, 15, 15, 14]]), up(1)), 3)).toMatchObject({ phase: "throw", turn: 1 });
+    expect(movePawn(throwShells(at([[15, 15, 15, 14], [15, 15, 15, 15]], { hasHit: [false, true] }), up(1)), 3).phase).toBe("throw");
+  });
+  it("passes a throw left over from the old rule instead of freezing", () => {
+    const old = at([[14, 15, 15, 15], [0, 0, 0, 0]], { phase: "move", shells: up(3) });
+    expect(movePawn(old, 0)).toMatchObject({ phase: "throw", turn: 1, pawns: old.pawns });
+    const usable = at([[14, 0, 15, 15], [0, 0, 0, 0]], { phase: "move", shells: up(3) });
+    expect(movePawn(usable, 0)).toBe(usable);
   });
   it("needs the exact throw for the centre", () => {
     expect(destination(23, 1, true)).toBe(HOME_STEP);

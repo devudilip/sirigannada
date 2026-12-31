@@ -38,7 +38,7 @@ function Table(props: TableProps<GameState, number>) {
   return (
     <>
       <PlayHeader k="aliguliTitle" />
-      <AliguliStatus game={game} frame={frame} last={last} names={names} you={you} />
+      <AliguliStatus game={game} frame={frame} last={last} names={names} you={you} ready={open && !playing} />
       {notice}
       <ScoreLine name={names[far]} seeds={won[far]} />
       <AliguliBoard pits={frame?.pits ?? game.pits} frame={frame} playable={open && !playing ? legalPits(game.pits, game.turn) : []} names={names} near={near} onPit={onAct} />
@@ -51,7 +51,7 @@ function Table(props: TableProps<GameState, number>) {
   );
 }
 
-const INFO: OnlineInfo<GameState, number> = {
+export const ALIGULI_ONLINE: OnlineInfo<GameState, number> = {
   kind: "aliguli",
   title: "aliguliTitle",
   engine: ALIGULI,
@@ -61,4 +61,4 @@ const INFO: OnlineInfo<GameState, number> = {
 };
 
 /** ಅಳಿಗುಳಿ ಮಣೆ for two, each on their own phone and with their own row nearest. */
-export const AliguliOnline = () => <OnlineGame info={INFO} />;
+export const AliguliOnline = () => <OnlineGame info={ALIGULI_ONLINE} />;

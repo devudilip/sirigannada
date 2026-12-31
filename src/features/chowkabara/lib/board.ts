@@ -5,6 +5,8 @@
 export const SIZE = 5;
 export type Seat = 0 | 1 | 2 | 3;
 export const OUTER_LENGTH = 16;
+/** The square just before the pawn's own home. */
+export const LAST_OUTER_STEP = OUTER_LENGTH - 1;
 export const HOME_STEP = 24;
 
 /** [row, column] for seat 0, whose home is the bottom side. */
