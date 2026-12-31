@@ -143,6 +143,20 @@
   padding-top: 3.75rem;
 }
 
+/* ಚೌಕಾಬಾರ: shells in the air, and the square where a pawn was hit or came home. */
+@utility cowrie-toss {
+  animation: cowrie-toss 420ms var(--sg-ease-out) infinite alternate;
+}
+@utility square-flash {
+  animation: square-flash 300ms ease-in-out infinite alternate;
+}
+@keyframes cowrie-toss {
+  to { transform: translateY(-14px) rotate(200deg); }
+}
+@keyframes square-flash {
+  to { transform: scale(1.14); }
+}
+
 /* Header section link. One name, because the header is repeated in every page saved for offline use. */
 @utility nav-link {
   @apply min-h-11 rounded-md px-4 py-2 text-base font-semibold text-secondary hover:bg-surface hover:text-ink aria-[current=page]:bg-accent-soft aria-[current=page]:text-accent-text;

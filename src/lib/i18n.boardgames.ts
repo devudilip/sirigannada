@@ -52,7 +52,6 @@ export const boardGamesStrings = {
   chowkaThrew: { kn: "{name}: {n} ಬಿತ್ತು", en: "{name} threw {n}" },
   chowkaBust: { kn: "{name}: ಸತತ ಮೂರನೇ ಬಾರಿ ಚೌಕ ಅಥವಾ ಬಾರ. ಸರದಿ ಹೋಯಿತು.", en: "{name}: a third four or eight in a row. The turn is lost." },
   chowkaNoMove: { kn: "{name}: {n} ಬಿತ್ತು, ನಡೆಸಲು ಕಾಯಿ ಇಲ್ಲ.", en: "{name} threw {n}, but no pawn can move." },
-  chowkaHit: { kn: "{name}: ಕಾಯಿ ಹೊಡೆದಾಯಿತು! ಇನ್ನೊಮ್ಮೆ ಕವಡೆ.", en: "{name} hit a pawn! One more throw." },
   chowkaHome: { kn: "{name}: ಒಂದು ಕಾಯಿ ನಡುಮನೆ ಸೇರಿತು.", en: "{name} brought a pawn home." },
   chowkaWon: { kn: "ಆಟ ಮುಗಿಯಿತು. ಗೆಲುವು: {name}!", en: "Game over. Winner: {name}!" },
   chowkaHomeCount: { kn: "ನಡುಮನೆಯಲ್ಲಿ {n} / 4", en: "{n} / 4 home" },
