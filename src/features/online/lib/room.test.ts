@@ -128,6 +128,7 @@ describe("whole games", () => {
       for (let g = 0; g < (kind === "chowkabara" ? 12 : 4); g++) {
         let room = open(size, kind, g % 2 === 1);
         let now = 0;
+        let best = { seq: -1, action: null as unknown };
         for (const t of tokens.slice(1)) room = join(room, t, all, now)!;
         for (let i = 0; engine.turn(room.game) !== null; i++) {
           expect(i).toBeLessThan(20_000);
@@ -136,12 +137,14 @@ describe("whole games", () => {
           const roll = random();
           const seq = random() < 0.2 ? room.seq - 1 : room.seq;
           const before = room;
+          // Worked out once per position: most messages here are refused, and thinking is the slow part.
+          if (best.seq !== room.seq) best = { seq: room.seq, action: engine.auto(room.game) };
           const junk = [null, 99, -1, 0.5, "x", {}, { kind: "move", pawn: 9 }, { from: 0, to: 22, over: 1 }, { from: null, to: -5, over: null }][Math.floor(random() * 9)];
           const result =
             roll < 0.02 ? act(room, token, { t: "leave" }, random, all, now)
             : roll < 0.06 ? { room: join(room, token, all, now)! }
             : roll < 0.12 ? act(room, token, { t: "act", seq, action: junk }, random, all, now)
-            : roll < 0.8 ? act(room, token, { t: "act", seq, action: engine.auto(room.game) }, random, all, now)
+            : roll < 0.8 ? act(room, token, { t: "act", seq, action: best.action }, random, all, now)
             : autoPlay(room, random, now);
           if (!result) continue;
           room = result.room;
