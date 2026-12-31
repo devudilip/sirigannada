@@ -1,7 +1,7 @@
 "use client";
 
 import { useApp } from "@/components/providers/AppProviders";
-import { PITS, ROW, ownerOf, type Frame } from "../lib/game";
+import { ROW, ownerOf, type Frame, type Player } from "../lib/game";
 import { text } from "../lib/text";
 import { Seeds } from "./Seeds";
 
@@ -12,18 +12,19 @@ interface Props {
   /** Pits the person may lift now. */
   playable: readonly number[];
   names: readonly [string, string];
+  /** Whose row is drawn nearest: the person's own. */
+  near?: Player;
   onPit: (pit: number) => void;
 }
 
-const FAR_ROW = Array.from({ length: ROW }, (_, i) => PITS - 1 - i);
-const NEAR_ROW = Array.from({ length: ROW }, (_, i) => i);
+const ROW_OF: readonly (readonly number[])[] = [0, ROW].map((first) => Array.from({ length: ROW }, (_, i) => first + i));
 
 /** The board: the far row above, the near row below. Seeds travel anticlockwise. */
-export function AliguliBoard({ pits, frame, playable, names, onPit }: Props) {
+export function AliguliBoard({ pits, frame, playable, names, near = 0, onPit }: Props) {
   const { locale } = useApp();
   const cell = (pit: number) => {
     const seeds = pits[pit]!;
-    const far = ownerOf(pit) === 1;
+    const far = ownerOf(pit) !== near;
     const label = text(locale, "pit", { name: names[ownerOf(pit)], n: (pit % ROW) + 1, seeds });
     const lit = frame?.at === pit;
     const tone = lit ? (frame.kind === "capture" ? "border-accent-strong bg-accent-soft" : "border-ink bg-gold-soft") : "border-line-strong bg-surface";
@@ -48,8 +49,8 @@ export function AliguliBoard({ pits, frame, playable, names, onPit }: Props) {
   };
   return (
     <div role="group" aria-label={text(locale, "board")} className="mx-auto grid w-full max-w-2xl grid-cols-7 gap-x-1 gap-y-3 rounded-lg border-2 border-secondary bg-elevated p-1.5 sm:gap-x-3 sm:p-4">
-      {FAR_ROW.map(cell)}
-      {NEAR_ROW.map(cell)}
+      {[...ROW_OF[near === 0 ? 1 : 0]!].reverse().map(cell)}
+      {ROW_OF[near]!.map(cell)}
     </div>
   );
 }

@@ -5,6 +5,7 @@ All notable changes to Sirigannada are recorded here. Dates are UTC.
 ## [Unreleased]
 
 ### Features
+- ಚೌಕಾಬಾರ, ಆಡು ಹುಲಿ ಆಟ and ಅಳಿಗುಳಿ ಮಣೆ online (`/games/<game>/online`): make a link, send it to friends, and play from your own phones, with no account. A lost connection or a refresh returns you to your seat, and the phone can play for someone who has gone. When the free server plan runs out for the day, players are told why and when it opens again. Needs the room server in `apps/game-rooms`; `/privacy` updated to match
 - ಚೌಕಾಬಾರ is easier to follow: a clear turn bar, the player's mark on the throw button, tumbling cowries, pawns that walk square by square, and a hit shown on the board before the pawn goes back. Cowrie and hit sounds, with a mute button
 - Phone tab bar is now ಮನೆ · ಕಥೆ · ಆಟಗಳು · ಪುಸ್ತಕ · ಇನ್ನಷ್ಟು, and the header follows the same order; ನಿಘಂಟು is at the top of More
 - ಅಳಿಗುಳಿ ಮಣೆ at `/games/aliguli-mane`, against the phone or a friend, with every seed shown as it is sown

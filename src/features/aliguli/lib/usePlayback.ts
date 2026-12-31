@@ -2,13 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Frame } from "./game";
-
-/** A whole turn is shown in about this long, however far it runs. */
-const TURN_MS = 9000;
-const MIN_STEP_MS = 60;
-const MAX_STEP_MS = 280;
-/** The empty pit and the capture stay up long enough to be read. */
-const HOLD_MS = 900;
+import { frameMs } from "./playback";
 
 /** Plays a turn's frames one after another; `frame` is null when nothing is playing. */
 export function usePlayback() {
@@ -18,9 +12,7 @@ export function usePlayback() {
 
   useEffect(() => {
     if (!frame) return;
-    const step = Math.min(MAX_STEP_MS, Math.max(MIN_STEP_MS, TURN_MS / frames.length));
-    const hold = frame.kind === "empty" || frame.kind === "capture";
-    const timer = setTimeout(() => setIndex((i) => i + 1), hold ? HOLD_MS : step);
+    const timer = setTimeout(() => setIndex((i) => i + 1), frameMs(frame, frames.length));
     return () => clearTimeout(timer);
   }, [frame, frames]);
 

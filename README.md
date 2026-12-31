@@ -155,7 +155,7 @@ Every merged change is listed in the [commit history](https://github.com/devudil
 
 ## Development
 
-Next.js static export, React, TypeScript and Tailwind CSS; no application backend.
+Next.js static export, React, TypeScript and Tailwind CSS; no application backend, except a small room server for online games ([`apps/game-rooms`](apps/game-rooms/README.md)).
 
 ```bash
 npm install

@@ -7,6 +7,7 @@ import type { StringKey } from "@/lib/i18n";
 const SECTIONS: ReadonlyArray<{ title: StringKey; body: StringKey }> = [
   { title: "privacyDeviceTitle", body: "privacyDeviceBody" },
   { title: "privacyContinueTitle", body: "privacyContinueBody" },
+  { title: "privacyOnlineTitle", body: "privacyOnlineBody" },
   { title: "privacyWebTitle", body: "privacyWebBody" },
   { title: "privacyAppTitle", body: "privacyAppBody" },
   { title: "privacyFormsTitle", body: "privacyFormsBody" },
