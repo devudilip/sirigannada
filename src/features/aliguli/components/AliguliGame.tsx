@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/Button";
 import { PageTitle } from "@/components/ui/PageTitle";
 import { GameRules } from "@/features/games/components/GameRules";
 import { PlayHeader } from "@/features/games/components/PlayHeader";
-import { OnlineLink } from "@/features/online/components/OnlineLink";
 import { choosePit } from "../lib/ai";
 import { legalPits, newGame, play, sow, type GameState, type Player } from "../lib/game";
 import { RULES } from "../lib/rules";
@@ -79,7 +78,6 @@ export function AliguliGame() {
     return (
       <>
         <PageTitle k="aliguliTitle" sub="aliguliSub" />
-        <OnlineLink kind="aliguli" />
         <AliguliSetup session={session} onChange={(patch) => setSession((s) => ({ ...s, ...patch }))} onStart={begin} />
         <div className="mt-8"><GameRules rules={RULES} open /></div>
       </>
@@ -100,7 +98,7 @@ export function AliguliGame() {
   return (
     <>
       <PlayHeader k="aliguliTitle" />
-      <AliguliStatus game={game} frame={frame} last={last} names={names} you={mode === "phone" ? 0 : null} otherTurn={mode === "phone" ? t("boardPhoneTurn") : undefined} />
+      <AliguliStatus game={game} frame={frame} last={last} names={names} you={mode === "phone" ? 0 : null} otherTurn={mode === "phone" ? t("boardPhoneTurn") : undefined} ready={yours} />
       <ScoreLine name={names[1]} seeds={won[1]} />
       <AliguliBoard
         pits={frame?.pits ?? game.pits}

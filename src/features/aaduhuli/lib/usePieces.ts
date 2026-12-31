@@ -12,6 +12,7 @@ export function usePieces(game: GameState | null, onMove: (move: Move) => void) 
     [game, selected],
   );
   const placing = game !== null && game.turn === "goats" && game.toPlace > 0;
+  const movable = useMemo(() => new Set(game && !placing && !game.outcome ? legalMoves(game).map((m) => m.from!) : []), [game, placing]);
   const onPoint = (point: number) => {
     if (!game) return;
     const own = game.cells[point] === (game.turn === "tigers" ? "t" : "g");
@@ -20,5 +21,5 @@ export function usePieces(game: GameState | null, onMove: (move: Move) => void) 
     setSelected(null);
     if (move) onMove(move);
   };
-  return { selected, targets, placing, onPoint };
+  return { selected, targets, movable, onPoint };
 }

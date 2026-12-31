@@ -38,6 +38,7 @@ export function moveScenes(before: GameState, pawn: number, after: GameState): S
   const seat = before.seats[by]!;
   const from = before.pawns[by]![pawn]!;
   const value = throwValue(before.shells);
+  if (destination(from, value, before.hasHit[by]!) === null) return [];
   const scenes: Scene[] = [];
   let step = from;
   let pawns = before.pawns;

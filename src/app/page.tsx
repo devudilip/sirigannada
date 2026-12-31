@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { ContinueReading } from "@/features/home/components/ContinueReading";
 import { DailyProverb } from "@/features/home/components/DailyProverb";
 import { Hero } from "@/features/home/components/Hero";
@@ -7,6 +8,11 @@ import { HomeShelf } from "@/features/home/components/HomeShelf";
 import { TodayBlock } from "@/features/home/components/TodayBlock";
 import { PicturebooksShelf } from "@/features/picturebooks/components/PicturebooksShelf";
 import { readChildStories, storyUrl } from "@/features/children/lib/catalog";
+
+/** Names the games too; the layout's shorter description serves every other page. */
+export const metadata: Metadata = {
+  description: "ಕನ್ನಡದ ನಿಘಂಟು, ಸಾಹಿತ್ಯ, ಗಾದೆಗಳು, ಆಟಗಳು, ಕಲಿಕೆ ಮತ್ತು ಭಾಷಾ ಸಲಕರಣೆಗಳು. Kannada dictionary, literature, proverbs, games, learning, and language tools.",
+};
 
 /** Search, resume, choose a destination, then discover daily activities and reading. */
 export default function HomePage() {

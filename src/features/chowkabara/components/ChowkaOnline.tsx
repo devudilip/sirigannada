@@ -1,16 +1,16 @@
 "use client";
 
 import { useApp } from "@/components/providers/AppProviders";
+import { wakeSound } from "@/features/games/lib/sound";
+import { useSoundOn } from "@/features/games/lib/useSoundOn";
 import { OnlineGame } from "@/features/online/components/OnlineGame";
 import type { OnlineInfo, TableProps } from "@/features/online/lib/ui";
 import { useFeed } from "@/features/online/lib/useFeed";
 import { onlineCast } from "../lib/captions";
 import type { GameState } from "../lib/game";
 import { CHOWKA, scenesOf, type ChowkaAction } from "../lib/online";
-import { wakeSound } from "../lib/sound";
 import { text } from "../lib/text";
 import { useScenes } from "../lib/useScenes";
-import { useSoundOn } from "../lib/useSoundOn";
 import { ChowkaTable } from "./ChowkaTable";
 
 function Table(props: TableProps<GameState, ChowkaAction>) {
@@ -41,7 +41,7 @@ function Table(props: TableProps<GameState, ChowkaAction>) {
   );
 }
 
-const INFO: OnlineInfo<GameState, ChowkaAction> = {
+export const CHOWKA_ONLINE: OnlineInfo<GameState, ChowkaAction> = {
   kind: "chowkabara",
   title: "chowkaTitle",
   engine: CHOWKA,
@@ -51,4 +51,4 @@ const INFO: OnlineInfo<GameState, ChowkaAction> = {
 };
 
 /** ಚೌಕಾಬಾರ for 2–4 people, each on their own phone. */
-export const ChowkaOnline = () => <OnlineGame info={INFO} />;
+export const ChowkaOnline = () => <OnlineGame info={CHOWKA_ONLINE} />;

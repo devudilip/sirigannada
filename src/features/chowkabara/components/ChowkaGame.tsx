@@ -5,17 +5,16 @@ import { useApp } from "@/components/providers/AppProviders";
 import { Button } from "@/components/ui/Button";
 import { PageTitle } from "@/components/ui/PageTitle";
 import { GameRules } from "@/features/games/components/GameRules";
-import { OnlineLink } from "@/features/online/components/OnlineLink";
+import { wakeSound } from "@/features/games/lib/sound";
+import { useSoundOn } from "@/features/games/lib/useSoundOn";
 import { choosePawn } from "../lib/ai";
 import { localCast } from "../lib/captions";
 import { movePawn, newGame, randomShells, throwShells, type GameState } from "../lib/game";
 import { RULES } from "../lib/rules";
 import { moveScenes, throwScenes } from "../lib/scenes";
 import { DEFAULT_SESSION, loadSession, saveSession, type Session } from "../lib/session";
-import { wakeSound } from "../lib/sound";
 import { text } from "../lib/text";
 import { useScenes } from "../lib/useScenes";
-import { useSoundOn } from "../lib/useSoundOn";
 import { ChowkaSetup } from "./ChowkaSetup";
 import { ChowkaTable } from "./ChowkaTable";
 
@@ -68,7 +67,6 @@ export function ChowkaGame() {
     return (
       <>
         <PageTitle k="chowkaTitle" sub="chowkaSub" />
-        <OnlineLink kind="chowkabara" />
         <ChowkaSetup session={session} onChange={(patch) => setSession((s) => ({ ...s, ...patch }))} onStart={() => { wakeSound(); setGame(newGame(session.players)); }} />
         <div className="mt-8"><GameRules rules={RULES} open /></div>
       </>

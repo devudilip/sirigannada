@@ -5,17 +5,17 @@ import { useT } from "@/components/providers/AppProviders";
 import { Button } from "@/components/ui/Button";
 import { PageTitle } from "@/components/ui/PageTitle";
 import { GameRules } from "@/features/games/components/GameRules";
-import { PlayHeader } from "@/features/games/components/PlayHeader";
-import { OnlineLink } from "@/features/online/components/OnlineLink";
-import type { StringKey } from "@/lib/i18n";
+import { wakeSound } from "@/features/games/lib/sound";
+import { useScenes } from "@/features/games/lib/useScenes";
+import { useSoundOn } from "@/features/games/lib/useSoundOn";
 import { chooseMove } from "../lib/ai";
-import { applyMove, newGame, type GameState } from "../lib/game";
+import { applyMove, newGame, type GameState, type Move } from "../lib/game";
 import { RULES } from "../lib/rules";
 import { DEFAULT_SESSION, loadSession, saveSession, type Session } from "../lib/session";
-import { usePieces } from "../lib/usePieces";
-import { GoatCount } from "./GoatCount";
-import { HuliBoard } from "./HuliBoard";
+import { moveScenes, type Scene } from "../lib/scenes";
+import { playScene } from "../lib/sound";
 import { HuliSetup } from "./HuliSetup";
+import { HuliTable } from "./HuliTable";
 
 const PHONE_DELAY_MS = 500;
 
@@ -26,6 +26,9 @@ export function HuliGame() {
   const [loaded, setLoaded] = useState(false);
   /** Positions before each of the person's own moves, for undo. */
   const [past, setPast] = useState<readonly GameState[]>([]);
+  const [soundOn, setSoundOn] = useSoundOn();
+  const { scene, start, stop } = useScenes<Scene>((next) => { if (soundOn) playScene(next); });
+  const playing = scene !== null;
   const { game, mode, level } = session;
   const phoneTurn = game !== null && !game.outcome && mode !== "friends" && game.turn !== mode;
 
@@ -37,31 +40,32 @@ export function HuliGame() {
     if (loaded) saveSession(session);
   }, [loaded, session]);
 
-  useEffect(() => {
-    if (!phoneTurn || !game) return;
-    const timer = setTimeout(() => {
-      const move = chooseMove(game, level);
-      if (move) setSession((s) => (s.game === game ? { ...s, game: applyMove(game, move) } : s));
-    }, PHONE_DELAY_MS);
-    return () => clearTimeout(timer);
-  }, [phoneTurn, game, level]);
-
   const setGame = (next: GameState | null) => {
+    stop();
     setSession((s) => ({ ...s, game: next }));
   };
 
-  const { selected, targets, placing, onPoint } = usePieces(game, (move) => {
-    if (!game) return;
-    setPast((p) => [...p, game]);
-    setGame(applyMove(game, move));
-  });
+  const take = (from: GameState, move: Move) => {
+    const next = applyMove(from, move);
+    start(moveScenes(from, move, next));
+    setSession((s) => ({ ...s, game: next }));
+  };
+
+  useEffect(() => {
+    if (!phoneTurn || playing || !game) return;
+    const timer = setTimeout(() => {
+      const move = chooseMove(game, level);
+      if (move) take(game, move);
+    }, PHONE_DELAY_MS);
+    return () => clearTimeout(timer);
+    // `take` only calls state setters, so it need not restart the timer.
+  }, [phoneTurn, playing, game, level]);
 
   if (!game) {
     return (
       <>
         <PageTitle k="huliTitle" sub="huliSub" />
-        <OnlineLink kind="aaduhuli" />
-        <HuliSetup session={session} onChange={(patch) => setSession((s) => ({ ...s, ...patch }))} onStart={() => { setPast([]); setGame(newGame()); }} />
+        <HuliSetup session={session} onChange={(patch) => setSession((s) => ({ ...s, ...patch }))} onStart={() => { wakeSound(); setPast([]); setGame(newGame()); }} />
         <div className="mt-8"><GameRules rules={RULES} open /></div>
       </>
     );
@@ -74,27 +78,24 @@ export function HuliGame() {
     setGame(previous);
   };
 
+  const ready = !phoneTurn && !playing && game.outcome === null;
   return (
-    <>
-      <PlayHeader k="huliTitle" />
-      <div aria-live="polite" className="mb-3 min-h-14">
-        <p className="text-lg font-semibold text-ink">{t(statusKey(game, session))}</p>
-        {!game.outcome && !phoneTurn && <p className="text-sm text-secondary">{t(placing ? "huliPlaceHint" : "huliMoveHint")}</p>}
-      </div>
-      <HuliBoard state={game} selected={selected} targets={targets} disabled={phoneTurn || game.outcome !== null} onPoint={onPoint} />
-      <GoatCount game={game} />
+    <HuliTable
+      game={game}
+      scene={scene}
+      cast={{ you: mode === "friends" ? null : mode, phone: mode !== "friends" }}
+      ready={ready}
+      soundOn={soundOn}
+      onSound={setSoundOn}
+      onMove={(move) => {
+        setPast((p) => [...p, game]);
+        take(game, move);
+      }}
+    >
       <div className="mt-4 mb-6 flex gap-3">
-        <Button variant={game.outcome ? "primary" : "secondary"} onClick={() => setGame(null)}>{t("boardNewGame")}</Button>
-        <Button variant="secondary" disabled={past.length === 0 || phoneTurn} onClick={undo}>{t("boardUndo")}</Button>
+        <Button variant={game.outcome && !playing ? "primary" : "secondary"} onClick={() => setGame(null)}>{t("boardNewGame")}</Button>
+        <Button variant="secondary" disabled={past.length === 0 || phoneTurn || playing} onClick={undo}>{t("boardUndo")}</Button>
       </div>
-      <GameRules rules={RULES} />
-    </>
+    </HuliTable>
   );
-}
-
-function statusKey(game: GameState, { mode }: Session): StringKey {
-  if (game.outcome === "draw") return "huliDraw";
-  if (game.outcome) return game.outcome === "goats" ? "huliGoatsWin" : "huliTigersWin";
-  if (mode === "friends") return game.turn === "goats" ? "huliGoatsTurn" : "huliTigersTurn";
-  return game.turn === mode ? "boardYourTurn" : "boardPhoneTurn";
 }

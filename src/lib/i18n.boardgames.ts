@@ -6,6 +6,7 @@ import type { Locale } from "./types";
  */
 export const boardGamesStrings = {
   gamesTraditional: { kn: "ನಾಡಿನ ಆಟಗಳು", en: "Traditional games" },
+  gamesTraditionalSub: { kn: "ಫೋನ್ ಜೊತೆ, ಪಕ್ಕದಲ್ಲಿರುವ ಗೆಳೆಯರ ಜೊತೆ, ಇಲ್ಲವೇ ಕೊಂಡಿ ಕಳುಹಿಸಿ ದೂರದ ಗೆಳೆಯರ ಜೊತೆ ಆಡಿ.", en: "Play against the phone, with friends beside you, or with friends far away by sending a link." },
   boardStart: { kn: "ಆಟ ಶುರು", en: "Start" },
   boardNewGame: { kn: "ಹೊಸ ಆಟ", en: "New game" },
   boardUndo: { kn: "ಹಿಂದಿನ ನಡೆ", en: "Undo" },
@@ -28,7 +29,7 @@ export const boardGamesStrings = {
   huliGoatsTurn: { kn: "ಆಡುಗಳ ಸರದಿ", en: "Goats to play" },
   huliTigersTurn: { kn: "ಹುಲಿಗಳ ಸರದಿ", en: "Tigers to play" },
   huliPlaceHint: { kn: "ಖಾಲಿ ಜಾಗ ಮುಟ್ಟಿ, ಆಡನ್ನು ಇಡಿ.", en: "Tap an empty point to place a goat." },
-  huliMoveHint: { kn: "ಕಾಯಿ ಮುಟ್ಟಿ, ನಂತರ ಹೋಗಬೇಕಾದ ಜಾಗ ಮುಟ್ಟಿ.", en: "Tap a piece, then where it should go." },
+  huliMoveHint: { kn: "ಕಾಯಿ ಮುಟ್ಟಿ, ಹೋಗುವ ಜಾಗ ಮುಟ್ಟಿ.", en: "Tap a piece, then its new place." },
   huliInHand: { kn: "ಇಡಬೇಕಾದ ಆಡುಗಳು: {n}", en: "Goats to place: {n}" },
   huliCaptured: { kn: "ಹಿಡಿದ ಆಡುಗಳು: {n} / {total}", en: "Goats taken: {n} / {total}" },
   huliGoatsWin: { kn: "ಹುಲಿಗಳು ಸಿಕ್ಕಿಬಿದ್ದವು. ಆಡುಗಳು ಗೆದ್ದವು!", en: "The tigers are trapped. The goats win!" },
