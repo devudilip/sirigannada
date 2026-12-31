@@ -1,16 +1,19 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useT } from "@/components/providers/AppProviders";
 import { Button } from "@/components/ui/Button";
 import { PageTitle } from "@/components/ui/PageTitle";
 import { GameRules } from "@/features/games/components/GameRules";
 import { PlayHeader } from "@/features/games/components/PlayHeader";
+import { OnlineLink } from "@/features/online/components/OnlineLink";
 import type { StringKey } from "@/lib/i18n";
 import { chooseMove } from "../lib/ai";
-import { CAPTURES_TO_WIN, applyMove, legalMoves, newGame, type GameState } from "../lib/game";
+import { applyMove, newGame, type GameState } from "../lib/game";
 import { RULES } from "../lib/rules";
 import { DEFAULT_SESSION, loadSession, saveSession, type Session } from "../lib/session";
+import { usePieces } from "../lib/usePieces";
+import { GoatCount } from "./GoatCount";
 import { HuliBoard } from "./HuliBoard";
 import { HuliSetup } from "./HuliSetup";
 
@@ -21,7 +24,6 @@ export function HuliGame() {
   const t = useT();
   const [session, setSession] = useState<Session>(DEFAULT_SESSION);
   const [loaded, setLoaded] = useState(false);
-  const [selected, setSelected] = useState<number | null>(null);
   /** Positions before each of the person's own moves, for undo. */
   const [past, setPast] = useState<readonly GameState[]>([]);
   const { game, mode, level } = session;
@@ -44,35 +46,27 @@ export function HuliGame() {
     return () => clearTimeout(timer);
   }, [phoneTurn, game, level]);
 
-  const targets = useMemo(
-    () => new Set(game && selected !== null ? legalMoves(game).filter((m) => m.from === selected).map((m) => m.to) : []),
-    [game, selected],
-  );
-
   const setGame = (next: GameState | null) => {
-    setSelected(null);
     setSession((s) => ({ ...s, game: next }));
   };
+
+  const { selected, targets, placing, onPoint } = usePieces(game, (move) => {
+    if (!game) return;
+    setPast((p) => [...p, game]);
+    setGame(applyMove(game, move));
+  });
 
   if (!game) {
     return (
       <>
         <PageTitle k="huliTitle" sub="huliSub" />
+        <OnlineLink kind="aaduhuli" />
         <HuliSetup session={session} onChange={(patch) => setSession((s) => ({ ...s, ...patch }))} onStart={() => { setPast([]); setGame(newGame()); }} />
         <div className="mt-8"><GameRules rules={RULES} open /></div>
       </>
     );
   }
 
-  const placing = game.turn === "goats" && game.toPlace > 0;
-  const onPoint = (point: number) => {
-    const own = game.cells[point] === (game.turn === "tigers" ? "t" : "g");
-    if (own && !placing) return setSelected(point === selected ? null : point);
-    const move = legalMoves(game).find((m) => m.to === point && m.from === (placing ? null : selected));
-    if (!move) return setSelected(null);
-    setPast((p) => [...p, game]);
-    setGame(applyMove(game, move));
-  };
   const undo = () => {
     const previous = past.at(-1);
     if (!previous) return;
@@ -88,10 +82,7 @@ export function HuliGame() {
         {!game.outcome && !phoneTurn && <p className="text-sm text-secondary">{t(placing ? "huliPlaceHint" : "huliMoveHint")}</p>}
       </div>
       <HuliBoard state={game} selected={selected} targets={targets} disabled={phoneTurn || game.outcome !== null} onPoint={onPoint} />
-      <div className="mt-4 flex flex-wrap justify-between gap-x-6 text-base text-ink">
-        <span>{t("huliInHand", { n: game.toPlace })}</span>
-        <span>{t("huliCaptured", { n: game.captured, total: CAPTURES_TO_WIN })}</span>
-      </div>
+      <GoatCount game={game} />
       <div className="mt-4 mb-6 flex gap-3">
         <Button variant={game.outcome ? "primary" : "secondary"} onClick={() => setGame(null)}>{t("boardNewGame")}</Button>
         <Button variant="secondary" disabled={past.length === 0 || phoneTurn} onClick={undo}>{t("boardUndo")}</Button>

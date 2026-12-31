@@ -53,3 +53,6 @@ public/data/stories/*.mp3
 # small shelf covers (rebuilt by `npm run data:thumbs`)
 public/stories/**/*-thumb.webp
 public/history/**/*-thumb.webp
+
+# local state of the game-room server
+.wrangler/

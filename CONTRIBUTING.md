@@ -10,13 +10,15 @@ This file is the human contributor contract: what we accept, how work gets accep
 2. **Legally clean by construction.** Every text has verifiable provenance, and the build fails without it. That is the product, not paperwork.
 3. **Copyleft.** Code is AGPL, original content is CC BY-SA. Anyone may reuse it; nobody can close it.
 4. **Curated, not scraped.** Books are chosen and read by people who know Kannada. Quality beats volume.
-5. **Works on a cheap Android phone with no network.** Static export, sharded data, no backend.
+5. **Works on a cheap Android phone with no network.** Static export, sharded data, no backend. The one exception is online play between friends, which needs a connection and a small room server (`apps/game-rooms`).
 
 ## What we will not build
 
 Do not propose or submit these; the answer is a fixed no.
 
-- User accounts, logins, or servers of any kind (including "opaque JSON" sync endpoints).
+- User accounts, logins, or servers of any kind (including "opaque JSON" sync endpoints). The owner-approved exception is `apps/game-rooms`: it relays the
+  moves of an online game between friends and deletes them after a day without play. No names, no chat, no
+  matching with strangers. Anything more needs an accepted issue and a matching change to `/privacy`.
 - Ads or any third-party tracking beyond the owner-approved Google Analytics 4 tag
   (`src/components/GoogleAnalytics.tsx`). That tag counts visitors and countries only: page path
   without the query string, no custom events, nothing typed, saved or played. Any change to what it

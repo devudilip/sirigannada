@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { PageTitle } from "@/components/ui/PageTitle";
 import { GameRules } from "@/features/games/components/GameRules";
 import { PlayHeader } from "@/features/games/components/PlayHeader";
+import { OnlineLink } from "@/features/online/components/OnlineLink";
 import { choosePit } from "../lib/ai";
 import { legalPits, newGame, play, sow, type GameState, type Player } from "../lib/game";
 import { RULES } from "../lib/rules";
@@ -15,6 +16,7 @@ import { usePlayback } from "../lib/usePlayback";
 import { AliguliBoard } from "./AliguliBoard";
 import { AliguliSetup } from "./AliguliSetup";
 import { AliguliStatus } from "./AliguliStatus";
+import { ScoreLine } from "./ScoreLine";
 
 const PHONE_DELAY_MS = 700;
 
@@ -77,6 +79,7 @@ export function AliguliGame() {
     return (
       <>
         <PageTitle k="aliguliTitle" sub="aliguliSub" />
+        <OnlineLink kind="aliguli" />
         <AliguliSetup session={session} onChange={(patch) => setSession((s) => ({ ...s, ...patch }))} onStart={begin} />
         <div className="mt-8"><GameRules rules={RULES} open /></div>
       </>
@@ -94,18 +97,11 @@ export function AliguliGame() {
     setPast(past.slice(0, -1));
     setGame(previous);
   };
-  const score = (player: Player) => (
-    <p className="my-2 flex justify-between text-base text-ink">
-      <span className="font-semibold">{names[player]}</span>
-      <span>{text(locale, "seeds", { n: won[player] })}</span>
-    </p>
-  );
-
   return (
     <>
       <PlayHeader k="aliguliTitle" />
-      <AliguliStatus game={game} frame={frame} last={last} names={names} friends={mode === "friends"} />
-      {score(1)}
+      <AliguliStatus game={game} frame={frame} last={last} names={names} you={mode === "phone" ? 0 : null} otherTurn={mode === "phone" ? t("boardPhoneTurn") : undefined} />
+      <ScoreLine name={names[1]} seeds={won[1]} />
       <AliguliBoard
         pits={frame?.pits ?? game.pits}
         frame={frame}
@@ -116,7 +112,7 @@ export function AliguliGame() {
           take(game, pit);
         }}
       />
-      {score(0)}
+      <ScoreLine name={names[0]} seeds={won[0]} />
       <div className="mt-4 mb-6 flex flex-wrap gap-3">
         <Button variant={game.outcome !== null && !playing ? "primary" : "secondary"} onClick={() => setGame(null)}>{t("boardNewGame")}</Button>
         {playing ? (

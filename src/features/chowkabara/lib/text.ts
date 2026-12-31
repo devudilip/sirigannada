@@ -22,6 +22,7 @@ export const TEXT = {
   pickPawn: { kn: "ಕಾಯಿ ನಡೆಸಿ", en: "Move a pawn" },
   soundOff: { kn: "ಸದ್ದು ನಿಲ್ಲಿಸಿ", en: "Mute" },
   soundOn: { kn: "ಸದ್ದು ಬರಲಿ", en: "Turn sound on" },
+  turnOther: { kn: "{name}: ಸರದಿ", en: "{name}'s turn" },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export type TextKey = keyof typeof TEXT;

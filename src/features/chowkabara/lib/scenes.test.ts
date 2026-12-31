@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { caption } from "./captions";
+import { caption, localCast, onlineCast } from "./captions";
 import { squareAt } from "./board";
 import { movePawn, newGame, throwShells, type GameState } from "./game";
 import { moveScenes, throwScenes } from "./scenes";
@@ -47,12 +47,14 @@ describe("captions", () => {
     const before = thrown(1, { pawns: [[0, 0, 0, 0], [9, 0, 0, 0]] });
     const after = movePawn(before, 0);
     const hit = moveScenes(before, 0, after)[1]!;
-    expect(caption("en", "phone", after, hit)).toEqual({ headline: "Your turn", detail: "Hit! It landed on the phone's pawn." });
-    expect(caption("en", "friends", after, hit).detail).toContain("Player 2's");
-    expect(caption("en", "phone", after, null).headline).toBe("Your turn again");
+    expect(caption("en", localCast("en", "phone", 2), after, hit)).toEqual({ headline: "Your turn", detail: "Hit! It landed on the phone's pawn." });
+    expect(caption("en", localCast("en", "friends", 2), after, hit).detail).toContain("Player 2's");
+    expect(caption("en", localCast("en", "phone", 2), after, null).headline).toBe("Your turn again");
+    // Online, the one who was hit sees the same moment from the other side.
+    expect(caption("en", onlineCast("en", 1, 2), after, hit)).toEqual({ headline: "Player 1 to play", detail: "Hit! It landed on your pawn." });
   });
   it("says who threw last once the turn has passed", () => {
     const before = thrown(2);
-    expect(caption("en", "phone", movePawn(before, 0), null)).toEqual({ headline: "Phone to play", detail: "You threw 2" });
+    expect(caption("en", localCast("en", "phone", 2), movePawn(before, 0), null)).toEqual({ headline: "Phone to play", detail: "You threw 2" });
   });
 });

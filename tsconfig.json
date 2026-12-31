@@ -42,6 +42,7 @@
   ],
   "exclude": [
     "node_modules",
-    "public/sw.js"
+    "public/sw.js",
+    "apps/game-rooms"
   ]
 }
